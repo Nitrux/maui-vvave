@@ -209,6 +209,22 @@ FB.FileListingDialog
     Maui.InfoDialog
     {
         id: _discardChangesDialog
+        padding: 0
+        spacing: Maui.Style.space.small
+        width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+        height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+        Binding
+        {
+            target: _discardChangesDialog.contentItem
+            property: "rightPadding"
+            value: Maui.Style.contentMargins + _discardChangesDialog.contentItem.effectiveScrollBarWidth
+        }
+        Binding
+        {
+            target: _discardChangesDialog.footer
+            property: "padding"
+            value: Maui.Style.contentMargins
+        }
         modal: true
         title: i18n("Unsaved Changes")
         message: i18n("The metadata has changed. Do you want to discard your changes?")
@@ -271,6 +287,8 @@ FB.FileListingDialog
 
         Maui.FlexSectionItem
         {
+            Layout.leftMargin: -Maui.Style.contentMargins
+            leftPadding: 0
             wide: true
             label1.text: i18n("Album artwork")
             label2.text: i18n("Choose a JPEG or PNG image. It will be embedded in this track and shown for the album.")
@@ -286,6 +304,9 @@ FB.FileListingDialog
 
     Maui.SectionGroup
     {
+        leftPadding: 0
+        template.leftPadding: 0
+
         title: i18n("Basic Information")
         description: i18n("Identify the track and the album it belongs to.")
 
@@ -296,6 +317,7 @@ FB.FileListingDialog
 
             Maui.FlexSectionItem
             {
+                leftPadding: 0
                 wide: true
                 label1.text: i18n("Title")
                 label2.text: i18n("The name of this track.")
@@ -313,6 +335,7 @@ FB.FileListingDialog
 
             Maui.FlexSectionItem
             {
+                leftPadding: 0
                 wide: true
                 label1.text: i18n("Artist")
                 label2.text: i18n("The primary performer of this track.")
@@ -330,6 +353,7 @@ FB.FileListingDialog
 
             Maui.FlexSectionItem
             {
+                leftPadding: 0
                 wide: true
                 label1.text: i18n("Album")
                 label2.text: i18n("The release that contains this track.")
@@ -349,6 +373,9 @@ FB.FileListingDialog
 
     Maui.SectionGroup
     {
+        leftPadding: 0
+        template.leftPadding: 0
+
         title: i18n("Release Details")
         description: i18n("Describe where this track appears within the release.")
 
@@ -359,6 +386,7 @@ FB.FileListingDialog
 
             Maui.FlexSectionItem
             {
+                leftPadding: 0
                 wide: true
                 label1.text: i18n("Genre")
                 label2.text: i18n("The musical style used to categorize the track.")
@@ -376,6 +404,7 @@ FB.FileListingDialog
 
             Maui.FlexSectionItem
             {
+                leftPadding: 0
                 wide: true
                 label1.text: i18n("Track Number")
                 label2.text: i18n("The track position within the album.")
@@ -395,6 +424,7 @@ FB.FileListingDialog
 
             Maui.FlexSectionItem
             {
+                leftPadding: 0
                 wide: true
                 label1.text: i18n("Year")
                 label2.text: i18n("The year this track or album was released.")

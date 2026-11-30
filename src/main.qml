@@ -430,7 +430,7 @@ Maui.ApplicationWindow
 
             urls: selectionBar.uris
 
-            title: i18np("Remove track", "Remove %1 tracks", urls.length)
+            title: i18np("Remove Track", "Remove %1 Tracks", urls.length)
             message: i18n("Are you sure you want to remove these files? This action can not be undone.")
 
             actions: [

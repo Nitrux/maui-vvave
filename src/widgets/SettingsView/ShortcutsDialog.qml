@@ -6,6 +6,22 @@ import org.mauikit.controls as Maui
 Maui.InfoDialog
 {
     id: control
+    padding: 0
+    spacing: Maui.Style.space.small
+    width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+    height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+    Binding
+    {
+        target: control.contentItem
+        property: "rightPadding"
+        value: Maui.Style.contentMargins + control.contentItem.effectiveScrollBarWidth
+    }
+    Binding
+    {
+        target: control.footer
+        property: "padding"
+        value: Maui.Style.contentMargins
+    }
 
     title: i18n("Shortcuts")
 
@@ -54,6 +70,9 @@ Maui.InfoDialog
 
         delegate: Maui.SectionGroup
         {
+            template.leftPadding: 0
+            leftPadding: 0
+            rightPadding: 0
             title: i18n(modelData.title)
 
             Repeater
@@ -62,6 +81,9 @@ Maui.InfoDialog
 
                 delegate: Maui.FlexSectionItem
                 {
+                    flat: true
+                    leftPadding: 0
+                    rightPadding: 0
                     label1.text: i18n(modelData.label)
 
                     Maui.ToolActions

@@ -144,6 +144,22 @@ Maui.SettingsDialog
     Maui.InfoDialog
     {
         id: confirmationDialog
+        padding: 0
+        spacing: Maui.Style.space.small
+        width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+        height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+        Binding
+        {
+            target: confirmationDialog.contentItem
+            property: "rightPadding"
+            value: Maui.Style.contentMargins + confirmationDialog.contentItem.effectiveScrollBarWidth
+        }
+        Binding
+        {
+            target: confirmationDialog.footer
+            property: "padding"
+            value: Maui.Style.contentMargins
+        }
         property string url : ""
         property string displayUrl: ""
 

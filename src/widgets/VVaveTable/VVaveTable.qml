@@ -224,7 +224,7 @@ Maui.Page
 
         FB.FileListingDialog
         {
-            title: i18n("Remove track")
+            title: i18n("Remove Track")
             message: i18n("Are you sure you want to delete the file from your computer? This action can not be undone.")
             onClosed: destroy()
             actions: [
