@@ -222,31 +222,14 @@ Maui.Page
     {
         id: _removeDialogComponent
 
-        FB.FileListingDialog
+        FB.DeleteDialog
         {
-            title: i18n("Remove Track")
-            message: i18n("Are you sure you want to delete the file from your computer? This action can not be undone.")
+            onConfirmed: (urls) =>
+            {
+                if (FB.FM.removeFiles(urls))
+                    listModel.list.erase(listModel.mappedToSource(control.currentIndex))
+            }
             onClosed: destroy()
-            actions: [
-                Action
-                {
-                    Maui.Controls.status: Maui.Controls.Negative
-                    text: i18n("Remove")
-                    onTriggered:
-                    {
-                        if(FB.FM.removeFiles(urls))
-                        {
-                            listModel.list.erase(listModel.mappedToSource(control.currentIndex))
-                        }
-                        close()
-                    }
-                },
-
-                Action
-                {
-                    text: i18n("Cancel")
-                    onTriggered: close()
-                }]
         }
     }
 

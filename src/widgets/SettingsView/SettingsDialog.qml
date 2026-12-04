@@ -144,6 +144,15 @@ Maui.SettingsDialog
     Maui.InfoDialog
     {
         id: confirmationDialog
+        implicitWidth: Maui.Style.units.gridUnit * 22
+        template.iconSizeHint: 32
+        template.iconVisible: true
+        Binding
+        {
+            target: confirmationDialog.footer.contentItem
+            property: "layoutDirection"
+            value: Qt.RightToLeft
+        }
         padding: 0
         spacing: Maui.Style.space.small
         width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
@@ -163,7 +172,7 @@ Maui.SettingsDialog
         property string url : ""
         property string displayUrl: ""
 
-        title : i18n("Remove source")
+        title : i18n("Remove Source")
         message : i18n("Are you sure you want to remove the source: \n%1", displayUrl.length > 0 ? displayUrl : url)
         template.iconSource: "emblem-warning"
 

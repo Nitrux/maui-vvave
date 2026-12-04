@@ -209,6 +209,15 @@ FB.FileListingDialog
     Maui.InfoDialog
     {
         id: _discardChangesDialog
+        implicitWidth: Maui.Style.units.gridUnit * 22
+        template.iconSizeHint: 32
+        template.iconVisible: true
+        Binding
+        {
+            target: _discardChangesDialog.footer.contentItem
+            property: "layoutDirection"
+            value: Qt.RightToLeft
+        }
         padding: 0
         spacing: Maui.Style.space.small
         width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
@@ -398,7 +407,7 @@ FB.FileListingDialog
                     Layout.minimumWidth: 0
                     Layout.preferredWidth: control._fieldWidth
                     Layout.maximumWidth: control._fieldWidth
-                    placeholderText: i18n("Genre")
+                    placeholderText: i18n("e.g. Jazz")
                 }
             }
 

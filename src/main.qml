@@ -423,33 +423,12 @@ Maui.ApplicationWindow
     {
         id: _removeDialogComponent
 
-        FB.FileListingDialog
+        FB.DeleteDialog
         {
             id: _removeDialog
-            onClosed: destroy()
-
             urls: selectionBar.uris
-
-            title: i18np("Remove Track", "Remove %1 Tracks", urls.length)
-            message: i18n("Are you sure you want to remove these files? This action can not be undone.")
-
-            actions: [
-                Action
-                {
-                    Maui.Controls.status: Maui.Controls.Negative
-                    text: i18n("Remove")
-                    onTriggered:
-                    {
-                        FB.FM.removeFiles(_removeDialog.urls)
-                        close()
-                    }
-                },
-
-                Action
-                {
-                    text: i18n("Cancel")
-                    onTriggered: close()
-                }]
+            onConfirmed: (urls) => FB.FM.removeFiles(urls)
+            onClosed: destroy()
         }
     }
 
@@ -499,6 +478,7 @@ Maui.ApplicationWindow
         sideBar.height: Math.max(0, _sideBarView.height - _mainPage.footBar.height - _sideBarView.topChromeOffset - Maui.Style.space.small)
         sideBar.autoShow: false
         sideBar.autoHide: true
+        sideBar.animationDuration: _sideBarView.sideBar.position > 0 ? Maui.Style.units.longDuration : 0
 
         sideBarContent: Maui.Page
         {
@@ -990,11 +970,18 @@ Maui.ApplicationWindow
                 id: libraryView
                 anchors.fill: parent
                 focusMode: root.focusView
-                sidebarOpen: _sideBarView.sideBar.visible && _sideBarView.sideBar.position > 0
+                sidebarOpen: _sideBarView.sideBar.visible
                 menuComponent: _mainMenuComponent
                 footerContainer.bottomMargin: Maui.Style.contentMargins + _mainPage.footBar.height
 
                 onToggleSidebarRequested: root.toggleSidebar()
+
+                Connections
+                {
+                    target: _sideBarView.sideBar
+                    function onOpened() { libraryView.sidebarOpen = true }
+                    function onClosed() { libraryView.sidebarOpen = false }
+                }
 
                 footer: SelectionBar
                 {

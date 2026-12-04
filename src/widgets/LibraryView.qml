@@ -618,7 +618,7 @@ Maui.Page
             checkable: true
             checked: control.sidebarOpen
             ToolTip.visible: hovered
-            ToolTip.text: i18n("Toggle sidebar")
+            ToolTip.text: i18n("Toggle Sidebar")
             onClicked: control.toggleSidebarRequested()
         },
 
@@ -660,7 +660,7 @@ Maui.Page
             display: AbstractButton.IconOnly
             icon.name: "media-playback-start"
             ToolTip.visible: hovered
-            ToolTip.text: i18n("Play all")
+            ToolTip.text: i18n("Play All")
             onClicked: control.playCurrentModel()
         }
     ]

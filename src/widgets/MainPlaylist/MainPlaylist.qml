@@ -53,7 +53,7 @@ Maui.Page
                 icon.name: "edit-clear"
                 enabled: !mainlistEmpty
                 ToolTip.visible: hovered
-                ToolTip.text: i18n("Clear playlist")
+                ToolTip.text: i18n("Clear Playlist")
                 onClicked:
                 {
                     player.stop()
@@ -87,7 +87,7 @@ Maui.Page
             {
                 icon.name: "document-open"
                 ToolTip.visible: hovered
-                ToolTip.text: i18n("Open playlist from file")
+                ToolTip.text: i18n("Open Playlist from File")
                 onClicked: openList()
             },
 
@@ -96,7 +96,7 @@ Maui.Page
                 icon.name: "document-save"
                 enabled: !mainlistEmpty
                 ToolTip.visible: hovered
-                ToolTip.text: i18n("Save playlist to file")
+                ToolTip.text: i18n("Save Playlist to File")
                 onClicked: saveList()
             },
 
@@ -145,7 +145,7 @@ Maui.Page
                            case Vvave.Playlist.Shuffle: return "media-playlist-shuffle"
                            }
                 ToolTip.visible: hovered
-                ToolTip.text: checked ? i18n("Playback mode: Shuffle") : i18n("Playback mode: Normal")
+                ToolTip.text: checked ? i18n("Playback Mode: Shuffle") : i18n("Playback Mode: Normal")
 
                 onClicked:
                 {
