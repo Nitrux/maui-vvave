@@ -1196,8 +1196,13 @@ QStringList vvave::sources()
 {
     QSettings settings;
     settings.beginGroup("SETTINGS");
+    const bool hasSources = settings.contains("SOURCES");
     const auto stored = settings.value("SOURCES").toStringList();
     settings.endGroup();
+
+    if (hasSources && stored.isEmpty()) {
+        return {};
+    }
 
     QList<QUrl> loaded = QUrl::fromStringList(stored);
     if (loaded.isEmpty()) {
