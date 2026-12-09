@@ -1,0 +1,476 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the maui-vvave package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: maui-vvave\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/maui-vvave/issues\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/widgets/SettingsView/SettingsDialog.qml:34
+msgid "15 minutes"
+msgstr ""
+
+#: src/widgets/SettingsView/SettingsDialog.qml:35
+msgid "30 minutes"
+msgstr ""
+
+#: src/widgets/SettingsView/SettingsDialog.qml:36
+msgid "60 minutes"
+msgstr ""
+
+#: src/main.qml:458
+msgid "About"
+msgstr ""
+
+#: src/widgets/SettingsView/SettingsDialog.qml:362
+msgid "Add"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:1004 src/widgets/LibraryView.qml:1113
+msgid "Add new music sources"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:507 src/widgets/VVaveTable/TableMenu.qml:51
+msgid "Add to Favorites"
+msgstr ""
+
+#: src/widgets/SelectionBar.qml:39
+msgid "Add to Playlist"
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:367
+msgid "Album"
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:302
+msgid "Album artwork"
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:377
+msgid "Album title"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:694
+msgid "Albums"
+msgstr ""
+
+#: src/widgets/SettingsView/SettingsDialog.qml:176
+msgid ""
+"Are you sure you want to remove the source: \n"
+"%1"
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:349
+msgid "Artist"
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:359
+msgid "Artist name"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:708
+msgid "Artists"
+msgstr ""
+
+#: src/widgets/SettingsView/SettingsDialog.qml:229
+msgid "Artwork"
+msgstr ""
+
+#: src/widgets/SettingsView/SettingsDialog.qml:267
+msgid "Audio Backend"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:639 src/widgets/LibraryView.qml:643
+msgid "Back"
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:319
+msgid "Basic Information"
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:182
+msgid "Cancel"
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:307
+msgid "Choose"
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:303
+msgid ""
+"Choose a JPEG or PNG image. It will be embedded in this track and shown for "
+"the album."
+msgstr ""
+
+#: src/widgets/SettingsView/SettingsDialog.qml:268
+msgid "Choose the audio output backend used for playback."
+msgstr ""
+
+#: src/widgets/MainPlaylist/MainPlaylist.qml:56
+msgid "Clear Playlist"
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:245
+msgid "Continue Editing"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:562 src/widgets/VVaveTable/TableMenu.qml:76
+msgid "Copy Path to Clipboard"
+msgstr ""
+
+#: src/widgets/MainPlaylist/MainPlaylist.qml:401
+msgid "Could not open playlist"
+msgstr ""
+
+#: src/widgets/MainPlaylist/MainPlaylist.qml:430
+msgid "Could not save playlist"
+msgstr ""
+
+#: src/widgets/VVaveTable/TableMenu.qml:98
+msgid "Delete"
+msgstr ""
+
+#: src/widgets/SelectionBar.qml:46
+msgid "Delete Files"
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:389
+msgid "Describe where this track appears within the release."
+msgstr ""
+
+#: src/main.cpp:65 src/main.cpp:66 src/main.cpp:67
+msgid "Developer"
+msgstr ""
+
+#: src/widgets/SettingsView/SettingsDialog.qml:33
+msgid "Disabled"
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:244
+msgid "Discard Changes"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:548 src/widgets/MetadataDialog.qml:34
+msgid "Edit Metadata"
+msgstr ""
+
+#: src/widgets/SettingsView/SettingsDialog.qml:37
+msgid "End of current track"
+msgstr ""
+
+#: src/widgets/SettingsView/SettingsDialog.qml:38
+msgid "End of playlist"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:721
+msgid "Favorites"
+msgstr ""
+
+#: src/widgets/VVaveTable/VVaveTable.qml:143
+msgid "Filter"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:743
+msgid "Filter results"
+msgstr ""
+
+#: src/widgets/SettingsView/SettingsDialog.qml:198
+msgid "Focus View"
+msgstr ""
+
+#: src/widgets/SettingsView/SettingsDialog.qml:193
+msgid "General"
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:400
+msgid "Genre"
+msgstr ""
+
+#: src/widgets/VVaveTable/VVaveTable.qml:162
+msgid "Genre Ascending"
+msgstr ""
+
+#: src/widgets/VVaveTable/VVaveTable.qml:162
+msgid "Genre Descending"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:534 src/widgets/VVaveTable/TableMenu.qml:67
+msgid "Go to Album"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:522 src/widgets/VVaveTable/TableMenu.qml:60
+msgid "Go to Artist"
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:320
+msgid "Identify the track and the album it belongs to."
+msgstr ""
+
+#: src/widgets/SettingsView/SettingsDialog.qml:199
+msgid "Make the focus view the default."
+msgstr ""
+
+#: src/widgets/LibraryView.qml:1003
+msgid "Mark tracks as favorites to see them here"
+msgstr ""
+
+#: src/main.qml:331
+msgid "Missing file"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:1112
+msgid "No Albums!"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:1111
+msgid "No Artists!"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:1000
+msgid "No Favorites!"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:1001
+msgid "No Tracks!"
+msgstr ""
+
+#: src/main.qml:667
+msgid "Nothing Playing"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:1187
+msgid "Nothing to play!"
+msgstr ""
+
+#: src/widgets/MainPlaylist/MainPlaylist.qml:90
+msgid "Open Playlist from File"
+msgstr ""
+
+#: src/main.cpp:60
+msgid "Organize and listen to your music."
+msgstr ""
+
+#: src/widgets/SelectionBar.qml:28
+msgid "Play"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:663
+msgid "Play All"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:495 src/widgets/VVaveTable/TableMenu.qml:41
+msgid "Play Next"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:659
+msgid "Play all"
+msgstr ""
+
+#: src/main.qml:602
+msgid "Play and pause"
+msgstr ""
+
+#: src/widgets/MainPlaylist/MainPlaylist.qml:181
+msgid "Play videos from your library to build a playlist."
+msgstr ""
+
+#: src/widgets/SettingsView/SettingsDialog.qml:243
+msgid "Playback"
+msgstr ""
+
+#: src/widgets/MainPlaylist/MainPlaylist.qml:148
+msgid "Playback Mode: Normal"
+msgstr ""
+
+#: src/widgets/MainPlaylist/MainPlaylist.qml:148
+msgid "Playback Mode: Shuffle"
+msgstr ""
+
+#: src/services/local/powermanagementinterface.cpp:126
+msgctxt "explanation for sleep inhibit during play of music"
+msgid "Playing music"
+msgstr ""
+
+#: src/widgets/MainPlaylist/MainPlaylist.qml:180
+msgid "Playlist is Empty"
+msgstr ""
+
+#: src/widgets/MainPlaylist/MainPlaylist.qml:399
+msgid "Playlist loaded"
+msgstr ""
+
+#: src/widgets/MainPlaylist/MainPlaylist.qml:428
+msgid "Playlist saved"
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:388
+msgid "Release Details"
+msgstr ""
+
+#: src/main.qml:314 src/widgets/SettingsView/SettingsDialog.qml:180
+msgid "Remove"
+msgstr ""
+
+#: src/widgets/SettingsView/SettingsDialog.qml:175
+msgid "Remove Source"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:507 src/widgets/VVaveTable/TableMenu.qml:51
+msgid "Remove from Favorites"
+msgstr ""
+
+#: src/widgets/MainPlaylist/MainPlaylist.qml:121
+msgid "Repeat: All"
+msgstr ""
+
+#: src/widgets/MainPlaylist/MainPlaylist.qml:120
+msgid "Repeat: Off"
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:187
+msgid "Save"
+msgstr ""
+
+#: src/widgets/MainPlaylist/MainPlaylist.qml:99
+msgid "Save Playlist to File"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:783 src/widgets/LibraryView.qml:789
+msgid "Search"
+msgstr ""
+
+#: src/widgets/VVaveTable/VVaveTable.qml:176
+msgid "Search tracks"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:481 src/widgets/VVaveTable/TableMenu.qml:28
+msgid "Select"
+msgstr ""
+
+#: src/main.qml:451
+msgid "Settings"
+msgstr ""
+
+#: src/main.qml:444 src/widgets/SettingsView/ShortcutsDialog.qml:26
+msgid "Shortcuts"
+msgstr ""
+
+#: src/widgets/SettingsView/SettingsDialog.qml:230
+msgid ""
+"Show artwork and fetch missing album and artist covers from online services."
+msgstr ""
+
+#: src/widgets/SettingsView/SettingsDialog.qml:215
+msgid "Show the title of albums and artists in the grid view."
+msgstr ""
+
+#: src/widgets/SettingsView/SettingsDialog.qml:247
+msgid "Sleep Timer"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:683
+msgid "Songs"
+msgstr ""
+
+#: src/widgets/SettingsView/SettingsDialog.qml:324
+msgid "Sources"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:1188
+msgid "Start putting together your playlist."
+msgstr ""
+
+#: src/widgets/SettingsView/SettingsDialog.qml:248
+msgid ""
+"Stop playback after a selected amount of time or when the playlist finishes."
+msgstr ""
+
+#: src/widgets/MainPlaylist/MainPlaylist.qml:206
+msgid "Syncing to "
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:239
+msgid "The metadata has changed. Do you want to discard your changes?"
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:401
+msgid "The musical style used to categorize the track."
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:332
+msgid "The name of this track."
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:350
+msgid "The primary performer of this track."
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:368
+msgid "The release that contains this track."
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:419
+msgid "The track position within the album."
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:439
+msgid "The year this track or album was released."
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:331
+msgid "Title"
+msgstr ""
+
+#: src/widgets/VVaveTable/VVaveTable.qml:152
+msgid "Title Ascending"
+msgstr ""
+
+#: src/widgets/VVaveTable/VVaveTable.qml:152
+msgid "Title Descending"
+msgstr ""
+
+#: src/widgets/SettingsView/SettingsDialog.qml:214
+msgid "Titles"
+msgstr ""
+
+#: src/widgets/LibraryView.qml:615 src/widgets/LibraryView.qml:621
+msgid "Toggle Sidebar"
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:418
+msgid "Track Number"
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:341
+msgid "Track title"
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:238
+msgid "Unsaved Changes"
+msgstr ""
+
+#: src/main.cpp:58
+msgid "Vvave"
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:438
+msgid "Year"
+msgstr ""
+
+#: src/widgets/MetadataDialog.qml:410
+msgid "e.g. Jazz"
+msgstr ""
+
+#: src/main.cpp:62
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr ""

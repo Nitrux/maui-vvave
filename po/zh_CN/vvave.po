@@ -1,7 +1,8 @@
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/maui-vvave/issues\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
 "PO-Revision-Date: 2024-04-22 16:05\n"
 "Last-Translator: \n"
@@ -11,644 +12,958 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Crowdin-Project: kdeorg\n"
-"X-Crowdin-Project-ID: 269464\n"
-"X-Crowdin-Language: zh-CN\n"
 "X-Crowdin-File: /kf6-trunk/messages/vvave/vvave.pot\n"
 "X-Crowdin-File-ID: 56970\n"
+"X-Crowdin-Language: zh-CN\n"
+"X-Crowdin-Project: kdeorg\n"
+"X-Crowdin-Project-ID: 269464\n"
+"X-Generator: TolkTolk\n"
 
-#: src/main.cpp:78
-#, kde-format
-msgid "Organize and listen to your music."
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["dbaa1c565cb1f1085c5734b1214918b61daae6907d44553b76d82cc81046e8aa",
+# "contextual:97f7d70c83fe1e13050c44a36451a6b5d01e9217b84c2346740a24dff6f6c440"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:34
+msgid "15 minutes"
+msgstr "15分钟"
 
-#: src/main.cpp:83 src/main.cpp:84
-#, kde-format
-msgid "Developer"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["859757ea792a73da5759af900efdf0cb711a32105a6ffc5e2acf076408b8fb28",
+# "contextual:c6aca40e369f7f4691a9e551794ab8155fd5dd13e35c9b973b4b97162aec72e9"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:35
+msgid "30 minutes"
+msgstr "30分钟"
 
-#: src/main.qml:331 src/main.qml:480 src/widgets/VVaveTable/VVaveTable.qml:158
-#: src/widgets/PlaylistsView/PlaylistsViewModel.qml:61
-#: src/widgets/SelectionBar.qml:71
-#, kde-format
-msgid "Remove"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fd70a9cdcc5cab82bb336df661b7869912081b41329ce2e680bd2c9ad1c94750",
+# "contextual:59314c076d98a5002b418e677254beb245d560bf989162278e127b2b190dd08c"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:36
+msgid "60 minutes"
+msgstr "60分钟"
 
-#: src/main.qml:350
-#, kde-format
-msgid "Missing file"
-msgstr ""
-
-#: src/main.qml:412
-#, kde-format
-msgid "Are you sure you want to stop the music playing and exit?"
-msgstr "您确定要停止播放音乐并退出吗？"
-
-#: src/main.qml:424 src/widgets/SettingsView/SettingsDialog.qml:87
-#, kde-format
-msgid "Ask before closing if music is playing"
-msgstr "如果音乐正在播放时退出则询问"
-
-#: src/main.qml:432
-#, kde-format
-msgid "Save current playlist session"
-msgstr "保存当前播放列表会话"
-
-#: src/main.qml:473 src/widgets/VVaveTable/VVaveTable.qml:151
-#, kde-format
-msgid "Remove track"
-msgid_plural "Remove %1 tracks"
-msgstr[0] ""
-
-#: src/main.qml:474
-#, kde-format
-msgid ""
-"Are you sure you want to remove these files? This action can not be undone."
-msgstr ""
-
-#: src/main.qml:490 src/widgets/VVaveTable/VVaveTable.qml:171
-#: src/widgets/SleepTimerDialog.qml:154
-#, kde-format
-msgid "Cancel"
-msgstr ""
-
-#: src/main.qml:524
-#, kde-format
-msgid "Saved"
-msgstr ""
-
-#: src/main.qml:524
-#, kde-format
-msgid "Track added to playlist"
-msgstr ""
-
-#: src/main.qml:551 src/widgets/SleepTimerDialog.qml:11
-#, kde-format
-msgid "Sleep Timer"
-msgstr ""
-
-#: src/main.qml:560 src/widgets/SettingsView/ShortcutsDialog.qml:12
-#, kde-format
-msgid "Shortcuts"
-msgstr ""
-
-#: src/main.qml:567
-#, kde-format
-msgid "Settings"
-msgstr ""
-
-#: src/main.qml:574
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["52d25a9e30ba94f1fd31be6b2c885f95566ace7516e4351333d96a9fa3d5689e",
+# "contextual:4b00fdb7a9612a86b5e1bba4174e7183b3e118056da825538eafe0cc2eaaa98c"]]
+#: src/main.qml:458
 msgid "About"
-msgstr ""
+msgstr "关于"
 
-#: src/main.qml:618
-#, kde-format
-msgid "Toogle SideBar"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7a8a11ead50742a2a0a7258309a42663a29f9354a6cc313c407fb0be8ee35001",
+# "contextual:abd436f78140bb606ff9e369cc8ac02d5bd48ed3fd327459299a102aeaa873ca"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:362
+msgid "Add"
+msgstr "添加"
 
-#: src/main.qml:648
-#, kde-format
-msgid "Play and pause"
-msgstr ""
-
-#: src/main.qml:658
-#, kde-format
-msgid "Next"
-msgstr ""
-
-#: src/main.qml:765
-#, kde-format
-msgid "Songs"
-msgstr ""
-
-#: src/main.qml:785 src/widgets/AlbumsView.qml:76
-#, kde-format
-msgid "Albums"
-msgstr ""
-
-#: src/main.qml:792
-#, kde-format
-msgid "No Albums!"
-msgstr ""
-
-#: src/main.qml:793 src/main.qml:817 src/widgets/TracksView.qml:20
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9520b14cd4364b789e1705e7aa6a68b5916aabea1f875e7d3bbfd7cd720ce4fc",
+# "contextual:d64a8475c77782364e6bcdceb6b6f68a18d136b50df61e5e8a131955b0ab9c57"]]
+#: src/widgets/LibraryView.qml:1004 src/widgets/LibraryView.qml:1113
 msgid "Add new music sources"
-msgstr ""
+msgstr "添加新的音乐资源"
 
-#: src/main.qml:809 src/widgets/AlbumsView.qml:76
-#, kde-format
-msgid "Artists"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5c662104bb5a93768335e7d5a1c5bb3127e11b32e21c92c09fbf1b82aaa5ef47",
+# "contextual:783201cb9e238f9ad6d277fff2f88a829b39a91ba0cb4900b836fb648dc045e3"]]
+#: src/widgets/LibraryView.qml:507 src/widgets/VVaveTable/TableMenu.qml:51
+msgid "Add to Favorites"
+msgstr "添加到收藏夹"
 
-#: src/main.qml:816
-#, kde-format
-msgid "No Artists!"
-msgstr ""
-
-#: src/main.qml:834 src/widgets/SelectionBar.qml:46
-#, kde-format
-msgid "Tags"
-msgstr ""
-
-#: src/main.qml:843
-#, kde-format
-msgid "Folders"
-msgstr ""
-
-#: src/models/playlists/playlistsmodel.cpp:117
-#, kde-format
-msgid "Most Played"
-msgstr ""
-
-#: src/models/playlists/playlistsmodel.cpp:124
-#, kde-format
-msgid "Random Tracks"
-msgstr ""
-
-#: src/models/playlists/playlistsmodel.cpp:131
-#, kde-format
-msgid "Recent Tracks"
-msgstr ""
-
-#: src/models/playlists/playlistsmodel.cpp:138
-#, kde-format
-msgid "Never Played"
-msgstr ""
-
-#: src/models/playlists/playlistsmodel.cpp:145
-#, kde-format
-msgid "Classic Tracks"
-msgstr ""
-
-#: src/services/local/powermanagementinterface.cpp:173
-#: src/services/local/powermanagementinterface.cpp:223
-#, kde-format
-msgctxt "explanation for sleep inhibit during play of music"
-msgid "Playing music"
-msgstr ""
-
-#: src/widgets/AlbumsView.qml:35 src/widgets/FoldersView/FoldersView.qml:54
-#: src/widgets/TracksView.qml:25
-#, kde-format
-msgid "Add sources"
-msgstr ""
-
-#: src/widgets/AlbumsView.qml:70
-#, kde-format
-msgid "This list is empty"
-msgstr ""
-
-#: src/widgets/VVaveGrid/VVaveGrid.qml:47 src/widgets/VVaveTable/VVaveTable.qml:110
-#: src/widgets/CloudView/CloudView.qml:24
-#: src/widgets/PlaylistsView/PlaylistsViewModel.qml:94
-#, kde-format
-msgid "Filter"
-msgid_plural "Filter %1 albums"
-msgstr[0] ""
-
-#: src/widgets/VVaveTable/VVaveTable.qml:76
-#, kde-format
-msgid "Shuffle Play"
-msgstr ""
-
-#: src/widgets/VVaveTable/VVaveTable.qml:83 src/widgets/TracksGroup.qml:47
-#, kde-format
-msgid "Play All"
-msgstr ""
-
-#: src/widgets/VVaveTable/VVaveTable.qml:90 src/widgets/TracksGroup.qml:55
-#, kde-format
-msgid "Append All"
-msgstr ""
-
-#: src/widgets/VVaveTable/VVaveTable.qml:152
-#, kde-format
-msgid ""
-"Are you sure you want to delete the file from your computer? This action can "
-"not be undone."
-msgstr ""
-
-#: src/widgets/VVaveTable/VVaveTable.qml:185 src/widgets/TracksGroup.qml:68
-#, kde-format
-msgid "Go to Artist"
-msgstr ""
-
-#: src/widgets/VVaveTable/VVaveTable.qml:192 src/widgets/TracksGroup.qml:75
-#, kde-format
-msgid "Go to Album"
-msgstr ""
-
-#: src/widgets/VVaveTable/TableMenu.qml:36
-#, kde-format
-msgid "Fav it"
-msgstr ""
-
-#: src/widgets/VVaveTable/TableMenu.qml:36
-#, kde-format
-msgid "UnFav it"
-msgstr ""
-
-#: src/widgets/VVaveTable/TableMenu.qml:46
-#: src/widgets/PlaylistsView/PlaylistsViewModel.qml:53
-#, kde-format
-msgid "Edit"
-msgstr ""
-
-#: src/widgets/VVaveTable/TableMenu.qml:56 src/widgets/FocusView.qml:527
-#: src/widgets/SelectionBar.qml:54
-#, kde-format
-msgid "Share"
-msgstr ""
-
-#: src/widgets/VVaveTable/TableMenu.qml:66
-#, kde-format
-msgid "Add to '%1'"
-msgstr "添加到“%1”"
-
-#: src/widgets/VVaveTable/TableMenu.qml:76
-#, kde-format
-msgid "Add to playlist"
-msgstr ""
-
-#: src/widgets/VVaveTable/TableMenu.qml:86
-#, kde-format
-msgid "Select"
-msgstr ""
-
-#: src/widgets/VVaveTable/TableMenu.qml:99
-#, kde-format
-msgid "Play Next"
-msgstr ""
-
-#: src/widgets/VVaveTable/TableMenu.qml:124
-#, kde-format
-msgid "Show in Folder"
-msgstr ""
-
-#: src/widgets/VVaveTable/TableMenu.qml:150
-#, kde-format
-msgid "Delete"
-msgstr ""
-
-#: src/widgets/CloudView/CloudView.qml:39
-#, kde-format
-msgid "Opps!"
-msgstr ""
-
-#: src/widgets/CloudView/CloudView.qml:40
-#, kde-format
-msgid ""
-"You don't have an account set up.\n"
-"You can set up your account now by clicking here or under the Accounts "
-"options in the main menu"
-msgstr ""
-
-#: src/widgets/FocusView.qml:163
-#, kde-format
-msgid "Find"
-msgstr ""
-
-#: src/widgets/FocusView.qml:205
-#, kde-format
-msgid "No Results!"
-msgstr ""
-
-#: src/widgets/FocusView.qml:206
-#, kde-format
-msgid "Try with something else"
-msgstr ""
-
-#: src/widgets/FocusView.qml:245 src/widgets/MainPlaylist/MainPlaylist.qml:149
-#, kde-format
-msgid "Start putting together your playlist."
-msgstr ""
-
-#: src/widgets/FocusView.qml:499
-#, kde-format
-msgid "Info"
-msgstr ""
-
-#: src/widgets/FocusView.qml:518
-#, kde-format
-msgid "Mini Mode"
-msgstr ""
-
-#: src/widgets/FocusView.qml:536
-#, kde-format
-msgid "Save"
-msgstr ""
-
-#: src/widgets/FoldersView/FoldersView.qml:36
-#, kde-format
-msgid "Filter %1 folder"
-msgid_plural "Filter %1 folders"
-msgstr[0] ""
-
-#: src/widgets/FoldersView/FoldersView.qml:50
-#, kde-format
-msgid "No Folders!"
-msgstr ""
-
-#: src/widgets/FoldersView/FoldersView.qml:51
-#, kde-format
-msgid "Add new music to your sources to browse by folders"
-msgstr ""
-
-#: src/widgets/FoldersView/FoldersView.qml:138 src/widgets/TracksView.qml:19
-#, kde-format
-msgid "No Tracks!"
-msgstr ""
-
-#: src/widgets/FoldersView/FoldersView.qml:139
-#, kde-format
-msgid "This source folder seems to be empty!"
-msgstr ""
-
-#: src/widgets/InfoView/InfoView.qml:34
-#, kde-format
-msgid "Artist Info"
-msgstr ""
-
-#: src/widgets/InfoView/InfoView.qml:61
-#, kde-format
-msgid "Album Info"
-msgstr ""
-
-#: src/widgets/MainPlaylist/MainPlaylist.qml:239
-#, kde-format
-msgid "Syncing to "
-msgstr ""
-
-#: src/widgets/MetadataDialog.qml:41
-#, kde-format
-msgid "Metadata"
-msgstr ""
-
-#: src/widgets/MetadataDialog.qml:42
-#, kde-format
-msgid "Embedded metadata info."
-msgstr ""
-
-#: src/widgets/MetadataDialog.qml:46
-#, kde-format
-msgid "Track Title"
-msgstr ""
-
-#: src/widgets/MetadataDialog.qml:58
-#, kde-format
-msgid "Artist"
-msgstr ""
-
-#: src/widgets/MetadataDialog.qml:71
-#, kde-format
-msgid "Album"
-msgstr ""
-
-#: src/widgets/MetadataDialog.qml:84
-#, kde-format
-msgid "Track"
-msgstr ""
-
-#: src/widgets/MetadataDialog.qml:97
-#, kde-format
-msgid "Genre"
-msgstr ""
-
-#: src/widgets/MetadataDialog.qml:110
-#, kde-format
-msgid "Year"
-msgstr ""
-
-#: src/widgets/MetadataDialog.qml:123
-#, kde-format
-msgid "Comment"
-msgstr ""
-
-#: src/widgets/PlaylistsView/PlaylistsView.qml:57
-#, kde-format
-msgid "Your playlist is empty. Start adding new music to it"
-msgstr ""
-
-#: src/widgets/PlaylistsView/PlaylistsView.qml:68
-#, kde-format
-msgid "Remove from playlist"
-msgstr ""
-
-#: src/widgets/PlaylistsView/PlaylistsViewModel.qml:24
-#, kde-format
-msgid "No Playlists!"
-msgstr ""
-
-#: src/widgets/PlaylistsView/PlaylistsViewModel.qml:25
-#, kde-format
-msgid "Start creating new custom playlists"
-msgstr ""
-
-#: src/widgets/PlaylistsView/PlaylistsViewModel.qml:35
-#, kde-format
-msgid "Remove '%1'?"
-msgstr ""
-
-#: src/widgets/PlaylistsView/PlaylistsViewModel.qml:36
-#, kde-format
-msgid ""
-"Are you sure you want to remove this tag? This operation can not be undone."
-msgstr ""
-
-#: src/widgets/SelectionBar.qml:28
-#, kde-format
-msgid "Play"
-msgstr ""
-
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["21c50d7f6250ce445702cca68f10305581a1f14fd9c2b41a901ae9306bfa3b7c",
+# "contextual:a233bf159d2e58157546d9d50332596061c7e7217729a545d18e277b7e768941"]]
 #: src/widgets/SelectionBar.qml:39
-#, kde-format
-msgid "Append"
-msgstr ""
+msgid "Add to Playlist"
+msgstr "添加到播放列表"
 
-#: src/widgets/SelectionBar.qml:61
-#, kde-format
-msgid "Queue"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9e070772b1850c0b1acd2d999da287434fb2520f494345e337945c514e2c6c93",
+# "contextual:cc8840bd598668a4aec4ab0c8ad4a29da94dd7d1c2b8f2540fbc85d76d2b42eb"]]
+#: src/widgets/MetadataDialog.qml:367
+msgid "Album"
+msgstr "专辑"
 
-#: src/widgets/SettingsView/SettingsDialog.qml:38
-#, kde-format
-msgid "Remove source"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fc549fa81f5bd5771cff7ce0072051d154c54f00e8fa5e746403fade3afe3f6a",
+# "contextual:a28a235d0f7a4c1f50093bb3bb6f8b3bd3d9c124c271ce93f81afd03fab83bfe"]]
+#: src/widgets/MetadataDialog.qml:302
+msgid "Album artwork"
+msgstr "专辑封面图片"
 
-#: src/widgets/SettingsView/SettingsDialog.qml:39
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4cea59dbe1d68b6b04db938e751151f189a60e8da68760f562946d2b2e9a515e",
+# "contextual:252155a919dfbdadb261db23cafe529795e58b201c26cf9d150252a59c9e1148"]]
+#: src/widgets/MetadataDialog.qml:377
+msgid "Album title"
+msgstr "专辑名称"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9e070772b1850c0b1acd2d999da287434fb2520f494345e337945c514e2c6c93",
+# "contextual:14db4b58d3d0b204c5664990d3e51a78b0839f671083ad105ceb9d44191c312b"]]
+#: src/widgets/LibraryView.qml:694
+msgid "Albums"
+msgstr "专辑"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b989416d32a13f8ea16188904cc92b2973f60284fa8ffd2223eaff3071237186",
+# "contextual:b2c044838b06909c450deceead316e5e445c495293650047a89554c0e003e182"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:176
 msgid ""
 "Are you sure you want to remove the source: \n"
 "%1"
 msgstr ""
+"您确定要删除来源：\n"
+"%1吗？"
 
-#: src/widgets/SettingsView/SettingsDialog.qml:55
-#, kde-format
-msgid "Playback"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8104520f6e69796dcb3668e5b07e19460e659c2a9c60c54ded5fd72b4bcfd3b6",
+# "contextual:042087ddc1dc392eb4c44461135631bfb3be99b007ec1a26327176718fc189c6"]]
+#: src/widgets/MetadataDialog.qml:349
+msgid "Artist"
+msgstr "艺术家"
 
-#: src/widgets/SettingsView/SettingsDialog.qml:60
-#, kde-format
-msgid "Save & Restore Session"
-msgstr "保存并恢复会话"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e50acfb6421ef2c7182c0aae701e53fec098c8786e750ac32977aa1017f09288",
+# "contextual:21d0ed9f4740674c0fbaa6b2ca996790d7881b3a7cee706c9bea445fc5991b68"]]
+#: src/widgets/MetadataDialog.qml:359
+msgid "Artist name"
+msgstr "艺术家姓名"
 
-#: src/widgets/SettingsView/SettingsDialog.qml:61
-#, kde-format
-msgid "Resume the last session playlist."
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8104520f6e69796dcb3668e5b07e19460e659c2a9c60c54ded5fd72b4bcfd3b6",
+# "contextual:a0083a20a5c612e49a476f00d14bb1d1c7c79e9a82e0b6bfa3e0a5e2a1b75e70"]]
+#: src/widgets/LibraryView.qml:708
+msgid "Artists"
+msgstr "艺术家"
 
-#: src/widgets/SettingsView/SettingsDialog.qml:73
-#, kde-format
-msgid "Volume"
-msgstr ""
-
-#: src/widgets/SettingsView/SettingsDialog.qml:74
-#, kde-format
-msgid "Show volume controls."
-msgstr ""
-
-#: src/widgets/SettingsView/SettingsDialog.qml:86
-#, kde-format
-msgid "Exiting"
-msgstr "退出"
-
-#: src/widgets/SettingsView/SettingsDialog.qml:100
-#, kde-format
-msgid "Output"
-msgstr "输出"
-
-#: src/widgets/SettingsView/SettingsDialog.qml:101
-#, kde-format
-msgid "Preferred output source"
-msgstr "首选输出源"
-
-#: src/widgets/SettingsView/SettingsDialog.qml:115
-#, kde-format
-msgid "Collection"
-msgstr ""
-
-#: src/widgets/SettingsView/SettingsDialog.qml:120
-#, kde-format
-msgid "Fetch Artwork"
-msgstr ""
-
-#: src/widgets/SettingsView/SettingsDialog.qml:121
-#, kde-format
-msgid ""
-"Gathers album and artists artworks from online services: LastFM, Spotify, "
-"MusicBrainz, iTunes, Genius, and others."
-msgstr ""
-
-#: src/widgets/SettingsView/SettingsDialog.qml:133
-#, kde-format
-msgid "Auto Scan"
-msgstr ""
-
-#: src/widgets/SettingsView/SettingsDialog.qml:134
-#, kde-format
-msgid ""
-"Scan all the music sources on startup to keep your collection up to date."
-msgstr ""
-
-#: src/widgets/SettingsView/SettingsDialog.qml:147
-#, kde-format
-msgid "General"
-msgstr ""
-
-#: src/widgets/SettingsView/SettingsDialog.qml:152
-#, kde-format
-msgid "Focus View"
-msgstr ""
-
-#: src/widgets/SettingsView/SettingsDialog.qml:153
-#, kde-format
-msgid "Make the focus view the default."
-msgstr ""
-
-#: src/widgets/SettingsView/SettingsDialog.qml:168
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["eab4f8200b09dfaa0a26ae17f31ea05d47590eba210d34a820bf54aa541e47d6",
+# "contextual:cf7d932dd2a8d9df82c819177baf6e381aebf39e3df9fb45812b75d7b0ba52e3"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:229
 msgid "Artwork"
-msgstr ""
+msgstr "封面图片"
 
-#: src/widgets/SettingsView/SettingsDialog.qml:169
-#, kde-format
-msgid "Show the cover artwork for the tracks."
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["90cbdb23052b7cdce18990bce7cedd3245fffdffb6996189ad7abf3298809402",
+# "contextual:c8ccaee9c58e5215bee6200448bdd5fa7321c78c1192009e2e440a76c777d981"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:267
+msgid "Audio Backend"
+msgstr "音频输出后端"
 
-#: src/widgets/SettingsView/SettingsDialog.qml:184
-#, kde-format
-msgid "Titles"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["572cf45ba43634b3448aadbc48d5398a1b32ad8a97bf42b689c394de222c30a1",
+# "contextual:54a261ec5e1326fa8e0ed3c4cf8483f154bb3b1b3ac09a2a85f830f857f52548"]]
+#: src/widgets/LibraryView.qml:639 src/widgets/LibraryView.qml:643
+msgid "Back"
+msgstr "返回"
 
-#: src/widgets/SettingsView/SettingsDialog.qml:185
-#, kde-format
-msgid "Show the title of albums and artists in the grid view."
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e8df058725699a17c279f209cc6b37487f5e0a96e81b1ea3710e45cba354bf90",
+# "contextual:6aff20ff7e7497cb815749a9ab331298c93d6d6a57c0060484711f048161a4d5"]]
+#: src/widgets/MetadataDialog.qml:319
+msgid "Basic Information"
+msgstr "基本信息"
 
-#: src/widgets/SettingsView/SettingsDialog.qml:201
-#, kde-format
-msgid "Sources"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2cd0f3be8738a86cede1a1452f874f31d569864bbb00cacd4130990f4610cb5c",
+# "contextual:d502625aebee209c754aba987e670222b839d12b85852ce3ffbb8e1365a2ff34"]]
+#: src/widgets/MetadataDialog.qml:182
+msgid "Cancel"
+msgstr "取消"
 
-#: src/widgets/SettingsView/SettingsDialog.qml:238
-#, kde-format
-msgid "Add"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c11330b85234f9c0ad4090462673fec35602b2917cdcfcb192cba692c5fe8d64",
+# "contextual:16ec83f31d4d4a050a1d4997ae2551413d76c02c9017ea9f1850ee1d2d2977cf"]]
+#: src/widgets/MetadataDialog.qml:307
+msgid "Choose"
+msgstr "选择"
 
-#: src/widgets/SettingsView/SettingsDialog.qml:256
-#, kde-format
-msgid "Scan now"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["69015e7410bf7f1f136879bada61a62995ef082d778c7be9727d7f25e49407bc",
+# "contextual:04c6b16049bd4bfa34d28f021f508cad7d3537a1a8182d7a32676bba88511928"]]
+#: src/widgets/MetadataDialog.qml:303
+msgid ""
+"Choose a JPEG or PNG image. It will be embedded in this track and shown for "
+"the album."
+msgstr "选择一张JPEG或PNG图片。它将会被嵌入到这条曲目中，并显示在专辑页面上。"
 
-#: src/widgets/SettingsView/ShortcutsDialog.qml:26
-#: src/widgets/SettingsView/ShortcutsDialog.qml:39
-#, kde-format
-msgid "Unknown"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["eb70e6c6ed1fffe3dfe0b805d1aaa329107893d447ef53c26bf3c5410642927d",
+# "contextual:1e3b1ca7c16eb05b52cfc0e37318cb99620989b7aab065ab1a43ec9ac35157c3"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:268
+msgid "Choose the audio output backend used for playback."
+msgstr "选择用于播放的音频输出后端"
 
-#: src/widgets/SleepTimerDialog.qml:32
-#, kde-format
-msgid "15 minutes"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4abff499036621e3114bf1b3927e4eed12a8b432bab3986f9c1fcf532ddd6a55",
+# "contextual:43a1974453712d3474ffdb825d5a39f15abeb7f2e13ba45ff7d0b5b341a65be6"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:56
+msgid "Clear Playlist"
+msgstr "清除播放列表"
 
-#: src/widgets/SleepTimerDialog.qml:49
-#, kde-format
-msgid "30 minutes"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fd4b9e3b6c685bae8320db0d59bf2cc60f927288988d98b5e53ca7aeba370bfc",
+# "contextual:1bfead007a9a7ac25a0d657e66f05a17ac7c42af40ae3e0713c822820fbd1b1f"]]
+#: src/widgets/MetadataDialog.qml:245
+msgid "Continue Editing"
+msgstr "继续编辑"
 
-#: src/widgets/SleepTimerDialog.qml:67
-#, kde-format
-msgid "1 hour"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a643202192e69d38698040b77ae07f1e949a32af8ee831b6a7f5d97375100179",
+# "contextual:5679eca0ef83a4ecdaceb04929b6bdc03135960f97c0e3a3f0f8bdac13d85c7b"]]
+#: src/widgets/LibraryView.qml:562 src/widgets/VVaveTable/TableMenu.qml:76
+msgid "Copy Path to Clipboard"
+msgstr "复制路径到剪贴板"
 
-#: src/widgets/SleepTimerDialog.qml:85
-#, kde-format
-msgid "End of track"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c97052faaa7707362e42082ddfbde0586e5aba7355ff2c89d4ea0513a2671b5e",
+# "contextual:9d19bab3b85a208d7bf01a4f67b67c5e65520058de01927cd9406e69e75d2ea5"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:401
+msgid "Could not open playlist"
+msgstr "无法打开播放列表"
 
-#: src/widgets/SleepTimerDialog.qml:103
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a6b04c8eb19a915fe239feb2e1c969f4b95b2a98a3eacd27a61b9a12741d8a35",
+# "contextual:3bdc670809e46a4bca4cacc0f059052f17cfa72335240d097302c006a99aedd4"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:430
+msgid "Could not save playlist"
+msgstr "无法保存播放列表"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2f9daa828907b93ff8a00d41a16828e0c6388bf3a95dadf816c8ee9c3bdac37d",
+# "contextual:02555877aa514e021a595955527bb5e27560e1a6f83996c5456f759a1424a212"]]
+#: src/widgets/VVaveTable/TableMenu.qml:98
+msgid "Delete"
+msgstr "删除"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["88f47860e77d1b7a730046a04aa45452a9dd6bd375df7b721ded51c632d657ca",
+# "contextual:855642ea786e6855187e1b7e0946b54f1acc982088d9b26d5227b2090c0f8e6c"]]
+#: src/widgets/SelectionBar.qml:46
+msgid "Delete Files"
+msgstr "删除文件"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d3b18385924bacd8a0120ea53e1586729b1ca415a7f5d3a98665593815d0ef84",
+# "contextual:838990d05e518619befe0eae221984f63f1f543cd95a43191a31adfc0f965d7a"]]
+#: src/widgets/MetadataDialog.qml:389
+msgid "Describe where this track appears within the release."
+msgstr "描述这条曲目在发行物中的位置。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["38084d301e3f1a31f3d1b97e95454b22615eeb3fd9d79713a8a3e64099d24f9e",
+# "contextual:73362a36a2e053f551a5e8afb37218ed8be60ec0821ee36327aae913dbfdda6d"]]
+#: src/main.cpp:65 src/main.cpp:66 src/main.cpp:67
+msgid "Developer"
+msgstr "开发者"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7df5c456c765e4c30da0afd87be09c7056c30c99acac52ceb15d4acea400c9fd",
+# "contextual:56529f4db821636a740b2a77d27753a00453b8632a0ac4e5d8e1b1e259af7677"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:33
+msgid "Disabled"
+msgstr "禁用"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ef804eda908b10f107936dd34c9af04db93ebff37273e96b465f544400042031",
+# "contextual:10af6b522b3ec9961a143c6eea08593527f953450dc50a8983043d3c199fdf00"]]
+#: src/widgets/MetadataDialog.qml:244
+msgid "Discard Changes"
+msgstr "放弃更改"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a7c1dee4496868acbd4143779db6599bd14167c67254a8df28e5ee08b5dd8859",
+# "contextual:61dc0bab50a29d4dab4f147b26a4512cf90c341d34eff58b8efd0cde48bd9e78"]]
+#: src/widgets/LibraryView.qml:548 src/widgets/MetadataDialog.qml:34
+msgid "Edit Metadata"
+msgstr "编辑元数据"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0dca4ff879ca61d0a07cc371607c7770c22a81c1c5f2661236fe07aba9114668",
+# "contextual:ecd9cf9c21306fbfa616dc89293c72acf2a682420f817a7246ae20d6b25fb701"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:37
+msgid "End of current track"
+msgstr "当前曲目结束"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cb1aa17056bb127222003f4c176209dc0837b6578fa4b70c465522a562c74411",
+# "contextual:e1c70ed30f3419b97f46d7ba43013f3b1a7bafbdcb40b9f24979ea55b039f5c8"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:38
 msgid "End of playlist"
-msgstr ""
+msgstr "播放列表结束"
 
-#: src/widgets/SleepTimerDialog.qml:123
-#, kde-format
-msgid "Off"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["796d20e915884195ff1eb6db3affd79b52f15a975f2c0f9c32faeb6ebd62117f",
+# "contextual:f0b2a86a31aef391781684f154581987778a6cb8892f4ff90858adad110887f1"]]
+#: src/widgets/LibraryView.qml:721
+msgid "Favorites"
+msgstr "收藏夹"
 
-#: src/widgets/SleepTimerDialog.qml:145
-#, kde-format
-msgid "Close application after"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b5f15473fdc0fefe54938ded6af1586874e43b8b6012627bf5fb325f75912cc3",
+# "contextual:749971547069d09fc0bc3e40d7f135b578c442ca44976b4a8feae8f2dbb47964"]]
+#: src/widgets/VVaveTable/VVaveTable.qml:143
+msgid "Filter"
+msgstr "筛选"
 
-#: src/widgets/SleepTimerDialog.qml:160
-#, kde-format
-msgid "Set"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["80aaffca2b0aed2d1fb7375b8305bb1617a821f6e427f460d56bf50fbc797a21",
+# "contextual:6c69b81d02ad2ba724f4edbb0630c3ac408be38b9b3e49f70d377a3494076888"]]
+#: src/widgets/LibraryView.qml:743
+msgid "Filter results"
+msgstr "过滤结果"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["884af59da5b5fdb9c169797f84bee736499b18a47281fbb358f685e94623a196",
+# "contextual:363d1a9bd6b46b77f63940afef8ef007792b082a52ccd18fd50421b0490c7cbd"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:198
+msgid "Focus View"
+msgstr "将焦点视图设为默认"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d4743efb124c5c38d5b91815243cd50f46b66b02dd9ff342cc62883724091f3e",
+# "contextual:fcf1ac1a7184551607413207e2d88494c56af338fbde22b3c9b9c73122720793"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:193
+msgid "General"
+msgstr "常规设置"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["05803f72a219dc451e469aac60a518ee6567d16a83b2e4d8dd08b7d0bcb238ab",
+# "contextual:578cfb593c6bc8964dcec5f00d7b204bd488be5e395182fdb9ca50e63305d7aa"]]
+#: src/widgets/MetadataDialog.qml:400
+msgid "Genre"
+msgstr "流派"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f5aeb8c561845395c242ed409613b11350c8206cd93c2bcd4b33db13efb3b069",
+# "contextual:fcd7671667a94585d789ce40453612da620ea41ddee4b70d6f4e8cd439959633"]]
+#: src/widgets/VVaveTable/VVaveTable.qml:162
+msgid "Genre Ascending"
+msgstr "按类型升序排序"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["28b3c2ddbb10e73c06828e27b83f729eec0fa984837c37bea52fc0b636321be9",
+# "contextual:fcd7671667a94585d789ce40453612da620ea41ddee4b70d6f4e8cd439959633"]]
+#: src/widgets/VVaveTable/VVaveTable.qml:162
+msgid "Genre Descending"
+msgstr "按类型降序排序"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c14585e472a1becff6c98e1256cb809d7ee966ca1590a7f9d4c5f12192e1ed7b",
+# "contextual:7f57a09f03bced66c5da022144d45e872a3b6daf02e2709f630cc437d80cc49c"]]
+#: src/widgets/LibraryView.qml:534 src/widgets/VVaveTable/TableMenu.qml:67
+msgid "Go to Album"
+msgstr "前往专辑"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["52d5df9a3d6750bfd1b5ae01662b4e277394d75066a98a4e9e28e91e8b56f941",
+# "contextual:6d96ee4ab7f5c017edb1b12812bcd112b8c75e4e8d44b42f32961d6e5eb0ff18"]]
+#: src/widgets/LibraryView.qml:522 src/widgets/VVaveTable/TableMenu.qml:60
+msgid "Go to Artist"
+msgstr "前往艺术家"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["814d1a7f6b8193e4a9edd7a186c84bd5974178c98db2e9c161b68efd5bcd0abd",
+# "contextual:5416b00906079542d7f08b2b0fc7a77a469edee2562fb9afb9e57c8e5cf8c505"]]
+#: src/widgets/MetadataDialog.qml:320
+msgid "Identify the track and the album it belongs to."
+msgstr "确定这条曲目所属的专辑和曲目名称。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["884af59da5b5fdb9c169797f84bee736499b18a47281fbb358f685e94623a196",
+# "contextual:49b68bad46f8130c1a78cb25ec4552ebe19ea69611052d861b91e8ffa4de97fc"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:199
+msgid "Make the focus view the default."
+msgstr "将焦点视图设为默认"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["71ba42240b9857c7d4002f8fa3aeaf1664730797cfe0d2bc9d8d90edfc73ed45",
+# "contextual:69e0beeddddb94b860d34dd737d373f2953f57a1f01a07b88cefc94ec732a447"]]
+#: src/widgets/LibraryView.qml:1003
+msgid "Mark tracks as favorites to see them here"
+msgstr "将曲目标记为收藏在此处查看"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0f9bf71dc0739e79a62ac6a7718739666869e41b3e74243f662300a9eadcc0dc",
+# "contextual:4607dc925bed2f46b119955dbb98d2e581fe44ea7e412055cbc70e4e391cdfa9"]]
+#: src/main.qml:331
+msgid "Missing file"
+msgstr "文件缺失"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a1a627eaaff2aa091420bec5d14ef7945efd9540d1fa61ccbcd2fd981b7f5120",
+# "contextual:734453d54e6a5ef15816d6985625794edd3f61e805b2b76514ed5c57197b7d15"]]
+#: src/widgets/LibraryView.qml:1112
+msgid "No Albums!"
+msgstr "没有专辑！"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d4e0a16c255a0d14ad79c8a1e52c4a938fd7dc72a9f238cf6252e28cdfaf21c9",
+# "contextual:f490f066edd866f352713a098b6b111f88e34ddb5255c5558d779dd14c41ca1e"]]
+#: src/widgets/LibraryView.qml:1111
+msgid "No Artists!"
+msgstr "没有艺术家！"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a29339ec4710d590344af2b8796673a450ad6ae39efba556c7337b59800ea77f",
+# "contextual:8e481767ef428ea1ed4320fc953eef0a98455dddbe8ae116aa93eb0dce9a9f25"]]
+#: src/widgets/LibraryView.qml:1000
+msgid "No Favorites!"
+msgstr "没有收藏！"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8fcf71b6281f27512a87fcf880233ef7b1b07b09b77087d7f4b516fe1b8aa389",
+# "contextual:96fda7b3f465290118ad06bb6a8921e397469a975105d1fd1fefab6757d36781"]]
+#: src/widgets/LibraryView.qml:1001
+msgid "No Tracks!"
+msgstr "没有曲目！"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["508ddb0792d1a6d6a2e9283b48dab7339d743fb188f1f0dd7ee31f3bd391e735",
+# "contextual:89e584103b11a30f7986d3713942eb924db56c77ae766c8331b2c65551e7ed29"]]
+#: src/main.qml:667
+msgid "Nothing Playing"
+msgstr "没有正在播放的内容"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9fee668b80413dc0a4fabe5ef62f620c059bf2681db97ddf4b0c89ca2e0c392f",
+# "contextual:d7d79616d5ca645125677afcf3a9573760b1897fe1a90f32a06ef186b4b7ecae"]]
+#: src/widgets/LibraryView.qml:1187
+msgid "Nothing to play!"
+msgstr "没有可播放的内容！"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5afe8780bbbf2a606c63c5d39a32bf3e63cb5408ef1865eee1f8947ec7074d8e",
+# "contextual:e91271a6a559320d07e6d6db2b538e4d1050f6dbecd9185501703a6178324ea6"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:90
+msgid "Open Playlist from File"
+msgstr "从文件中打开播放列表"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["85db081f29cc6e428e22d8b339d929156ca73c798962f74a216dafdc5cc9c008",
+# "contextual:f7d479fb2a06122f075cf29f9d361f91b529cc29cee78da8f035d6a8e40dce7b"]]
+#: src/main.cpp:60
+msgid "Organize and listen to your music."
+msgstr "整理并聆听您的音乐。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c3396195e91ccdd8468b38f08c58e5a7f13220f16ed29e668ffd4f58ef04f443",
+# "contextual:2a5c48f679c6a90b15c630ecd617485b02e8659a7d69d442204f23382b5caa21"]]
+#: src/widgets/SelectionBar.qml:28
+msgid "Play"
+msgstr "播放"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["38b1731c9649de52b2b2d100ffe268bd5e9965eb0e46ca75f3d7cb6c7a8813b4",
+# "contextual:623da9b3fe6f1fa467d56b56e2d7d9f5c834d8d22169d84789ae94d49c3fc27a"]]
+#: src/widgets/LibraryView.qml:663
+msgid "Play All"
+msgstr "全部播放"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["94ca0a7bf93313073e9a9efa21b7b06a266ecba065c11ccfa1e5ea5d7c24909e",
+# "contextual:c9230ef178f2f313cb8aeb65f2144ce1b5b38ca5e62dbe3a92595c61511834ab"]]
+#: src/widgets/LibraryView.qml:495 src/widgets/VVaveTable/TableMenu.qml:41
+msgid "Play Next"
+msgstr "下一首播放"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["38b1731c9649de52b2b2d100ffe268bd5e9965eb0e46ca75f3d7cb6c7a8813b4",
+# "contextual:4391cec97b43af4f22ea13deaf9f03a999fc9b8144edd938cb9c87a3fa397d73"]]
+#: src/widgets/LibraryView.qml:659
+msgid "Play all"
+msgstr "全部播放"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b90d8fb6c75a208b56c2fece46781c9748224b5d035e3409c03bd61282c71537",
+# "contextual:462fd6f292d972b435a13bb09e2617d281e9e777134373342c80717c7cefe2bb"]]
+#: src/main.qml:602
+msgid "Play and pause"
+msgstr "播放和暂停"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["13392e06a878788dfe5797b7e04d6e2b39ca9ba5e365245e04f0d12895364ea1",
+# "contextual:1ab54dd4cf7e921f6f456dd3ddf3c55da4330ae36152f96e71228e010642e805"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:181
+msgid "Play videos from your library to build a playlist."
+msgstr "从您的库中播放视频来创建播放列表。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c3396195e91ccdd8468b38f08c58e5a7f13220f16ed29e668ffd4f58ef04f443",
+# "contextual:7483d1e6471936c5e38619f111fd20c337ef2bc5d4ee2625ddca304f0cfe3863"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:243
+msgid "Playback"
+msgstr "播放"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["14f429fe927ac442d9cc2e0509c94c764c21d835a404acf2a3a2788fceb3085f",
+# "contextual:28505afef97117b154fa2e15e6b347775601d81cdeda9bfed8827ed9d26edb14"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:148
+msgid "Playback Mode: Normal"
+msgstr "播放模式：正常"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5aad3e0ded0dc520a7b9e989cd2a711abdd70fdcb43de59420758f018d577a5e",
+# "contextual:28505afef97117b154fa2e15e6b347775601d81cdeda9bfed8827ed9d26edb14"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:148
+msgid "Playback Mode: Shuffle"
+msgstr "播放模式：随机播放"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["351426e61f2578cabf138355a42e9a0d04d50e0d71629691e6ccda71e0a14328",
+# "contextual:47608782c6aae6a23e174189bbc3a2160ba43012ef3ec5fdad429fc92302bcee"]]
+#: src/services/local/powermanagementinterface.cpp:126
+msgctxt "explanation for sleep inhibit during play of music"
+msgid "Playing music"
+msgstr "正在播放音乐"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e55835b2425839d8a466062ca51c56d0dd47704093443dff2e876186e261bc2f",
+# "contextual:1d5caf7dfbdea895be3f0b5898c2c5343dceba61b763137709eb246f45834da9"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:180
+msgid "Playlist is Empty"
+msgstr "播放列表为空"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["84ef5f3bb198f4b234abeea6a51b1eef765b16d5f5f33606f0b7042e9297ffc9",
+# "contextual:737991f46ba3bae1b84584b49d69fa9abb3151a2a3b524704445642ea7021167"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:399
+msgid "Playlist loaded"
+msgstr "播放列表已加载"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["86bdef657413c0418d8d62090138fba6fba5c22a729d0fe24e0c87e388fc56dc",
+# "contextual:b62b0b9bd1ef7ae2cf4c9fd26103c9b66bfbde41150440e4e48e812725fcf719"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:428
+msgid "Playlist saved"
+msgstr "播放列表已保存"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0d3ddfdddf17e63f75ac765dcbecb2d8cdc00b0ec194f60fe700b542f6bfaa30",
+# "contextual:aa0f52cff9aaec62dca6d5269205110c37816601e39b113226647ee6a04f46d3"]]
+#: src/widgets/MetadataDialog.qml:388
+msgid "Release Details"
+msgstr "发行详情"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2f9daa828907b93ff8a00d41a16828e0c6388bf3a95dadf816c8ee9c3bdac37d",
+# "contextual:e56e765ec50bbbb8c053d2ac0693dc696942173b2e292215093395d6672134f0"]]
+#: src/main.qml:314 src/widgets/SettingsView/SettingsDialog.qml:180
+msgid "Remove"
+msgstr "删除"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["410ce5f9d8e27dea24f60d2f6709e7863a83baf74149382e0d977a3f12e51513",
+# "contextual:7eea64512a6231d0af2bc9fbe9f4f746fc4e280e0a756e8c82c8386374d25526"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:175
+msgid "Remove Source"
+msgstr "删除来源"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d9eba5226c5df4c46db5eb0d2a8fa6bb25137203a7d757bba8f3469745a1e304",
+# "contextual:783201cb9e238f9ad6d277fff2f88a829b39a91ba0cb4900b836fb648dc045e3"]]
+#: src/widgets/LibraryView.qml:507 src/widgets/VVaveTable/TableMenu.qml:51
+msgid "Remove from Favorites"
+msgstr "从收藏中移除"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["78d9e6873ee98c6c81edb450f5e3767df1f75f8ecb6344bd6a0b35e0686e682b",
+# "contextual:7581c9aefba260681a75121571d1e02ec6c205f931af502bed96f9fd3f6d05bc"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:121
+msgid "Repeat: All"
+msgstr "重复播放：全部"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f56f770a5b07a89e6c861b7b3bcd4acaadb1bbf520b4a647ebd3e1acb18061e7",
+# "contextual:5e86689692e6d7dfe397af97c23153e96d9ddb0d28af901175219f35100a8949"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:120
+msgid "Repeat: Off"
+msgstr "重复播放：关闭"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a3030bf8f16dc63c6b277564c68f78a3be5abe5f2907c51826dee7184ff793fd",
+# "contextual:3e8ed8fb6ae218789b521b20b911eec3a95c761692058f9de05e238c9a8b464f"]]
+#: src/widgets/MetadataDialog.qml:187
+msgid "Save"
+msgstr "保存"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ce8281a85194ea22c2e3e73270a722c29c7b476710d6b21e7df8ba7d12b7538e",
+# "contextual:28b906c71b6373d206b9141a0103c23a77f8979c73ea10cbc78c0f17af6a3966"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:99
+msgid "Save Playlist to File"
+msgstr "将播放列表保存到文件"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["44ce7ae909bbb28bbbe3cbbba8d617b71217869d62741b4c104dc123a6ef603d",
+# "contextual:74239d8db71c90b60c88acb0da4a09ce2b728349ad46fecd7348dca1f753c647"]]
+#: src/widgets/LibraryView.qml:783 src/widgets/LibraryView.qml:789
+msgid "Search"
+msgstr "搜索"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5a73a8c6c867e049c251575c8811daab6fb819f7c8e81dbb8bf290267ce6ecae",
+# "contextual:738fc959c1218dfe65617960637ead203eff9a4d5821e2f3705573312bfc065c"]]
+#: src/widgets/VVaveTable/VVaveTable.qml:176
+msgid "Search tracks"
+msgstr "搜索曲目"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c11330b85234f9c0ad4090462673fec35602b2917cdcfcb192cba692c5fe8d64",
+# "contextual:c6ffb04255c666263e44a39103b33d265bd0ec27ab174ca19d7c1eb6d23fd988"]]
+#: src/widgets/LibraryView.qml:481 src/widgets/VVaveTable/TableMenu.qml:28
+msgid "Select"
+msgstr "选择"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["df3d58c7d84b85f2037cdd20ffca0f386668645ea53008c11b0c8887182b0356",
+# "contextual:728b58bf8036dfff9bd19edceb5be70d4650e220ed18be0dceabfe74afabdcef"]]
+#: src/main.qml:451
+msgid "Settings"
 msgstr "设置"
 
-#: src/widgets/TracksView.qml:31
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ee2638183d3ea8606532c78c172272a1bb4e38454b10b382c3968ad5832787cf",
+# "contextual:9d81462295a42383a2b0ca368e1dd4478fbdf6c67777dd3735894d1668faa46e"]]
+#: src/main.qml:444 src/widgets/SettingsView/ShortcutsDialog.qml:26
+msgid "Shortcuts"
+msgstr "快捷键"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a1daddc7322659c7b4d1d1f596f717e2bd6c30b456cf284aa4c7159092b033e1",
+# "contextual:3ce952b9cebd7330c8089ff7fa7e27fefe592ad10473e9735a677acd53cef93a"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:230
+msgid ""
+"Show artwork and fetch missing album and artist covers from online services."
+msgstr "显示封面图，并从在线服务中获取缺失的专辑和艺术家封面。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a4e807d37c7a4d79744fdf7c41f77daaa79dc41c944cea82d5f7d62323454850",
+# "contextual:f7c94af1803c57065447b6e050dc6f59bbff872cd212879c57ffa2d4f80b9d6c"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:215
+msgid "Show the title of albums and artists in the grid view."
+msgstr "在网格视图中显示专辑和艺术家的名称。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["98d5e6b1ca0babb6168df04901231d19c276d5fa0b2ac9f0d469e1f3cf265b05",
+# "contextual:8da74f02c25eb741683ab57c929e052974b00ade5707f7482173cdc65cc3556a"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:247
+msgid "Sleep Timer"
+msgstr "睡眠计时器，可在选定时间后或播放列表结束时停止播放。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e470074a673cb87b6f92d9a99900dd0a91cbedbc9111733a48a5fd1f766187ef",
+# "contextual:4dddb86a659c384b921ddb055f353e2f16bc8533f368abf6534b270f6594d764"]]
+#: src/widgets/LibraryView.qml:683
+msgid "Songs"
+msgstr "歌曲"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["db7d99ddd803a20617c04c62358970d306bcddc1f1a60f766ff4145d60b4a5be",
+# "contextual:11318f91801656f872f50d45423e69e7a4588d1a2cc4d918375716dc4cb84f33"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:324
+msgid "Sources"
+msgstr "来源设置，用于添加或删除音源。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["eaeb16f8fb7f49d89d8a79d55cd0ff5ba06ba84e069e2bac464632e4b432de3b",
+# "contextual:883a9297849ab517a4ece1878abf3ce2255e880ca539f218830090b12325d27e"]]
+#: src/widgets/LibraryView.qml:1188
+msgid "Start putting together your playlist."
+msgstr "开始制作您的播放列表。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f0afe821c2e090a47264df232db17c39774eb2060b8d5f731ac22676878c378b",
+# "contextual:d5aaec5a4ed2fbb186ce8cdfc1dc3c35cbf27645b667e82e0653bba9f683cf57"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:248
+msgid ""
+"Stop playback after a selected amount of time or when the playlist finishes."
+msgstr "在选定时间后或播放列表结束时停止播放。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6c60bbdf512de6da7660dd3cf7592af65164830928736daf81bca2aa03d0a308",
+# "contextual:494ce206676bc392a3b6dec88e47441926e6efb08e8df54c7a8f5be6920a33d6"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:206
+msgid "Syncing to "
+msgstr "正在同步到..."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4a07a76dbcb7eacacafc00c6cdb53f1a7e38917fccf81d23ac6cd16e440ff4b3",
+# "contextual:cc0f8bdf62016bf7300dda4e33272c9396782985aff5979f178bd76764336b65"]]
+#: src/widgets/MetadataDialog.qml:239
+msgid "The metadata has changed. Do you want to discard your changes?"
+msgstr "元数据已更改。您是否要丢弃所做的更改？"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["33895fe34ffd54cea0a2a50c8fc749f5bdc9ef4030b1c4d3c0f03437df44774f",
+# "contextual:159f54420e843a01093b0d19087da9ab4d7e47a350b8ba87e295691e7ff78d36"]]
+#: src/widgets/MetadataDialog.qml:401
+msgid "The musical style used to categorize the track."
+msgstr "用于对曲目进行分类的音乐风格。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["32992e7f02f5f0ac1da3e5dc2dfd223811ef5128239258bbac641afdcc461b84",
+# "contextual:ddbd7c15814446ef407a3f1184eac20753dd3ad90fa722591749fe2247f24b99"]]
+#: src/widgets/MetadataDialog.qml:332
+msgid "The name of this track."
+msgstr "这首曲目的名称。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b4b8716a4638091f89590d00dfd32288d4aa9614d74541c8f2b0857b5039f564",
+# "contextual:9b1034883ef7b94a7d6df97cc0c9355f9dcd1171344de18b8d97e61e0597e8f9"]]
+#: src/widgets/MetadataDialog.qml:350
+msgid "The primary performer of this track."
+msgstr "这首曲目的主要表演者。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3d4d0f1c831f0dade6640a1bd2b30465bfc01fe94b6eafc57585352e00a361ad",
+# "contextual:1db90e93d951e9b1f84deff932d134e5ae3f5fa4606c5b5667ba137342b4d1ed"]]
+#: src/widgets/MetadataDialog.qml:368
+msgid "The release that contains this track."
+msgstr "包含这首曲目的发行版本。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b2f68aac7af468a384f4016f9302514ac1bf5f449d8b8f6eae308cface5bd66b",
+# "contextual:01ed87564df0f84337be55d1ee7ec80535e7e7e3d4e860638cdb6dd62e130ba0"]]
+#: src/widgets/MetadataDialog.qml:419
+msgid "The track position within the album."
+msgstr "这首曲目在专辑中的位置。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4f7714a599f6258d4f1e7b4c50dc8cb1a4891990880e02d2879856d7dce3ee8a",
+# "contextual:66fa4c6a30636ac6f59a6c0fb87e807f3e233c67a34e28ae75ffd03463ba924b"]]
+#: src/widgets/MetadataDialog.qml:439
+msgid "The year this track or album was released."
+msgstr "这首曲目或专辑发行的年份。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c3405f8c7d9d392aa3e2d073d5793bce795353c5f7ef0d27f3d6c1c8d2832681",
+# "contextual:e71ce23c3cf61bd3ec97d42458b28725e6a42cab604f1eebc844d7d23e0b9975"]]
+#: src/widgets/MetadataDialog.qml:331
+msgid "Title"
+msgstr "标题"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["07846d0859dbb8cb641a6b49879550565c8153b869499aad1520a04caa32458b",
+# "contextual:8b49aabbc83fcb3a65d087d109d5b827d8257ea32a6507ebe97fa760a095fae8"]]
+#: src/widgets/VVaveTable/VVaveTable.qml:152
+msgid "Title Ascending"
+msgstr "按标题升序排序"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["616c79a713eafdbf7258cdd1a9042bc062217fd539cc7ccdec9db22044b22921",
+# "contextual:8b49aabbc83fcb3a65d087d109d5b827d8257ea32a6507ebe97fa760a095fae8"]]
+#: src/widgets/VVaveTable/VVaveTable.qml:152
+msgid "Title Descending"
+msgstr "按标题降序排序"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6e6bceb4a9495e211d1c7122f1bc342d8974d97e60037eabbb5620fb10dabc30",
+# "contextual:20cae55270675ef07dd57c35a44d4aab7ffdb379189922d376c53f929ca54365"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:214
+msgid "Titles"
+msgstr "标题设置，用于显示专辑和艺术家的名称。"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["83d7141f672eecfee619f2e58226ba6139813498fdcd162705936d0a995bc96c",
+# "contextual:dfa0fafcaa50b6d29fd0c33fb9fb6044bc569b35d0eb3b082a8a123d21b2b93f"]]
+#: src/widgets/LibraryView.qml:615 src/widgets/LibraryView.qml:621
+msgid "Toggle Sidebar"
+msgstr "切换侧边栏"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8a6fc4acd5885b38d77ba3407e3ea6c5b194fb1e2f3778614af6564dbba00042",
+# "contextual:d5fd1791510e7a8efa05557689b3ab38efa31361014f7c3fdb224add3b174e2a"]]
+#: src/widgets/MetadataDialog.qml:418
+msgid "Track Number"
+msgstr "曲目编号"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4b802e24fc3576fd800e8efe69a6ab17bbf5215598128f3c0cf240f1b0f692e0",
+# "contextual:1a5aaea8c684ecfa5775ee87ca522a77fdc1e4708a77cd3ca893a027aee9a5fa"]]
+#: src/widgets/MetadataDialog.qml:341
+msgid "Track title"
+msgstr "曲目名称"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fc59fd818c819829393e00fd88079f90673a8473730e7bf285ae9cf6173b81c4",
+# "contextual:f3195772145e82da6fdc1d01a58a70692c6c5cfa1acc1d86d2c1594e8eb486a3"]]
+#: src/widgets/MetadataDialog.qml:238
+msgid "Unsaved Changes"
+msgstr "未保存的更改"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["32edb7a3c9c4bae7a36d8acf2e955b29f71c484ad682b686c44f5ccf74bbf574",
+# "contextual:a3f268744bce11a3f52cf6fa568197d6748a16b0d9687e3b671898c4ac9153c9"]]
+#: src/main.cpp:58
+msgid "Vvave"
+msgstr "Vvave"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["703d2fb0baef4f50c6153ead35cc457392b5f6b8a319833d3e923d1f5eca8d3e",
+# "contextual:7216858182ab3d10eb5e9779dbf6e0d9b9e4dcf4a50504b01306e5ed6b5a1206"]]
+#: src/widgets/MetadataDialog.qml:438
+msgid "Year"
+msgstr "发行年份"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6e3003c191b0e89122845832a0a547f5e1afd6543736da46d0d743d5de0e03d5",
+# "contextual:59c3e057b75a4e8e67c10b74d5c8f010568639511e28743a1a3efb270cb69450"]]
+#: src/widgets/MetadataDialog.qml:410
+msgid "e.g. Jazz"
+msgstr "例如：爵士"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a880054b62857dc38a3d7e3d42e99a51886f9368f4c9cd2177b3f933934d99e1",
+# "contextual:882ebc0f0abb7d72757c8770484bcf3a50a027271dbeb177aff017ec231dee50"]]
+#: src/main.cpp:62
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr "© %1 Nitrux制作 | 使用MauiKit构建"
+
 #, kde-format
-msgid "Open file"
-msgstr ""
+#~ msgid "Are you sure you want to stop the music playing and exit?"
+#~ msgstr "您确定要停止播放音乐并退出吗？"
+
+#, kde-format
+#~ msgid "Ask before closing if music is playing"
+#~ msgstr "如果音乐正在播放时退出则询问"
+
+#, kde-format
+#~ msgid "Save current playlist session"
+#~ msgstr "保存当前播放列表会话"
+
+#, kde-format
+#~ msgid "Add to '%1'"
+#~ msgstr "添加到“%1”"
+
+#, kde-format
+#~ msgid "Save & Restore Session"
+#~ msgstr "保存并恢复会话"
+
+#, kde-format
+#~ msgid "Exiting"
+#~ msgstr "退出"
+
+#, kde-format
+#~ msgid "Output"
+#~ msgstr "输出"
+
+#, kde-format
+#~ msgid "Preferred output source"
+#~ msgstr "首选输出源"
+
+#, kde-format
+#~ msgid "Set"
+#~ msgstr "设置"

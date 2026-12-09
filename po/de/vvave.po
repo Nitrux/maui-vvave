@@ -6,7 +6,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: vvave\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/maui-vvave/issues\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
 "PO-Revision-Date: 2026-01-27 16:54+0100\n"
 "Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
@@ -16,665 +16,1002 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 25.12.1\n"
+"X-Generator: TolkTolk\n"
 
-#: src/main.cpp:78
-#, kde-format
-msgid "Organize and listen to your music."
-msgstr "Musik anhören und verwalten."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4299b09260b5e1e96e923d38a47ec872e5ceb94f5b8a54e6b538f084ea9f48e3",
+# "contextual:2b4374053790c968dc3eff890e21af9be314af66d036f62c98c073f1a6242ca6"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:34
+msgid "15 minutes"
+msgstr "15 Minuten"
 
-#: src/main.cpp:83 src/main.cpp:84
-#, kde-format
-msgid "Developer"
-msgstr "Entwickler"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f49f54b079fc95c3b55d2d27fa2b3c5ff8d77464d478b9a8dfe1e40e294c8ac5",
+# "contextual:5fc36f5e1ba8e08132e52007769c0171ef3d6888916fd133c84dd12d58e47e73"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:35
+msgid "30 minutes"
+msgstr "30 Minuten"
 
-#: src/main.qml:331 src/main.qml:480 src/widgets/VVaveTable/VVaveTable.qml:158
-#: src/widgets/PlaylistsView/PlaylistsViewModel.qml:61
-#: src/widgets/SelectionBar.qml:71
-#, kde-format
-msgid "Remove"
-msgstr "Entfernen"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7129a42ae842db9b79eb081eed46afd771b2218587fc33cfa3415fd09d177f6f",
+# "contextual:01b5ba851d29bd64cfecc00e96323b73f43a15c56675ab9594cff6f12326d2e2"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:36
+msgid "60 minutes"
+msgstr "60 Minuten"
 
-#: src/main.qml:350
-#, kde-format
-msgid "Missing file"
-msgstr "Fehlende Datei"
-
-#: src/main.qml:412
-#, fuzzy, kde-format
-#| msgid ""
-#| "Are you sure you want to remove these files? This action can not be "
-#| "undone."
-msgid "Are you sure you want to stop the music playing and exit?"
-msgstr ""
-"Möchten Sie diese Dateien wirklich löschen? Diese Aktion kann nicht "
-"rückgängig gemacht werden."
-
-#: src/main.qml:424 src/widgets/SettingsView/SettingsDialog.qml:87
-#, kde-format
-msgid "Ask before closing if music is playing"
-msgstr ""
-
-#: src/main.qml:432
-#, kde-format
-msgid "Save current playlist session"
-msgstr ""
-
-#: src/main.qml:473 src/widgets/VVaveTable/VVaveTable.qml:151
-#, kde-format
-msgid "Remove track"
-msgid_plural "Remove %1 tracks"
-msgstr[0] "Lied entfernen"
-msgstr[1] "%1 Lieder entfernen"
-
-#: src/main.qml:474
-#, kde-format
-msgid ""
-"Are you sure you want to remove these files? This action can not be undone."
-msgstr ""
-"Möchten Sie diese Dateien wirklich löschen? Diese Aktion kann nicht "
-"rückgängig gemacht werden."
-
-#: src/main.qml:490 src/widgets/VVaveTable/VVaveTable.qml:171
-#: src/widgets/SleepTimerDialog.qml:154
-#, kde-format
-msgid "Cancel"
-msgstr "Abbrechen"
-
-#: src/main.qml:524
-#, kde-format
-msgid "Saved"
-msgstr ""
-
-#: src/main.qml:524
-#, kde-format
-msgid "Track added to playlist"
-msgstr "Lied zur Wiedergabeliste hinzugefügt"
-
-#: src/main.qml:551 src/widgets/SleepTimerDialog.qml:11
-#, kde-format
-msgid "Sleep Timer"
-msgstr ""
-
-#: src/main.qml:560 src/widgets/SettingsView/ShortcutsDialog.qml:12
-#, kde-format
-msgid "Shortcuts"
-msgstr "Kurzbefehle"
-
-#: src/main.qml:567
-#, kde-format
-msgid "Settings"
-msgstr "Einstellungen"
-
-#: src/main.qml:574
-#, kde-format
+#: src/main.qml:458
 msgid "About"
 msgstr "Über"
 
-#: src/main.qml:618
-#, kde-format
-msgid "Toogle SideBar"
-msgstr "Seitenleiste umschalten"
+#: src/widgets/SettingsView/SettingsDialog.qml:362
+msgid "Add"
+msgstr "Hinzufügen"
 
-#: src/main.qml:648
-#, kde-format
-msgid "Play and pause"
-msgstr "Wiedergeben und pausieren"
-
-#: src/main.qml:658
-#, kde-format
-msgid "Next"
-msgstr "Weiter"
-
-#: src/main.qml:765
-#, kde-format
-msgid "Songs"
-msgstr "Lieder"
-
-#: src/main.qml:785 src/widgets/AlbumsView.qml:76
-#, kde-format
-msgid "Albums"
-msgstr "Alben"
-
-#: src/main.qml:792
-#, kde-format
-msgid "No Albums!"
-msgstr "Keine Alben!"
-
-#: src/main.qml:793 src/main.qml:817 src/widgets/TracksView.qml:20
-#, kde-format
+#: src/widgets/LibraryView.qml:1004 src/widgets/LibraryView.qml:1113
 msgid "Add new music sources"
 msgstr "Neue Musikquellen hinzufügen"
 
-#: src/main.qml:809 src/widgets/AlbumsView.qml:76
-#, kde-format
-msgid "Artists"
-msgstr "Interpreten"
-
-#: src/main.qml:816
-#, kde-format
-msgid "No Artists!"
-msgstr "Keine Interpreten!"
-
-#: src/main.qml:834 src/widgets/SelectionBar.qml:46
-#, kde-format
-msgid "Tags"
-msgstr "Stichwörter"
-
-#: src/main.qml:843
-#, kde-format
-msgid "Folders"
-msgstr "Ordner"
-
-#: src/models/playlists/playlistsmodel.cpp:117
-#, kde-format
-msgid "Most Played"
-msgstr "Am meisten wiedergegeben"
-
-#: src/models/playlists/playlistsmodel.cpp:124
-#, kde-format
-msgid "Random Tracks"
-msgstr "Zufällige Lieder"
-
-#: src/models/playlists/playlistsmodel.cpp:131
-#, kde-format
-msgid "Recent Tracks"
-msgstr "Kürzlich gespielte Lieder"
-
-#: src/models/playlists/playlistsmodel.cpp:138
-#, kde-format
-msgid "Never Played"
-msgstr "Nie wiedergegeben"
-
-#: src/models/playlists/playlistsmodel.cpp:145
-#, kde-format
-msgid "Classic Tracks"
-msgstr "Klassische Lieder"
-
-#: src/services/local/powermanagementinterface.cpp:173
-#: src/services/local/powermanagementinterface.cpp:223
-#, kde-format
-msgctxt "explanation for sleep inhibit during play of music"
-msgid "Playing music"
-msgstr "Musikwiedergabe"
-
-#: src/widgets/AlbumsView.qml:35 src/widgets/FoldersView/FoldersView.qml:54
-#: src/widgets/TracksView.qml:25
-#, kde-format
-msgid "Add sources"
-msgstr "Quellen hinzufügen"
-
-#: src/widgets/AlbumsView.qml:70
-#, kde-format
-msgid "This list is empty"
-msgstr "Diese Liste ist leer"
-
-#: src/widgets/VVaveGrid/VVaveGrid.qml:47 src/widgets/VVaveTable/VVaveTable.qml:110
-#: src/widgets/CloudView/CloudView.qml:24
-#: src/widgets/PlaylistsView/PlaylistsViewModel.qml:94
-#, kde-format
-msgid "Filter"
-msgid_plural "Filter %1 albums"
-msgstr[0] "Filtern"
-msgstr[1] "%1 Alben filtern"
-
-#: src/widgets/VVaveTable/VVaveTable.qml:76
-#, kde-format
-msgid "Shuffle Play"
-msgstr ""
-
-#: src/widgets/VVaveTable/VVaveTable.qml:83 src/widgets/TracksGroup.qml:47
-#, kde-format
-msgid "Play All"
-msgstr "Alles wiedergeben"
-
-#: src/widgets/VVaveTable/VVaveTable.qml:90 src/widgets/TracksGroup.qml:55
-#, kde-format
-msgid "Append All"
-msgstr "Alles anhängen"
-
-#: src/widgets/VVaveTable/VVaveTable.qml:152
-#, kde-format
-msgid ""
-"Are you sure you want to delete the file from your computer? This action can "
-"not be undone."
-msgstr ""
-"Möchten Sie diese Datei wirklich von Ihrem Computer löschen? Diese Aktion "
-"kann nicht rückgängig gemacht werden."
-
-#: src/widgets/VVaveTable/VVaveTable.qml:185 src/widgets/TracksGroup.qml:68
-#, kde-format
-msgid "Go to Artist"
-msgstr "Zu Interpreten gehen"
-
-#: src/widgets/VVaveTable/VVaveTable.qml:192 src/widgets/TracksGroup.qml:75
-#, kde-format
-msgid "Go to Album"
-msgstr "Zu Album gehen"
-
-#: src/widgets/VVaveTable/TableMenu.qml:36
-#, kde-format
-msgid "Fav it"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["61192ecb61425fe7c817db6303457b5682067099f1b6e8f89ccb91489e926850",
+# "contextual:ec20407ce1c83e98e31e7203c65dc6b3b296a5f70a0951c93e11e95cd70a0fd1"]]
+#: src/widgets/LibraryView.qml:507 src/widgets/VVaveTable/TableMenu.qml:51
+msgid "Add to Favorites"
 msgstr "Zu Favoriten hinzufügen"
 
-#: src/widgets/VVaveTable/TableMenu.qml:36
-#, kde-format
-msgid "UnFav it"
-msgstr "Aus Favoriten entfernen"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["231e42078e26e33b72c3655493f3c0df985bc2581bac68e5867e9acb22a529e0",
+# "contextual:106307f6f24a805ea315ad46bcb90c21ab5bec6482da2f1e6686b338302f685d"]]
+#: src/widgets/SelectionBar.qml:39
+msgid "Add to Playlist"
+msgstr "Zu Wiedergabeliste hinzufügen"
 
-#: src/widgets/VVaveTable/TableMenu.qml:46
-#: src/widgets/PlaylistsView/PlaylistsViewModel.qml:53
-#, kde-format
-msgid "Edit"
-msgstr "Bearbeiten"
-
-#: src/widgets/VVaveTable/TableMenu.qml:56 src/widgets/FocusView.qml:527
-#: src/widgets/SelectionBar.qml:54
-#, kde-format
-msgid "Share"
-msgstr "Teilen"
-
-#: src/widgets/VVaveTable/TableMenu.qml:66
-#, kde-format
-msgid "Add to '%1'"
-msgstr ""
-
-#: src/widgets/VVaveTable/TableMenu.qml:76
-#, kde-format
-msgid "Add to playlist"
-msgstr "Zur Wiedergabeliste hinzufügen"
-
-#: src/widgets/VVaveTable/TableMenu.qml:86
-#, kde-format
-msgid "Select"
-msgstr "Auswählen"
-
-#: src/widgets/VVaveTable/TableMenu.qml:99
-#, kde-format
-msgid "Play Next"
-msgstr "Nächste wiedergeben"
-
-#: src/widgets/VVaveTable/TableMenu.qml:124
-#, kde-format
-msgid "Show in Folder"
-msgstr "In Ordner anzeigen"
-
-#: src/widgets/VVaveTable/TableMenu.qml:150
-#, kde-format
-msgid "Delete"
-msgstr "Löschen"
-
-#: src/widgets/CloudView/CloudView.qml:39
-#, kde-format
-msgid "Opps!"
-msgstr "Ups!"
-
-#: src/widgets/CloudView/CloudView.qml:40
-#, kde-format
-msgid ""
-"You don't have an account set up.\n"
-"You can set up your account now by clicking here or under the Accounts "
-"options in the main menu"
-msgstr ""
-
-#: src/widgets/FocusView.qml:163
-#, kde-format
-msgid "Find"
-msgstr "Suchen"
-
-#: src/widgets/FocusView.qml:205
-#, kde-format
-msgid "No Results!"
-msgstr "Keine Ergebnisse"
-
-#: src/widgets/FocusView.qml:206
-#, kde-format
-msgid "Try with something else"
-msgstr "Versuchen Sie etwas anderes"
-
-#: src/widgets/FocusView.qml:245 src/widgets/MainPlaylist/MainPlaylist.qml:149
-#, kde-format
-msgid "Start putting together your playlist."
-msgstr "Stellen Sie jetzt Ihre Wiedergabeliste zusammen."
-
-#: src/widgets/FocusView.qml:499
-#, fuzzy, kde-format
-#| msgid "File Info"
-msgid "Info"
-msgstr "Datei-Informationen"
-
-#: src/widgets/FocusView.qml:518
-#, kde-format
-msgid "Mini Mode"
-msgstr ""
-
-#: src/widgets/FocusView.qml:536
-#, kde-format
-msgid "Save"
-msgstr ""
-
-#: src/widgets/FoldersView/FoldersView.qml:36
-#, kde-format
-msgid "Filter %1 folder"
-msgid_plural "Filter %1 folders"
-msgstr[0] "%1 Ordner filtern"
-msgstr[1] "%1 Ordner filtern"
-
-#: src/widgets/FoldersView/FoldersView.qml:50
-#, kde-format
-msgid "No Folders!"
-msgstr "Keine Ordner!"
-
-#: src/widgets/FoldersView/FoldersView.qml:51
-#, kde-format
-msgid "Add new music to your sources to browse by folders"
-msgstr ""
-
-#: src/widgets/FoldersView/FoldersView.qml:138 src/widgets/TracksView.qml:19
-#, kde-format
-msgid "No Tracks!"
-msgstr "Keine Lieder!"
-
-#: src/widgets/FoldersView/FoldersView.qml:139
-#, kde-format
-msgid "This source folder seems to be empty!"
-msgstr "Dieser Quellordner scheint leer zu sein."
-
-#: src/widgets/InfoView/InfoView.qml:34
-#, kde-format
-msgid "Artist Info"
-msgstr "Interpreten-Informationen"
-
-#: src/widgets/InfoView/InfoView.qml:61
-#, kde-format
-msgid "Album Info"
-msgstr "Album-Informationen"
-
-#: src/widgets/MainPlaylist/MainPlaylist.qml:239
-#, kde-format
-msgid "Syncing to "
-msgstr "Abgleich mit "
-
-#: src/widgets/MetadataDialog.qml:41
-#, kde-format
-msgid "Metadata"
-msgstr "Metadaten"
-
-#: src/widgets/MetadataDialog.qml:42
-#, kde-format
-msgid "Embedded metadata info."
-msgstr "Eingebettete Metadateninformationen."
-
-#: src/widgets/MetadataDialog.qml:46
-#, kde-format
-msgid "Track Title"
-msgstr "Liedtitel"
-
-#: src/widgets/MetadataDialog.qml:58
-#, kde-format
-msgid "Artist"
-msgstr "Interpret"
-
-#: src/widgets/MetadataDialog.qml:71
-#, kde-format
+#: src/widgets/MetadataDialog.qml:367
 msgid "Album"
 msgstr "Album"
 
-#: src/widgets/MetadataDialog.qml:84
-#, kde-format
-msgid "Track"
-msgstr "Lied"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4eb544c4f6e3062fd1cb08f81a835f338e13109a1759ce791d736e8019e2b262",
+# "contextual:72f2726c0b5f3aab9bbdfc6ae836ecb5aaebebfef676d93e89e0ebdfe3628d9f"]]
+#: src/widgets/MetadataDialog.qml:302
+msgid "Album artwork"
+msgstr "Album-Bild"
 
-#: src/widgets/MetadataDialog.qml:97
-#, kde-format
-msgid "Genre"
-msgstr "Genre"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cec2048db209023954443c90112c43e403bdf8b81dd88cc85105361508c10b30",
+# "contextual:647e18f5d531459422c2065c4ae2bcb4f41a2c4b8ee9bd3e701e7167f6e75aec"]]
+#: src/widgets/MetadataDialog.qml:377
+msgid "Album title"
+msgstr "Albumtitel"
 
-#: src/widgets/MetadataDialog.qml:110
-#, kde-format
-msgid "Year"
-msgstr "Jahr"
+#: src/widgets/LibraryView.qml:694
+msgid "Albums"
+msgstr "Alben"
 
-#: src/widgets/MetadataDialog.qml:123
-#, kde-format
-msgid "Comment"
-msgstr "Kommentar"
-
-#: src/widgets/PlaylistsView/PlaylistsView.qml:57
-#, kde-format
-msgid "Your playlist is empty. Start adding new music to it"
-msgstr ""
-
-#: src/widgets/PlaylistsView/PlaylistsView.qml:68
-#, kde-format
-msgid "Remove from playlist"
-msgstr "Aus Wiedergabeliste entfernen"
-
-#: src/widgets/PlaylistsView/PlaylistsViewModel.qml:24
-#, kde-format
-msgid "No Playlists!"
-msgstr "Keine Wiedergabelisten!"
-
-#: src/widgets/PlaylistsView/PlaylistsViewModel.qml:25
-#, kde-format
-msgid "Start creating new custom playlists"
-msgstr ""
-
-#: src/widgets/PlaylistsView/PlaylistsViewModel.qml:35
-#, fuzzy, kde-format
-#| msgid "Remove '%1'"
-msgid "Remove '%1'?"
-msgstr "„%1“ entfernen"
-
-#: src/widgets/PlaylistsView/PlaylistsViewModel.qml:36
-#, kde-format
-msgid ""
-"Are you sure you want to remove this tag? This operation can not be undone."
-msgstr ""
-
-#: src/widgets/SelectionBar.qml:28
-#, kde-format
-msgid "Play"
-msgstr "Wiedergeben"
-
-#: src/widgets/SelectionBar.qml:39
-#, kde-format
-msgid "Append"
-msgstr "Anhängen"
-
-#: src/widgets/SelectionBar.qml:61
-#, kde-format
-msgid "Queue"
-msgstr "Warteschlange"
-
-#: src/widgets/SettingsView/SettingsDialog.qml:38
-#, fuzzy, kde-format
-#| msgid "Remove track"
-msgid "Remove source"
-msgstr "Stück entfernen"
-
-#: src/widgets/SettingsView/SettingsDialog.qml:39
-#, fuzzy, kde-format
-#| msgid ""
-#| "Are you sure you want to remove these files? This action can not be "
-#| "undone."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b044be0972efc84b3754b7f57ea156b047e352fd11f8568bf8d95244ab83ad68",
+# "contextual:75918b31e10904ef5d3aed6b489930a8ba0afc3849958df5340f0e26b79b5fb4"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:176
 msgid ""
 "Are you sure you want to remove the source: \n"
 "%1"
 msgstr ""
-"Möchten Sie diese Dateien wirklich löschen? Diese Aktion kann nicht "
-"rückgängig gemacht werden."
+"Sind Sie sicher, dass Sie die Quelle entfernen möchten: \n"
+"%1"
 
-#: src/widgets/SettingsView/SettingsDialog.qml:55
-#, kde-format
-msgid "Playback"
-msgstr "Wiedergabe"
+#: src/widgets/MetadataDialog.qml:349
+msgid "Artist"
+msgstr "Interpret"
 
-#: src/widgets/SettingsView/SettingsDialog.qml:60
-#, kde-format
-msgid "Save & Restore Session"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0f4f34b6da4b945eff4f5346802fcf2c2e30d9f11f0a36741878e140123fb92c",
+# "contextual:196e6fe8ed95eca22d6566803b5f25967905ca8b053eebb62c8b44640ce2295e"]]
+#: src/widgets/MetadataDialog.qml:359
+msgid "Artist name"
+msgstr "Künstlername"
 
-#: src/widgets/SettingsView/SettingsDialog.qml:61
-#, kde-format
-msgid "Resume the last session playlist."
-msgstr ""
+#: src/widgets/LibraryView.qml:708
+msgid "Artists"
+msgstr "Interpreten"
 
-#: src/widgets/SettingsView/SettingsDialog.qml:73
-#, kde-format
-msgid "Volume"
-msgstr ""
-
-#: src/widgets/SettingsView/SettingsDialog.qml:74
-#, kde-format
-msgid "Show volume controls."
-msgstr ""
-
-#: src/widgets/SettingsView/SettingsDialog.qml:86
-#, kde-format
-msgid "Exiting"
-msgstr ""
-
-#: src/widgets/SettingsView/SettingsDialog.qml:100
-#, kde-format
-msgid "Output"
-msgstr ""
-
-#: src/widgets/SettingsView/SettingsDialog.qml:101
-#, kde-format
-msgid "Preferred output source"
-msgstr ""
-
-#: src/widgets/SettingsView/SettingsDialog.qml:115
-#, fuzzy, kde-format
-#| msgid "Your Collection"
-msgid "Collection"
-msgstr "Ihre Sammlung"
-
-#: src/widgets/SettingsView/SettingsDialog.qml:120
-#, kde-format
-msgid "Fetch Artwork"
-msgstr "Cover-Bild abrufen"
-
-#: src/widgets/SettingsView/SettingsDialog.qml:121
-#, kde-format
-msgid ""
-"Gathers album and artists artworks from online services: LastFM, Spotify, "
-"MusicBrainz, iTunes, Genius, and others."
-msgstr ""
-
-#: src/widgets/SettingsView/SettingsDialog.qml:133
-#, kde-format
-msgid "Auto Scan"
-msgstr ""
-
-#: src/widgets/SettingsView/SettingsDialog.qml:134
-#, kde-format
-msgid ""
-"Scan all the music sources on startup to keep your collection up to date."
-msgstr ""
-
-#: src/widgets/SettingsView/SettingsDialog.qml:147
-#, kde-format
-msgid "General"
-msgstr ""
-
-#: src/widgets/SettingsView/SettingsDialog.qml:152
-#, kde-format
-msgid "Focus View"
-msgstr ""
-
-#: src/widgets/SettingsView/SettingsDialog.qml:153
-#, kde-format
-msgid "Make the focus view the default."
-msgstr ""
-
-#: src/widgets/SettingsView/SettingsDialog.qml:168
-#, kde-format
+#: src/widgets/SettingsView/SettingsDialog.qml:229
 msgid "Artwork"
 msgstr "Grafikdesign"
 
-#: src/widgets/SettingsView/SettingsDialog.qml:169
-#, kde-format
-msgid "Show the cover artwork for the tracks."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6a8dd5e411b5a0f9f0d1f8ea2be293b5b6c7782c5ab923437b8909e26a6a5d1b",
+# "contextual:c1192bf860b2978c76a39d5952994c264decac5b951a2b89a6987dfad34138e4"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:267
+msgid "Audio Backend"
+msgstr "Audio-Backend"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["548611ce58f71a173404d9cfc99816457f97ad25b814310374f5c3f096546ee8",
+# "contextual:f74e0f314949c2325231c4d220395f1ff920e9bf485a27150e5ea9be944e2997"]]
+#: src/widgets/LibraryView.qml:639 src/widgets/LibraryView.qml:643
+msgid "Back"
+msgstr "Zurück"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6eced0aaa0f17500b61920c79b1c88331ff265093560838088bcd7fafdb5b8b6",
+# "contextual:19f35d86fa2799f1de4d5ff537c27f4a22e6e0795e3ec2c8a3aa8684b43839c0"]]
+#: src/widgets/MetadataDialog.qml:319
+msgid "Basic Information"
+msgstr "Basische Informationen"
+
+#: src/widgets/MetadataDialog.qml:182
+msgid "Cancel"
+msgstr "Abbrechen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["eda09c087d4db24d40891df5a0a3cf114e08cfa4cbf82aac274216b478955713",
+# "contextual:fe08f47cd451a112e72fe007387cac344cc61a31f69139365125a9755a346624"]]
+#: src/widgets/MetadataDialog.qml:307
+msgid "Choose"
+msgstr "Wählen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["16181b46b34a7cb2564eadbbaf63a16caa9e1077fe28f8c6a8526f712dd95d61",
+# "contextual:8c3ad3f27619be38cd2f132fb1b4f5873539f9aa097fc7b070ab601521532131"]]
+#: src/widgets/MetadataDialog.qml:303
+msgid ""
+"Choose a JPEG or PNG image. It will be embedded in this track and shown for "
+"the album."
 msgstr ""
+"Wählen Sie ein JPEG- oder PNG-Bild aus. Es wird in diese Titelversion "
+"eingebettet und beim Album angezeigt."
 
-#: src/widgets/SettingsView/SettingsDialog.qml:184
-#, kde-format
-msgid "Titles"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["90e6306a76c6fb0f7e86f2b99a4da68b9003d974564a612858a891fde30d57d5",
+# "contextual:3e1462b0076a19a6d5f5823844f579b24c77232dc7026d89ff215fcb72b1805e"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:268
+msgid "Choose the audio output backend used for playback."
+msgstr "Wählen Sie den Audioausgabebackend für die Wiedergabe aus."
 
-#: src/widgets/SettingsView/SettingsDialog.qml:185
-#, kde-format
-msgid "Show the title of albums and artists in the grid view."
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ac993f9367e64633d232f8886593a995e4e79a98636d277e732205bff9c86e6b",
+# "contextual:6bf661c48bdcf6a0ccf103252701740da56f2c5271c33ee2847ace0752b190ad"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:56
+msgid "Clear Playlist"
+msgstr "Wiedergabeliste löschen"
 
-#: src/widgets/SettingsView/SettingsDialog.qml:201
-#, kde-format
-msgid "Sources"
-msgstr "Quellen"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4ec78c785dd3a6c1bcde5ba0c90c307fc5560f4c385febeadcd3ad09fa287fd3",
+# "contextual:93c45c764e77057a23efd8aa7195b8312a158d2b7d58cc69a364849a4864c0b5"]]
+#: src/widgets/MetadataDialog.qml:245
+msgid "Continue Editing"
+msgstr "Weiter bearbeiten"
 
-#: src/widgets/SettingsView/SettingsDialog.qml:238
-#, kde-format
-msgid "Add"
-msgstr "Hinzufügen"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b8438f9f375ee053ed07e1b7b836e25369f41ed53e766eea45a1fa2ea2ccb1c9",
+# "contextual:905810a9a89add805bd8b8e551bebcf9392aac9b932ebec34f37e506ae716be1"]]
+#: src/widgets/LibraryView.qml:562 src/widgets/VVaveTable/TableMenu.qml:76
+msgid "Copy Path to Clipboard"
+msgstr "Pfad in die Zwischenablage kopieren"
 
-#: src/widgets/SettingsView/SettingsDialog.qml:256
-#, kde-format
-msgid "Scan now"
-msgstr "Jetzt scannen"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["70cf63ee97b21e17eec88b0a9191c094316d7dc14113c8adadeadc13eb3c3f45",
+# "contextual:5ed3b4e981a27212344856cd681bddc558424a2efa0c2c211e9d6ef51f0bfd8d"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:401
+msgid "Could not open playlist"
+msgstr "Die Wiedergabeliste konnte nicht geöffnet werden"
 
-#: src/widgets/SettingsView/ShortcutsDialog.qml:26
-#: src/widgets/SettingsView/ShortcutsDialog.qml:39
-#, kde-format
-msgid "Unknown"
-msgstr "Unbekannt"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9539d731545e74d2b9f2d25b2308277fbc4f57ae11c2192236d47629dd556b11",
+# "contextual:bc3e92f117eaee78517542492023cae803e9d6e6c987d1e3928db2df7ccf6a81"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:430
+msgid "Could not save playlist"
+msgstr "Die Wiedergabeliste konnte nicht gespeichert werden"
 
-#: src/widgets/SleepTimerDialog.qml:32
-#, kde-format
-msgid "15 minutes"
-msgstr ""
+#: src/widgets/VVaveTable/TableMenu.qml:98
+msgid "Delete"
+msgstr "Löschen"
 
-#: src/widgets/SleepTimerDialog.qml:49
-#, kde-format
-msgid "30 minutes"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["42d24eb6454ba5aa8a0b205345fe5752f4374b3b973683f06788a3185e9ac781",
+# "contextual:30979c8eb69162c7250963a20cc0b5a925312e801996ca86b4b2076af99dde4e"]]
+#: src/widgets/SelectionBar.qml:46
+msgid "Delete Files"
+msgstr "Dateien löschen"
 
-#: src/widgets/SleepTimerDialog.qml:67
-#, kde-format
-msgid "1 hour"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6b4a6116baebaf89def9412a0df8926c6b5e5eec0c079eb13492e2f1be199c75",
+# "contextual:939a17f590464b9c7179ca926324933952a03ec75d87b50aff8d300cfe191ebb"]]
+#: src/widgets/MetadataDialog.qml:389
+msgid "Describe where this track appears within the release."
+msgstr "Beschreiben Sie, wo dieser Titel in der Veröffentlichung erscheint."
 
-#: src/widgets/SleepTimerDialog.qml:85
-#, kde-format
-msgid "End of track"
-msgstr "Ende des Lieds"
+#: src/main.cpp:65 src/main.cpp:66 src/main.cpp:67
+msgid "Developer"
+msgstr "Entwickler"
 
-#: src/widgets/SleepTimerDialog.qml:103
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["89fc217b35a43e58e6eb1c509b505c69306f389d7104d9c760fa782ce0435054",
+# "contextual:2e806f074f36bd9b11cd1d6125bb7d5a6362463bf22eb2710c4d8a2e04104fb6"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:33
+msgid "Disabled"
+msgstr "Deaktiviert"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["db948bb6c42ec8319d68c100ee445db7036c4cdc6b688771eec9e9ca9598166a",
+# "contextual:78d9a5fa5e64e156871b71132516cb6a32f21b4ad17ccbf371e8bb2628dbfe93"]]
+#: src/widgets/MetadataDialog.qml:244
+msgid "Discard Changes"
+msgstr "Änderungen löschen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0792f0996f39baca4a9512783482a3fb2a02c7df9db3c069097cb568ccd3cd50",
+# "contextual:d71197215957efde5743e8649d907149d27664bd4905a561763dea0903e7fbfb"]]
+#: src/widgets/LibraryView.qml:548 src/widgets/MetadataDialog.qml:34
+msgid "Edit Metadata"
+msgstr "Metadaten bearbeiten"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b331a31d5519bf417190563825f34b21184c0089033b72eac6846b92f804075b",
+# "contextual:ab514a7e81d37606b9cdba95e97cde161a4f679cbeae09d59e579edcca75cb63"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:37
+msgid "End of current track"
+msgstr "Ende der aktuellen Titelwiedergabe"
+
+#: src/widgets/SettingsView/SettingsDialog.qml:38
 msgid "End of playlist"
 msgstr "Ende der Wiedergabeliste"
 
-#: src/widgets/SleepTimerDialog.qml:123
-#, kde-format
-msgid "Off"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b4f83e2e6b86f646ee742485adcfa687d69bc5603ee9581020892f58066daeff",
+# "contextual:be1a96a1250910be1f7a2078a7b26504f77ff5f91ca9473029cb098a2a0ad032"]]
+#: src/widgets/LibraryView.qml:721
+msgid "Favorites"
+msgstr "Favoriten"
 
-#: src/widgets/SleepTimerDialog.qml:145
-#, kde-format
-msgid "Close application after"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["638e249f4a15ebb84957da130701d138a6e06d88dceeaa2e6dcd91db70cc1381",
+# "contextual:35b136e7df02eb51f5e771ccb3601915fe86ce9fcb43c1f97974c64679c2ca60"]]
+#: src/widgets/VVaveTable/VVaveTable.qml:143
+msgid "Filter"
+msgstr "Filter"
 
-#: src/widgets/SleepTimerDialog.qml:160
-#, fuzzy, kde-format
-#| msgid "Select"
-msgid "Set"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["45693c9166fd61a07f51f5354a47c106f642b2c91ba5b925cca37ec7d96b72f5",
+# "contextual:57ab49a1323200f7b758bf48e612526d99eb4ba17186113797d6b8d0d6fb0427"]]
+#: src/widgets/LibraryView.qml:743
+msgid "Filter results"
+msgstr "Ergebnisse filtern"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7f0819efe1dc6209244661515be7bea024942401ec6ce328bce8860614c8d526",
+# "contextual:6794424fc422e15fe3fa98a12fddaaa2b4010db5a01295169605ec42aacad124"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:198
+msgid "Focus View"
+msgstr "Fokussansicht"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e70a37c36b12351115a4ff67b11c911e26d1a0322c671bb0b81f11dafa6a11c7",
+# "contextual:5fd5900f5c76fb03657c8b285d7fb0051535cee784dabab79d23a886d9811927"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:193
+msgid "General"
+msgstr "Allgemeine Einstellungen"
+
+#: src/widgets/MetadataDialog.qml:400
+msgid "Genre"
+msgstr "Genre"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["efe02a01f0e542753b91049df3e64b55a65f1587060aed2b98460d7160a081e5",
+# "contextual:5fdc277174340e32292e4b7021ca2ae22d123dbb79341e3925eb5204828b76f7"]]
+#: src/widgets/VVaveTable/VVaveTable.qml:162
+msgid "Genre Ascending"
+msgstr "Genre Aufsteigend"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a317434d7ccd1f809709c999c6e26f9f08aa048f7ce50704cc990efec2a5724c",
+# "contextual:5fdc277174340e32292e4b7021ca2ae22d123dbb79341e3925eb5204828b76f7"]]
+#: src/widgets/VVaveTable/VVaveTable.qml:162
+msgid "Genre Descending"
+msgstr "Genre Absteigend"
+
+#: src/widgets/LibraryView.qml:534 src/widgets/VVaveTable/TableMenu.qml:67
+msgid "Go to Album"
+msgstr "Zu Album gehen"
+
+#: src/widgets/LibraryView.qml:522 src/widgets/VVaveTable/TableMenu.qml:60
+msgid "Go to Artist"
+msgstr "Zu Interpreten gehen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c410118a5815e1c809371dcb56daa2f83ebb9a6e4b12d31323e21b844ea03e0e",
+# "contextual:acbe90f85952529489170760c53a15d9080df9064c99b9793f1e08439668f6f8"]]
+#: src/widgets/MetadataDialog.qml:320
+msgid "Identify the track and the album it belongs to."
+msgstr "Identifizieren Sie den Titel und das Album"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7a9de2c20ca71ab0676ca15073b7c149c15e1158452c0fed66bde879314eb964",
+# "contextual:e04fbdc2b6bc0f9e8bae9c306b8eee331a7491f6d74939097cbfae9da1a02bed"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:199
+msgid "Make the focus view the default."
+msgstr "Setzen der Fokussansicht als Standard"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["621340ff926340d3e5dcce0e62470ade1a524e0bbf622509c473652b3502e1e0",
+# "contextual:445db423a26586ab7cf12bc266e1ef5e1c767481307dbc7eb7f4ec4894027957"]]
+#: src/widgets/LibraryView.qml:1003
+msgid "Mark tracks as favorites to see them here"
+msgstr "Titel als Favoriten markieren, um sie hier anzuzeigen"
+
+#: src/main.qml:331
+msgid "Missing file"
+msgstr "Fehlende Datei"
+
+#: src/widgets/LibraryView.qml:1112
+msgid "No Albums!"
+msgstr "Keine Alben!"
+
+#: src/widgets/LibraryView.qml:1111
+msgid "No Artists!"
+msgstr "Keine Interpreten!"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4c8ec3a4543b03de463b7a1e584cd6149e0efef17987041fe9192e4c10a024ff",
+# "contextual:04c9340930ae3796a3e74a41fca25baea080e74a92b42bfee75f250960a2c021"]]
+#: src/widgets/LibraryView.qml:1000
+msgid "No Favorites!"
+msgstr "Keine Favoriten!"
+
+#: src/widgets/LibraryView.qml:1001
+msgid "No Tracks!"
+msgstr "Keine Lieder!"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4e2117bedc561af7542968ec10c8c5bbe04db38f8d8cae476cccbc0f7b648a31",
+# "contextual:0c1d25d76e4c420513eff8fce2d1055521e8ef706d3b8268feeafdb22aff79d3"]]
+#: src/main.qml:667
+msgid "Nothing Playing"
+msgstr "Nichts abgespielt"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["87815c79757a1fc01aad055de70b63357bb05c654bbe3d813c71da59e52eb224",
+# "contextual:d4a3c2b436012f3f09f828fcf6af0811e52fc7ffa921a1ec6bfced02c3ce28e7"]]
+#: src/widgets/LibraryView.qml:1187
+msgid "Nothing to play!"
+msgstr "Nichts zum Abspielen!"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e58f1d3c36f851bff958d18947447043e11eb5c0a4b2d62cbbfc815def6ea5d1",
+# "contextual:15a6b7665cc78ad14cd5c4bfe3af6f10000ec17148008d57fd3bb0916599b252"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:90
+msgid "Open Playlist from File"
+msgstr "Wiedergabeliste aus einer Datei öffnen"
+
+#: src/main.cpp:60
+msgid "Organize and listen to your music."
+msgstr "Musik anhören und verwalten."
+
+#: src/widgets/SelectionBar.qml:28
+msgid "Play"
+msgstr "Wiedergeben"
+
+#: src/widgets/LibraryView.qml:663
+msgid "Play All"
+msgstr "Alles wiedergeben"
+
+#: src/widgets/LibraryView.qml:495 src/widgets/VVaveTable/TableMenu.qml:41
+msgid "Play Next"
+msgstr "Nächste wiedergeben"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["50cf2e101d82f070b841915a96bc3cea93c1dd0c90d02d5ae956e3965e0811e8",
+# "contextual:1c42f9094d95f8f7600656f9554e6c815cba8518f3fc923a6371d4461ddff028"]]
+#: src/widgets/LibraryView.qml:659
+msgid "Play all"
+msgstr "Alles abspielen"
+
+#: src/main.qml:602
+msgid "Play and pause"
+msgstr "Wiedergeben und pausieren"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5d566ec874969e62d422323314f388c4c016dc7d980fd0c4099c476309032ce7",
+# "contextual:26554ced9be164473e79b5b4864ce6dfb39eb43737126c0f153c0afcc30ef1ea"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:181
+msgid "Play videos from your library to build a playlist."
+msgstr ""
+"Spielen Sie Videos aus Ihrer Bibliothek, um eine Wiedergabeliste zu "
+"erstellen."
+
+#: src/widgets/SettingsView/SettingsDialog.qml:243
+msgid "Playback"
+msgstr "Wiedergabe"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ea1f8a195d5ba3ab4bfb302ae704d37fedd51e6598c3fa081468902e878d9432",
+# "contextual:52f3d6147fb4f23c50b58f0bf3b14b122731a378c31127f36a8cd81e5dd49e51"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:148
+msgid "Playback Mode: Normal"
+msgstr "Wiedergabemodus: Normal"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2b3a405912edebed952969f41f4dcadcc7d32636fbf679ead36ed3925e6e6fba",
+# "contextual:52f3d6147fb4f23c50b58f0bf3b14b122731a378c31127f36a8cd81e5dd49e51"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:148
+msgid "Playback Mode: Shuffle"
+msgstr "Wiedergabemodus: Zufällig"
+
+#: src/services/local/powermanagementinterface.cpp:126
+msgctxt "explanation for sleep inhibit during play of music"
+msgid "Playing music"
+msgstr "Musikwiedergabe"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6ed5edfd27fe8c462371ae67051cd7e827ae7d266e13a58c411ad3c7ba972b03",
+# "contextual:369f64c6399e9175c6a51c40579d3909a359d598ead9fcdf0b5f13f7e0de1dd4"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:180
+msgid "Playlist is Empty"
+msgstr "Die Wiedergabeliste ist leer"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4513776da37d2e70255285d8a29686d0ba8d6f2bb992297def29a0aef71ea7f4",
+# "contextual:6bbf51825c03ea74f51d1460229ede6194c5758fd988bfcff3bfc51749d5ad66"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:399
+msgid "Playlist loaded"
+msgstr "Wiedergabeliste geladen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["99ece86d75bc38f4e989198e7f270fd4126b5a69f55d74bf5bd869097b18329b",
+# "contextual:0bd921196c9e30883dc893ac42f47b07f7c09c4b19200381f0891daf47a110eb"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:428
+msgid "Playlist saved"
+msgstr "Wiedergabeliste gespeichert"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["880266a57499553eaadca332b8d9bafa8ed060e4020cf7b8e87a069a59ab66a1",
+# "contextual:1292185248e947c009bd05e04da8cd14adbabe86fb025f090efcb132b13c22b4"]]
+#: src/widgets/MetadataDialog.qml:388
+msgid "Release Details"
+msgstr "Veröffentlichungsdetails"
+
+#: src/main.qml:314 src/widgets/SettingsView/SettingsDialog.qml:180
+msgid "Remove"
+msgstr "Entfernen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["441b64e49a35bc863608cd0eaf02dc083a819aa64d0db80d3528304d4a39f65b",
+# "contextual:141d61f932f87490bb8bd5a2ca3b28eaaab23081dc780e70c38dad4c632e4c47"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:175
+msgid "Remove Source"
+msgstr "Quelle entfernen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5469c8b9e358947f6c4182b04979dc2ed85c2802af538bb941240b0365f97d50",
+# "contextual:ec20407ce1c83e98e31e7203c65dc6b3b296a5f70a0951c93e11e95cd70a0fd1"]]
+#: src/widgets/LibraryView.qml:507 src/widgets/VVaveTable/TableMenu.qml:51
+msgid "Remove from Favorites"
+msgstr "Aus Favoriten entfernen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0a4dd1d9b8a03800c063177b7086ed7e478312bb0d722aa74cad287c68d7bc7b",
+# "contextual:96649a6476787d40ba11db90b1236b84a693df46ec8929eedabdea38a4e30826"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:121
+msgid "Repeat: All"
+msgstr "Wiederholen: Alle"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["72cf35b7261c54bd9aa61bfb7750ec6878b6df5dc31a96d111e7ad6780d5bae4",
+# "contextual:71a886c315c27c7b1ca2f493516d9b9f2ad1ef07b396e00bbccc47dc35e3b3a3"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:120
+msgid "Repeat: Off"
+msgstr "Wiederholen: Aus"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f6b2ff39f540eb8164628b1f1a838aea1eb673394253fa603d8935297eaaf36e",
+# "contextual:141a6974d959eebce3bdaa5cf58425588a650744f63e99905dabfe10a042471c"]]
+#: src/widgets/MetadataDialog.qml:187
+msgid "Save"
+msgstr "Speichern"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["520eff524f233e6769811b5673f3cf150c9cb60215ff376eb15613f52ce812fb",
+# "contextual:acfb2411a566194139c01b6fed00774e9c02c1622eca585768934c55dc1763c3"]]
+#: src/widgets/MainPlaylist/MainPlaylist.qml:99
+msgid "Save Playlist to File"
+msgstr "Speichern der Wiedergabeliste als Datei"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["dd097e77dd737a2ac71a1f2faa492711111dd78d77d8ae7d9067c57b01e78810",
+# "contextual:107760fee8c91ad31eafd41e7bb85e89d12bbc900656996daead6502a9dfeb7c"]]
+#: src/widgets/LibraryView.qml:783 src/widgets/LibraryView.qml:789
+msgid "Search"
+msgstr "Suchen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["199c1f7e0e2382ade1fe1dd7b1a190b947e52cd0fd221a40d9ab8d1c1ab2ef22",
+# "contextual:f1fe2c17ac3b04bfdc7264e64ce6184f3086157ae5a8e8a5ad1f84684c3f0ec1"]]
+#: src/widgets/VVaveTable/VVaveTable.qml:176
+msgid "Search tracks"
+msgstr "Suchen nach Titeln"
+
+#: src/widgets/LibraryView.qml:481 src/widgets/VVaveTable/TableMenu.qml:28
+msgid "Select"
 msgstr "Auswählen"
 
-#: src/widgets/TracksView.qml:31
+#: src/main.qml:451
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: src/main.qml:444 src/widgets/SettingsView/ShortcutsDialog.qml:26
+msgid "Shortcuts"
+msgstr "Kurzbefehle"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["02dea575a8d92fadc29faaca4102a5b24d5712bb38125d91c4175b6c586a6bf5",
+# "contextual:7a7213e7737bb4f814bc104646b38d6c167ee6a04960aaf38afa687e1890635a"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:230
+msgid ""
+"Show artwork and fetch missing album and artist covers from online services."
+msgstr ""
+"Artwork anzeigen und fehlende Album- sowie Künstlerabbildungen online "
+"abrufen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6dfad55276ed3af83e9547e72e037fb0d22180613ff713fcbf0533aec90a29b9",
+# "contextual:d2e3759f80ce554f4d3be9a66a4a2ad428fa749c454d9007da8b64b2f6b5daeb"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:215
+msgid "Show the title of albums and artists in the grid view."
+msgstr "Titel der Alben und Künstler in der Gitteransicht anzeigen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["303d56ee6db91f651b12c57bca151d794ed0e8abc67fcd14903af9360bae0d7e",
+# "contextual:cbf686cd3e111749c0c016afc1fe94ff1d101fed36cb93496aea7b849f30697d"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:247
+msgid "Sleep Timer"
+msgstr "Schlafzeitgeber"
+
+#: src/widgets/LibraryView.qml:683
+msgid "Songs"
+msgstr "Lieder"
+
+#: src/widgets/SettingsView/SettingsDialog.qml:324
+msgid "Sources"
+msgstr "Quellen"
+
+#: src/widgets/LibraryView.qml:1188
+msgid "Start putting together your playlist."
+msgstr "Stellen Sie jetzt Ihre Wiedergabeliste zusammen."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["405a11efb3a705b87ae89bcf8123169cd47ea3c83589953fe60aa8a98262a74c",
+# "contextual:8cf06c71edafa51cedc7b12065e1a0fe089bd76b7e57aaf1c3f92c48291f23cb"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:248
+msgid ""
+"Stop playback after a selected amount of time or when the playlist finishes."
+msgstr ""
+"Wiedergabe nach Ablauf einer bestimmten Zeit oder beim Abschluss der "
+"Wiedergabeliste stoppen"
+
+#: src/widgets/MainPlaylist/MainPlaylist.qml:206
+msgid "Syncing to "
+msgstr "Abgleich mit "
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7055d7632c72b968e19ff95ce96bbc26b9ef25814fa65db1276564d3f1269be6",
+# "contextual:bfece4824045eb9e39bf455c1e383d504209c9aaa62cbc9969d6c249faaaa448"]]
+#: src/widgets/MetadataDialog.qml:239
+msgid "The metadata has changed. Do you want to discard your changes?"
+msgstr ""
+"Die Metadaten haben sich geändert. Möchten Sie Ihre Änderungen löschen?"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b1816972405f55ba78d6342a36bd7bf89f34179569da992f64c3d838276045e7",
+# "contextual:ccf72011d46e4b673d253ab4cefa223f4edb022a60f24de7acba63fc091bc26a"]]
+#: src/widgets/MetadataDialog.qml:401
+msgid "The musical style used to categorize the track."
+msgstr "Der musikalische Stil, mit dem der Titel kategorisiert wird"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9a72a6e9bd0b58a871972479667f0c6db1e2a13d2591f801db476f89a2cf62eb",
+# "contextual:f8a58149894cb22774d0a3dcce62268a9f6aba6dc9665ef6d26862046a78e5bf"]]
+#: src/widgets/MetadataDialog.qml:332
+msgid "The name of this track."
+msgstr "Der Name dieses Titels"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a470c36b72a8b73003966d9a233d44d65c5463c3b6bc8672a3c8e5bf020f2ffd",
+# "contextual:fd0952e086d696caad35ad420d4f85b4cbc558813587d736153bc24965c3f592"]]
+#: src/widgets/MetadataDialog.qml:350
+msgid "The primary performer of this track."
+msgstr "Der Hauptdarsteller dieses Titels"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["30dd52365a31fb999e93bdc13b8e7f6e4f041c83367daf590221d41f3e4fbe0a",
+# "contextual:cf77575566634b1e69bf91a01573f585ac8338689f93d008ed77c94b518f43c0"]]
+#: src/widgets/MetadataDialog.qml:368
+msgid "The release that contains this track."
+msgstr "Die Veröffentlichung, in der dieses Lied enthalten ist."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["cb49b94bf3755631dd876cc0166d5fa17555651d0eff67f586ac8ea5628ab2a5",
+# "contextual:2e172c6e54ea60521937178489f6e2bcec867b864186bbe6f856a6827f6377b7"]]
+#: src/widgets/MetadataDialog.qml:419
+msgid "The track position within the album."
+msgstr "Die Position des Liedes innerhalb des Albums."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9f8c1e0b2319b648de470a64b394b65af2e7926333b7243792269c1ba72192c8",
+# "contextual:ac4ddcda125a456230b730c4ac805a3e3c23394f617d22aee7669a0da89ac142"]]
+#: src/widgets/MetadataDialog.qml:439
+msgid "The year this track or album was released."
+msgstr "Das Jahr, in dem dieses Lied oder Album veröffentlicht wurde."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["abcafc82daaf011f015f2052b8c779f87a1ab4164e9bf17d67149b4f746fc0a3",
+# "contextual:471e2446744a6e9f04ba793daee554a37489532e2b43b86eea6e09720f018e93"]]
+#: src/widgets/MetadataDialog.qml:331
+msgid "Title"
+msgstr "Titel"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["43c23aa13bb50dc94d2afbc3e958c241a3e05392d882c2d457e398d3bf610254",
+# "contextual:e55c598b73b8825e65c2a089ab5ee07c30f8c51691f36ea9f7dc18650ba152cf"]]
+#: src/widgets/VVaveTable/VVaveTable.qml:152
+msgid "Title Ascending"
+msgstr "Titel Aufsteigend"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e477281fcb63cac4a96b01f7bc03d5b6a990eeca758cfe83377f447ff4585e82",
+# "contextual:e55c598b73b8825e65c2a089ab5ee07c30f8c51691f36ea9f7dc18650ba152cf"]]
+#: src/widgets/VVaveTable/VVaveTable.qml:152
+msgid "Title Descending"
+msgstr "Titel Absteigend"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["abcafc82daaf011f015f2052b8c779f87a1ab4164e9bf17d67149b4f746fc0a3",
+# "contextual:adc4f4a6a38a3230508847ac71c6c79be57b461c0d876bf0e4f0cf39a39de649"]]
+#: src/widgets/SettingsView/SettingsDialog.qml:214
+msgid "Titles"
+msgstr "Titel"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6ea7ed17fd407bd059d9dd52b1bc9fdb92f10452686d8f8f88131c0209cbe531",
+# "contextual:2cdfe39ec6f9f87f167f9c5565b5a4f9c147b92dc91eef7d555316c18beed549"]]
+#: src/widgets/LibraryView.qml:615 src/widgets/LibraryView.qml:621
+msgid "Toggle Sidebar"
+msgstr "Seitenleiste umschalten"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9fe61157317a52de06ea9f28d9cc496f527045c2496983aecaa82354a47473a7",
+# "contextual:379369c89dd97dc004e76231d977891598a117f6d50f45aa7d2223117f4e2579"]]
+#: src/widgets/MetadataDialog.qml:418
+msgid "Track Number"
+msgstr "Liednummer"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["74828e88d4e3c95a20e79f314ee05ae6741d90b9099fbf774f2d910822fb8dc9",
+# "contextual:ad2dc9aaa2ee6691de45898774fa50e766b71d77548f982433aff2ba25872159"]]
+#: src/widgets/MetadataDialog.qml:341
+msgid "Track title"
+msgstr "Liedtitel"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["77f120b20528a4bf2c79ae0e7dda279bd7e34287f087dc64b5ca1b59c1cb3fc7",
+# "contextual:c9e1692a688fe83a1b576b4a531322cf6f8980b0b58d644485fd8050e52c0253"]]
+#: src/widgets/MetadataDialog.qml:238
+msgid "Unsaved Changes"
+msgstr "Ungespeicherte Änderungen"
+
+#: src/main.cpp:58
+msgid "Vvave"
+msgstr "Vvave"
+
+#: src/widgets/MetadataDialog.qml:438
+msgid "Year"
+msgstr "Jahr"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["23c6d24eec966bc043ea0071a0b4850c4ee5bf141c647e654c56754024074d13",
+# "contextual:7c27f9f6ac746c4f8887e17aca2c0a8a1696e6a1ffcede8f3f9f8fa1b86001b3"]]
+#: src/widgets/MetadataDialog.qml:410
+msgid "e.g. Jazz"
+msgstr "z. B. Jazz"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["704fc0e991ddca39eef722ee0f9d1e6b3e09104e57aa6f23f4d45deb257342df",
+# "contextual:d7e87455df96bd559e6c4d8e20778883e66d42617618af52c33d825e3bdea000"]]
+#: src/main.cpp:62
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr "© %1 Entwickelt von Nitrux | Erbaut mit MauiKit"
+
+#, fuzzy, kde-format
+#~ msgid "Are you sure you want to stop the music playing and exit?"
+#~ msgstr ""
+#~ "Möchten Sie diese Dateien wirklich löschen? Diese Aktion kann nicht "
+#~ "rückgängig gemacht werden."
+
 #, kde-format
-msgid "Open file"
-msgstr "Datei öffnen"
+#~ msgid "Remove track"
+#~ msgid_plural "Remove %1 tracks"
+#~ msgstr[0] "Lied entfernen"
+#~ msgstr[1] "%1 Lieder entfernen"
+
+#, kde-format
+#~ msgid ""
+#~ "Are you sure you want to remove these files? This action can not be undone."
+#~ msgstr ""
+#~ "Möchten Sie diese Dateien wirklich löschen? Diese Aktion kann nicht "
+#~ "rückgängig gemacht werden."
+
+#, kde-format
+#~ msgid "Track added to playlist"
+#~ msgstr "Lied zur Wiedergabeliste hinzugefügt"
+
+#, kde-format
+#~ msgid "Toogle SideBar"
+#~ msgstr "Seitenleiste umschalten"
+
+#, kde-format
+#~ msgid "Next"
+#~ msgstr "Weiter"
+
+#, kde-format
+#~ msgid "Tags"
+#~ msgstr "Stichwörter"
+
+#, kde-format
+#~ msgid "Folders"
+#~ msgstr "Ordner"
+
+#, kde-format
+#~ msgid "Most Played"
+#~ msgstr "Am meisten wiedergegeben"
+
+#, kde-format
+#~ msgid "Random Tracks"
+#~ msgstr "Zufällige Lieder"
+
+#, kde-format
+#~ msgid "Recent Tracks"
+#~ msgstr "Kürzlich gespielte Lieder"
+
+#, kde-format
+#~ msgid "Never Played"
+#~ msgstr "Nie wiedergegeben"
+
+#, kde-format
+#~ msgid "Classic Tracks"
+#~ msgstr "Klassische Lieder"
+
+#, kde-format
+#~ msgid "Add sources"
+#~ msgstr "Quellen hinzufügen"
+
+#, kde-format
+#~ msgid "This list is empty"
+#~ msgstr "Diese Liste ist leer"
+
+#, kde-format
+#~ msgid "Append All"
+#~ msgstr "Alles anhängen"
+
+#, kde-format
+#~ msgid ""
+#~ "Are you sure you want to delete the file from your computer? This action can"
+#~ " not be undone."
+#~ msgstr ""
+#~ "Möchten Sie diese Datei wirklich von Ihrem Computer löschen? Diese Aktion "
+#~ "kann nicht rückgängig gemacht werden."
+
+#, kde-format
+#~ msgid "Fav it"
+#~ msgstr "Zu Favoriten hinzufügen"
+
+#, kde-format
+#~ msgid "UnFav it"
+#~ msgstr "Aus Favoriten entfernen"
+
+#, kde-format
+#~ msgid "Edit"
+#~ msgstr "Bearbeiten"
+
+#, kde-format
+#~ msgid "Share"
+#~ msgstr "Teilen"
+
+#, kde-format
+#~ msgid "Add to playlist"
+#~ msgstr "Zur Wiedergabeliste hinzufügen"
+
+#, kde-format
+#~ msgid "Show in Folder"
+#~ msgstr "In Ordner anzeigen"
+
+#, kde-format
+#~ msgid "Opps!"
+#~ msgstr "Ups!"
+
+#, kde-format
+#~ msgid "Find"
+#~ msgstr "Suchen"
+
+#, kde-format
+#~ msgid "No Results!"
+#~ msgstr "Keine Ergebnisse"
+
+#, kde-format
+#~ msgid "Try with something else"
+#~ msgstr "Versuchen Sie etwas anderes"
+
+#, fuzzy, kde-format
+#~ msgid "Info"
+#~ msgstr "Datei-Informationen"
+
+#, kde-format
+#~ msgid "Filter %1 folder"
+#~ msgid_plural "Filter %1 folders"
+#~ msgstr[0] "%1 Ordner filtern"
+#~ msgstr[1] "%1 Ordner filtern"
+
+#, kde-format
+#~ msgid "No Folders!"
+#~ msgstr "Keine Ordner!"
+
+#, kde-format
+#~ msgid "This source folder seems to be empty!"
+#~ msgstr "Dieser Quellordner scheint leer zu sein."
+
+#, kde-format
+#~ msgid "Artist Info"
+#~ msgstr "Interpreten-Informationen"
+
+#, kde-format
+#~ msgid "Album Info"
+#~ msgstr "Album-Informationen"
+
+#, kde-format
+#~ msgid "Metadata"
+#~ msgstr "Metadaten"
+
+#, kde-format
+#~ msgid "Embedded metadata info."
+#~ msgstr "Eingebettete Metadateninformationen."
+
+#, kde-format
+#~ msgid "Track Title"
+#~ msgstr "Liedtitel"
+
+#, kde-format
+#~ msgid "Track"
+#~ msgstr "Lied"
+
+#, kde-format
+#~ msgid "Comment"
+#~ msgstr "Kommentar"
+
+#, kde-format
+#~ msgid "Remove from playlist"
+#~ msgstr "Aus Wiedergabeliste entfernen"
+
+#, kde-format
+#~ msgid "No Playlists!"
+#~ msgstr "Keine Wiedergabelisten!"
+
+#, fuzzy, kde-format
+#~ msgid "Remove '%1'?"
+#~ msgstr "„%1“ entfernen"
+
+#, kde-format
+#~ msgid "Append"
+#~ msgstr "Anhängen"
+
+#, kde-format
+#~ msgid "Queue"
+#~ msgstr "Warteschlange"
+
+#, fuzzy, kde-format
+#~ msgid "Remove source"
+#~ msgstr "Stück entfernen"
+
+#, fuzzy, kde-format
+#~ msgid "Collection"
+#~ msgstr "Ihre Sammlung"
+
+#, kde-format
+#~ msgid "Fetch Artwork"
+#~ msgstr "Cover-Bild abrufen"
+
+#, kde-format
+#~ msgid "Scan now"
+#~ msgstr "Jetzt scannen"
+
+#, kde-format
+#~ msgid "Unknown"
+#~ msgstr "Unbekannt"
+
+#, kde-format
+#~ msgid "End of track"
+#~ msgstr "Ende des Lieds"
+
+#, fuzzy, kde-format
+#~ msgid "Set"
+#~ msgstr "Auswählen"
+
+#, kde-format
+#~ msgid "Open file"
+#~ msgstr "Datei öffnen"
 
 #~ msgid "Auto Resume"
 #~ msgstr "Automatisch fortsetzen"
@@ -692,23 +1029,17 @@ msgstr "Datei öffnen"
 #~ msgstr "Zwischen hellem und dunklem Farbschema umschalten."
 
 #, fuzzy
-#~| msgid "© 2019-%1 Maui Development Team"
 #~ msgid "© 2019-2023 Maui Development Team"
 #~ msgstr "Copyright © 2019-%1 Maui-Entwicklerteam"
-
-#~ msgid "Vvave"
-#~ msgstr "Vvave"
 
 #~ msgid "Remove %1 tracks"
 #~ msgstr "%1 Stücke entfernen"
 
 #, fuzzy
-#~| msgid "Configure the app plugins and behavior."
 #~ msgid "Configure the playback behavior."
 #~ msgstr "Module und Verhalten der App einrichten."
 
 #, fuzzy
-#~| msgid "Configure the app plugins and behavior."
 #~ msgid "Configure the app plugins and collection behavior."
 #~ msgstr "Module und Verhalten der App einrichten."
 
