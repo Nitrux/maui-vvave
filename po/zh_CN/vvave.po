@@ -22,7 +22,7 @@ msgstr ""
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["dbaa1c565cb1f1085c5734b1214918b61daae6907d44553b76d82cc81046e8aa",
-# "contextual:97f7d70c83fe1e13050c44a36451a6b5d01e9217b84c2346740a24dff6f6c440"]]
+# "contextual:41b13760d6fa62523aba799f2810e4047b04e6b38ce04cf1a4cef0813428af23"]]
 #: src/widgets/SettingsView/SettingsDialog.qml:34
 msgid "15 minutes"
 msgstr "15分钟"
@@ -30,7 +30,7 @@ msgstr "15分钟"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["859757ea792a73da5759af900efdf0cb711a32105a6ffc5e2acf076408b8fb28",
-# "contextual:c6aca40e369f7f4691a9e551794ab8155fd5dd13e35c9b973b4b97162aec72e9"]]
+# "contextual:2dd69b39e45879a3467d379c9bac484b2fe73d691eb564198ea72baf5eac3239"]]
 #: src/widgets/SettingsView/SettingsDialog.qml:35
 msgid "30 minutes"
 msgstr "30分钟"
@@ -38,7 +38,7 @@ msgstr "30分钟"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["fd70a9cdcc5cab82bb336df661b7869912081b41329ce2e680bd2c9ad1c94750",
-# "contextual:59314c076d98a5002b418e677254beb245d560bf989162278e127b2b190dd08c"]]
+# "contextual:c4a4fee60e53d34d94a3cf132b26bb569813e745a4f16ca3a69ea8547963890a"]]
 #: src/widgets/SettingsView/SettingsDialog.qml:36
 msgid "60 minutes"
 msgstr "60分钟"
@@ -46,7 +46,7 @@ msgstr "60分钟"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["52d25a9e30ba94f1fd31be6b2c885f95566ace7516e4351333d96a9fa3d5689e",
-# "contextual:4b00fdb7a9612a86b5e1bba4174e7183b3e118056da825538eafe0cc2eaaa98c"]]
+# "contextual:7248929d2133e7e22c1093919b4897d4fd22e226e00b108f8f6ff3aed735018c"]]
 #: src/main.qml:458
 msgid "About"
 msgstr "关于"
@@ -54,7 +54,7 @@ msgstr "关于"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["7a8a11ead50742a2a0a7258309a42663a29f9354a6cc313c407fb0be8ee35001",
-# "contextual:abd436f78140bb606ff9e369cc8ac02d5bd48ed3fd327459299a102aeaa873ca"]]
+# "contextual:b76136afc29e36f60209d8b673dfd60c91e428be89fed5badde63a5e2620b34c"]]
 #: src/widgets/SettingsView/SettingsDialog.qml:362
 msgid "Add"
 msgstr "添加"
@@ -62,7 +62,7 @@ msgstr "添加"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["9520b14cd4364b789e1705e7aa6a68b5916aabea1f875e7d3bbfd7cd720ce4fc",
-# "contextual:d64a8475c77782364e6bcdceb6b6f68a18d136b50df61e5e8a131955b0ab9c57"]]
+# "contextual:88d647c69468a7a7dd044692e39b4872250e57d6a2737d5cd9243f254b94be47"]]
 #: src/widgets/LibraryView.qml:1004 src/widgets/LibraryView.qml:1113
 msgid "Add new music sources"
 msgstr "添加新的音乐资源"
@@ -70,7 +70,7 @@ msgstr "添加新的音乐资源"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["5c662104bb5a93768335e7d5a1c5bb3127e11b32e21c92c09fbf1b82aaa5ef47",
-# "contextual:783201cb9e238f9ad6d277fff2f88a829b39a91ba0cb4900b836fb648dc045e3"]]
+# "contextual:8968ddf569ac9c8dc46180ff32591c662d88bcbac1c9586178eb4706b4ef5c90"]]
 #: src/widgets/LibraryView.qml:507 src/widgets/VVaveTable/TableMenu.qml:51
 msgid "Add to Favorites"
 msgstr "添加到收藏夹"
@@ -78,7 +78,7 @@ msgstr "添加到收藏夹"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["21c50d7f6250ce445702cca68f10305581a1f14fd9c2b41a901ae9306bfa3b7c",
-# "contextual:a233bf159d2e58157546d9d50332596061c7e7217729a545d18e277b7e768941"]]
+# "contextual:6dc2819e16e657ca2f1a2d9c1126914dd078744faca80e6a6ecab8c2e7a06bc2"]]
 #: src/widgets/SelectionBar.qml:39
 msgid "Add to Playlist"
 msgstr "添加到播放列表"
@@ -86,23 +86,23 @@ msgstr "添加到播放列表"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["9e070772b1850c0b1acd2d999da287434fb2520f494345e337945c514e2c6c93",
-# "contextual:cc8840bd598668a4aec4ab0c8ad4a29da94dd7d1c2b8f2540fbc85d76d2b42eb"]]
+# "contextual:d2963ff3ac2fcc98957a1dc97445b9f3739d9b0ab74ac3e0daf0769dede7e1fb"]]
 #: src/widgets/MetadataDialog.qml:367
 msgid "Album"
 msgstr "专辑"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["fc549fa81f5bd5771cff7ce0072051d154c54f00e8fa5e746403fade3afe3f6a",
-# "contextual:a28a235d0f7a4c1f50093bb3bb6f8b3bd3d9c124c271ce93f81afd03fab83bfe"]]
+# [["5750d9443757e39b65a22bbad14bf0ee393468db4b3e40d6c82656ef9ed2d7f2",
+# "contextual:1618b327d525f54668f71891f71acd5f446d067c9507a7ef4f210e2c93a6a2a7"]]
 #: src/widgets/MetadataDialog.qml:302
 msgid "Album artwork"
-msgstr "专辑封面图片"
+msgstr "专辑封面"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["4cea59dbe1d68b6b04db938e751151f189a60e8da68760f562946d2b2e9a515e",
-# "contextual:252155a919dfbdadb261db23cafe529795e58b201c26cf9d150252a59c9e1148"]]
+# "contextual:29277b03cbc90edbb45c57ae344309b831aa2f6695cab3d76170d08a3e8decd8"]]
 #: src/widgets/MetadataDialog.qml:377
 msgid "Album title"
 msgstr "专辑名称"
@@ -110,67 +110,67 @@ msgstr "专辑名称"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["9e070772b1850c0b1acd2d999da287434fb2520f494345e337945c514e2c6c93",
-# "contextual:14db4b58d3d0b204c5664990d3e51a78b0839f671083ad105ceb9d44191c312b"]]
+# "contextual:0221d9ce228e459485bade05090760f1d4d312c9e962d172f6c47019eb47bd98"]]
 #: src/widgets/LibraryView.qml:694
 msgid "Albums"
 msgstr "专辑"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["b989416d32a13f8ea16188904cc92b2973f60284fa8ffd2223eaff3071237186",
-# "contextual:b2c044838b06909c450deceead316e5e445c495293650047a89554c0e003e182"]]
+# [["9220a84c91a7e53e950187d0283de062e977528edd5d0cbd80e8a9843c3d1e09",
+# "contextual:f078ca52a87808606516795ba2a97760d301f73ee56265211f84a7d22ecadaf9"]]
 #: src/widgets/SettingsView/SettingsDialog.qml:176
 msgid ""
 "Are you sure you want to remove the source: \n"
 "%1"
 msgstr ""
-"您确定要删除来源：\n"
-"%1吗？"
+"您确定要删除源文件：\n"
+"%1吗?"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["8104520f6e69796dcb3668e5b07e19460e659c2a9c60c54ded5fd72b4bcfd3b6",
-# "contextual:042087ddc1dc392eb4c44461135631bfb3be99b007ec1a26327176718fc189c6"]]
+# "contextual:80aba1ef11a208e1dddccc3f4f81f1107575b47caa8d8e305f2db9512145f99d"]]
 #: src/widgets/MetadataDialog.qml:349
 msgid "Artist"
 msgstr "艺术家"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["e50acfb6421ef2c7182c0aae701e53fec098c8786e750ac32977aa1017f09288",
-# "contextual:21d0ed9f4740674c0fbaa6b2ca996790d7881b3a7cee706c9bea445fc5991b68"]]
+# [["2c77648435b8191a9d5bcfd00f5a03606814c5b26ef41bf687997c6d1df0afe1",
+# "contextual:514b178d3055d8b5683bc92cc5bf332214f389973364f963dbfa8354fcbbd764"]]
 #: src/widgets/MetadataDialog.qml:359
 msgid "Artist name"
-msgstr "艺术家姓名"
+msgstr "艺术家名称"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["8104520f6e69796dcb3668e5b07e19460e659c2a9c60c54ded5fd72b4bcfd3b6",
-# "contextual:a0083a20a5c612e49a476f00d14bb1d1c7c79e9a82e0b6bfa3e0a5e2a1b75e70"]]
+# "contextual:3120198aa7164c8f5190525889b5df12018fa325d967a23b6cf3f2ea5a5e1da7"]]
 #: src/widgets/LibraryView.qml:708
 msgid "Artists"
 msgstr "艺术家"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["eab4f8200b09dfaa0a26ae17f31ea05d47590eba210d34a820bf54aa541e47d6",
-# "contextual:cf7d932dd2a8d9df82c819177baf6e381aebf39e3df9fb45812b75d7b0ba52e3"]]
+# [["ccbb5ee62b1a59924f99f0ea7f3eb50389145daa5e02d84725dce7100e6d25a2",
+# "contextual:7b02e8f167218df286adfaa5b42b2b00a30269d08a0946c46908b0e47bc0bed2"]]
 #: src/widgets/SettingsView/SettingsDialog.qml:229
 msgid "Artwork"
-msgstr "封面图片"
+msgstr "封面"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["90cbdb23052b7cdce18990bce7cedd3245fffdffb6996189ad7abf3298809402",
-# "contextual:c8ccaee9c58e5215bee6200448bdd5fa7321c78c1192009e2e440a76c777d981"]]
+# [["320608e2309e72cb849956ccccb101a0370fda169626b385f8fe49a5b81fd7ea",
+# "contextual:cca988e8dc185d8f2c4766989dc9f1b4d09fabf51f7d5881080e80a021d4538a"]]
 #: src/widgets/SettingsView/SettingsDialog.qml:267
 msgid "Audio Backend"
-msgstr "音频输出后端"
+msgstr "音频后端"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["572cf45ba43634b3448aadbc48d5398a1b32ad8a97bf42b689c394de222c30a1",
-# "contextual:54a261ec5e1326fa8e0ed3c4cf8483f154bb3b1b3ac09a2a85f830f857f52548"]]
+# "contextual:21c90963cd092902ff803c4c5dfd4a198186d736291018f16db076ea2bb6969b"]]
 #: src/widgets/LibraryView.qml:639 src/widgets/LibraryView.qml:643
 msgid "Back"
 msgstr "返回"
@@ -178,7 +178,7 @@ msgstr "返回"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["e8df058725699a17c279f209cc6b37487f5e0a96e81b1ea3710e45cba354bf90",
-# "contextual:6aff20ff7e7497cb815749a9ab331298c93d6d6a57c0060484711f048161a4d5"]]
+# "contextual:d4086afdf23ad134f11547cfc331328dda3829c65040ef790e949794ad5156a5"]]
 #: src/widgets/MetadataDialog.qml:319
 msgid "Basic Information"
 msgstr "基本信息"
@@ -186,7 +186,7 @@ msgstr "基本信息"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["2cd0f3be8738a86cede1a1452f874f31d569864bbb00cacd4130990f4610cb5c",
-# "contextual:d502625aebee209c754aba987e670222b839d12b85852ce3ffbb8e1365a2ff34"]]
+# "contextual:19b9deefc4f805b0825b05d09d532c463b39359c2a43dea48b50ae11a7ef88bb"]]
 #: src/widgets/MetadataDialog.qml:182
 msgid "Cancel"
 msgstr "取消"
@@ -194,33 +194,33 @@ msgstr "取消"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["c11330b85234f9c0ad4090462673fec35602b2917cdcfcb192cba692c5fe8d64",
-# "contextual:16ec83f31d4d4a050a1d4997ae2551413d76c02c9017ea9f1850ee1d2d2977cf"]]
+# "contextual:5e056e2cae9b28626cb3b9ec55c942185b4d62ea37ed5d227f90b34664d1d7c4"]]
 #: src/widgets/MetadataDialog.qml:307
 msgid "Choose"
 msgstr "选择"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["69015e7410bf7f1f136879bada61a62995ef082d778c7be9727d7f25e49407bc",
-# "contextual:04c6b16049bd4bfa34d28f021f508cad7d3537a1a8182d7a32676bba88511928"]]
+# [["9a1b92f17a71dd66f929f60d3be554b453da90b0426ad1ca9137bfb5ca0ad2d8",
+# "contextual:035b0a70a516663415f50154cea7c572e023ecc6565d40fa1b3dc1f0786e20e3"]]
 #: src/widgets/MetadataDialog.qml:303
 msgid ""
 "Choose a JPEG or PNG image. It will be embedded in this track and shown for "
 "the album."
-msgstr "选择一张JPEG或PNG图片。它将会被嵌入到这条曲目中，并显示在专辑页面上。"
+msgstr "请选择一张JPEG或PNG图片。该图片将会被嵌入到这条曲目中，并显示在专辑封面中。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["eb70e6c6ed1fffe3dfe0b805d1aaa329107893d447ef53c26bf3c5410642927d",
-# "contextual:1e3b1ca7c16eb05b52cfc0e37318cb99620989b7aab065ab1a43ec9ac35157c3"]]
+# [["90b68f0265d93d7c15e38b6a0dd9d05db260e0bfdf33671118316ed97ffdb558",
+# "contextual:9d315bbf3d003a498a8ecae653c8c3ea60471b1fdf1b3429fd5b945ff3ff3a36"]]
 #: src/widgets/SettingsView/SettingsDialog.qml:268
 msgid "Choose the audio output backend used for playback."
-msgstr "选择用于播放的音频输出后端"
+msgstr "选择用于播放的音频输出后端。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["4abff499036621e3114bf1b3927e4eed12a8b432bab3986f9c1fcf532ddd6a55",
-# "contextual:43a1974453712d3474ffdb825d5a39f15abeb7f2e13ba45ff7d0b5b341a65be6"]]
+# "contextual:98f4e19042b30c07b4da93e6a3d9e626b65df6815fc9f1764887dcb59e29632f"]]
 #: src/widgets/MainPlaylist/MainPlaylist.qml:56
 msgid "Clear Playlist"
 msgstr "清除播放列表"
@@ -228,23 +228,23 @@ msgstr "清除播放列表"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["fd4b9e3b6c685bae8320db0d59bf2cc60f927288988d98b5e53ca7aeba370bfc",
-# "contextual:1bfead007a9a7ac25a0d657e66f05a17ac7c42af40ae3e0713c822820fbd1b1f"]]
+# "contextual:89a9990581d8d1d725bfa79182986910addbe30fc26f61cd65830473aaf08b48"]]
 #: src/widgets/MetadataDialog.qml:245
 msgid "Continue Editing"
 msgstr "继续编辑"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["a643202192e69d38698040b77ae07f1e949a32af8ee831b6a7f5d97375100179",
-# "contextual:5679eca0ef83a4ecdaceb04929b6bdc03135960f97c0e3a3f0f8bdac13d85c7b"]]
+# [["767ca613f15ae1be39eb966db9b6283fd3807e13f61c5a0beaeb0cecd179f290",
+# "contextual:cea6e01710e806ee7226fd912964b199c137f676db3954ceb5304dafb4f26866"]]
 #: src/widgets/LibraryView.qml:562 src/widgets/VVaveTable/TableMenu.qml:76
 msgid "Copy Path to Clipboard"
-msgstr "复制路径到剪贴板"
+msgstr "将路径复制到剪贴板"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["c97052faaa7707362e42082ddfbde0586e5aba7355ff2c89d4ea0513a2671b5e",
-# "contextual:9d19bab3b85a208d7bf01a4f67b67c5e65520058de01927cd9406e69e75d2ea5"]]
+# "contextual:746121c333d94f8733bf819b1196f56b800a262cd5299cd48a0e1e1791ac9e4a"]]
 #: src/widgets/MainPlaylist/MainPlaylist.qml:401
 msgid "Could not open playlist"
 msgstr "无法打开播放列表"
@@ -252,7 +252,7 @@ msgstr "无法打开播放列表"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["a6b04c8eb19a915fe239feb2e1c969f4b95b2a98a3eacd27a61b9a12741d8a35",
-# "contextual:3bdc670809e46a4bca4cacc0f059052f17cfa72335240d097302c006a99aedd4"]]
+# "contextual:ec6f5162c9758628203e15a9a5e5bd870bf1e4d9e1e0fae7e8e0c33ced809599"]]
 #: src/widgets/MainPlaylist/MainPlaylist.qml:430
 msgid "Could not save playlist"
 msgstr "无法保存播放列表"
@@ -260,7 +260,7 @@ msgstr "无法保存播放列表"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["2f9daa828907b93ff8a00d41a16828e0c6388bf3a95dadf816c8ee9c3bdac37d",
-# "contextual:02555877aa514e021a595955527bb5e27560e1a6f83996c5456f759a1424a212"]]
+# "contextual:a776515c7eeb2ac97ef3f5ba5807b0e6f46a5f54f5426538fadcca97ccc839b9"]]
 #: src/widgets/VVaveTable/TableMenu.qml:98
 msgid "Delete"
 msgstr "删除"
@@ -268,23 +268,23 @@ msgstr "删除"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["88f47860e77d1b7a730046a04aa45452a9dd6bd375df7b721ded51c632d657ca",
-# "contextual:855642ea786e6855187e1b7e0946b54f1acc982088d9b26d5227b2090c0f8e6c"]]
+# "contextual:92806bc88378b53d077914c325f2e1d03b784c75f71cfa675a95c30ddbca17ad"]]
 #: src/widgets/SelectionBar.qml:46
 msgid "Delete Files"
 msgstr "删除文件"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["d3b18385924bacd8a0120ea53e1586729b1ca415a7f5d3a98665593815d0ef84",
-# "contextual:838990d05e518619befe0eae221984f63f1f543cd95a43191a31adfc0f965d7a"]]
+# [["7f039014709db7f6228f6c01f06636225d46562c6c17b6b94c5a86673e25b32d",
+# "contextual:32debc7b1c4989036d921614ab696ee9677aec41b82c22eab5a0957c51882020"]]
 #: src/widgets/MetadataDialog.qml:389
 msgid "Describe where this track appears within the release."
-msgstr "描述这条曲目在发行物中的位置。"
+msgstr "描述这首曲目在发行物中的出现位置。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["38084d301e3f1a31f3d1b97e95454b22615eeb3fd9d79713a8a3e64099d24f9e",
-# "contextual:73362a36a2e053f551a5e8afb37218ed8be60ec0821ee36327aae913dbfdda6d"]]
+# "contextual:ea11a2eda5b0a6cddb3c29393042fecc3ae48c4d0b7d544b2af829448161ec7a"]]
 #: src/main.cpp:65 src/main.cpp:66 src/main.cpp:67
 msgid "Developer"
 msgstr "开发者"
@@ -292,7 +292,7 @@ msgstr "开发者"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["7df5c456c765e4c30da0afd87be09c7056c30c99acac52ceb15d4acea400c9fd",
-# "contextual:56529f4db821636a740b2a77d27753a00453b8632a0ac4e5d8e1b1e259af7677"]]
+# "contextual:3f78990c2edebbd4b78bd46fd5ba4749b0a6594b18021e598b5532d8309ddc46"]]
 #: src/widgets/SettingsView/SettingsDialog.qml:33
 msgid "Disabled"
 msgstr "禁用"
@@ -300,7 +300,7 @@ msgstr "禁用"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["ef804eda908b10f107936dd34c9af04db93ebff37273e96b465f544400042031",
-# "contextual:10af6b522b3ec9961a143c6eea08593527f953450dc50a8983043d3c199fdf00"]]
+# "contextual:5457e897e1e12f18d091eb1d48bce88645ae9c9bf8353986ec9feac9aa426388"]]
 #: src/widgets/MetadataDialog.qml:244
 msgid "Discard Changes"
 msgstr "放弃更改"
@@ -308,7 +308,7 @@ msgstr "放弃更改"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["a7c1dee4496868acbd4143779db6599bd14167c67254a8df28e5ee08b5dd8859",
-# "contextual:61dc0bab50a29d4dab4f147b26a4512cf90c341d34eff58b8efd0cde48bd9e78"]]
+# "contextual:c45c758a98d48114debe31126bbac36b5c9e932cedb64b97b67293e199e15d56"]]
 #: src/widgets/LibraryView.qml:548 src/widgets/MetadataDialog.qml:34
 msgid "Edit Metadata"
 msgstr "编辑元数据"
@@ -316,7 +316,7 @@ msgstr "编辑元数据"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["0dca4ff879ca61d0a07cc371607c7770c22a81c1c5f2661236fe07aba9114668",
-# "contextual:ecd9cf9c21306fbfa616dc89293c72acf2a682420f817a7246ae20d6b25fb701"]]
+# "contextual:95ed9950e31bd65ecfb8e22f1ec111f82a9bb1cc75c51908a4a209224eceecc4"]]
 #: src/widgets/SettingsView/SettingsDialog.qml:37
 msgid "End of current track"
 msgstr "当前曲目结束"
@@ -324,7 +324,7 @@ msgstr "当前曲目结束"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["cb1aa17056bb127222003f4c176209dc0837b6578fa4b70c465522a562c74411",
-# "contextual:e1c70ed30f3419b97f46d7ba43013f3b1a7bafbdcb40b9f24979ea55b039f5c8"]]
+# "contextual:2d9118308e201f3d12f6d6e0070b62751060fedadcc6ca701e4749b3d668a826"]]
 #: src/widgets/SettingsView/SettingsDialog.qml:38
 msgid "End of playlist"
 msgstr "播放列表结束"
@@ -332,111 +332,111 @@ msgstr "播放列表结束"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["796d20e915884195ff1eb6db3affd79b52f15a975f2c0f9c32faeb6ebd62117f",
-# "contextual:f0b2a86a31aef391781684f154581987778a6cb8892f4ff90858adad110887f1"]]
+# "contextual:f9e157ea2e2ee5ab03f9c1ad3e0432ff3f777999759e9768b0eb376812ef415d"]]
 #: src/widgets/LibraryView.qml:721
 msgid "Favorites"
 msgstr "收藏夹"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["b5f15473fdc0fefe54938ded6af1586874e43b8b6012627bf5fb325f75912cc3",
-# "contextual:749971547069d09fc0bc3e40d7f135b578c442ca44976b4a8feae8f2dbb47964"]]
+# [["4aaccba26873ebc2b1268b924f6bfbf8afd5543751d2765ecfb9c1bfce42c847",
+# "contextual:e7b42e00a6e71ce5333581ae2a362add1a94b19655ae0d7963dccfedaac49be2"]]
 #: src/widgets/VVaveTable/VVaveTable.qml:143
 msgid "Filter"
-msgstr "筛选"
+msgstr "过滤器"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["80aaffca2b0aed2d1fb7375b8305bb1617a821f6e427f460d56bf50fbc797a21",
-# "contextual:6c69b81d02ad2ba724f4edbb0630c3ac408be38b9b3e49f70d377a3494076888"]]
+# [["479424539ce56d1708aabbf3c2e8a669f32a789f1a7c1417424bc15d122aca05",
+# "contextual:838b04dbae7c529b8e0d0e0fe942b92c4291b9a35a8c47fb65afbcf0f22640bf"]]
 #: src/widgets/LibraryView.qml:743
 msgid "Filter results"
-msgstr "过滤结果"
+msgstr "筛选结果"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["884af59da5b5fdb9c169797f84bee736499b18a47281fbb358f685e94623a196",
-# "contextual:363d1a9bd6b46b77f63940afef8ef007792b082a52ccd18fd50421b0490c7cbd"]]
+# [["a444a99b0e25152fad5ce9a1cd178f18773683de45b810ba18db1a8e31ef82d4",
+# "contextual:dd3657e4ab0b49937101b5e88ec310d9e9a4f569fa17908303079bc43153ed3c"]]
 #: src/widgets/SettingsView/SettingsDialog.qml:198
 msgid "Focus View"
-msgstr "将焦点视图设为默认"
+msgstr "焦点视图"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["d4743efb124c5c38d5b91815243cd50f46b66b02dd9ff342cc62883724091f3e",
-# "contextual:fcf1ac1a7184551607413207e2d88494c56af338fbde22b3c9b9c73122720793"]]
+# [["835b700e028c9b20ed2af3f3dcaac3ec92697377c637f492707e6eb3077b105f",
+# "contextual:9f19c1c52a42055a67c28d34db5dcaf24486e7c033a6cb4f5a3e29a9cd32c003"]]
 #: src/widgets/SettingsView/SettingsDialog.qml:193
 msgid "General"
-msgstr "常规设置"
+msgstr "通用"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["05803f72a219dc451e469aac60a518ee6567d16a83b2e4d8dd08b7d0bcb238ab",
-# "contextual:578cfb593c6bc8964dcec5f00d7b204bd488be5e395182fdb9ca50e63305d7aa"]]
+# [["ba40014ff496f64e755492a5c6243cc0222a5d3e4b795ecfea7c9bed809adaab",
+# "contextual:bac0fa0992dfe46545c61d2b9fff09af19a0ded057cba4d469718cd93ea1358b"]]
 #: src/widgets/MetadataDialog.qml:400
 msgid "Genre"
-msgstr "流派"
+msgstr "类型"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["f5aeb8c561845395c242ed409613b11350c8206cd93c2bcd4b33db13efb3b069",
-# "contextual:fcd7671667a94585d789ce40453612da620ea41ddee4b70d6f4e8cd439959633"]]
+# [["6a7b57226134e943bf8e12c610de4797520f758dfd651a08d2b910f2e9c847f0",
+# "contextual:37ffe27e57ad4a9ad2b36db41993479898f79ae4650b191ccce757ea174c7c25"]]
 #: src/widgets/VVaveTable/VVaveTable.qml:162
 msgid "Genre Ascending"
-msgstr "按类型升序排序"
+msgstr "按类型升序"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["28b3c2ddbb10e73c06828e27b83f729eec0fa984837c37bea52fc0b636321be9",
-# "contextual:fcd7671667a94585d789ce40453612da620ea41ddee4b70d6f4e8cd439959633"]]
+# [["d587546d90f2864685c7701b06dc29cdc12c6c4574dc325331743200cbc96fa5",
+# "contextual:37ffe27e57ad4a9ad2b36db41993479898f79ae4650b191ccce757ea174c7c25"]]
 #: src/widgets/VVaveTable/VVaveTable.qml:162
 msgid "Genre Descending"
-msgstr "按类型降序排序"
+msgstr "降序排序"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["c14585e472a1becff6c98e1256cb809d7ee966ca1590a7f9d4c5f12192e1ed7b",
-# "contextual:7f57a09f03bced66c5da022144d45e872a3b6daf02e2709f630cc437d80cc49c"]]
+# "contextual:02644e02c4220b61d122deffbe163a83b0c9cff0e206f240640611a3afdc2303"]]
 #: src/widgets/LibraryView.qml:534 src/widgets/VVaveTable/TableMenu.qml:67
 msgid "Go to Album"
 msgstr "前往专辑"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["52d5df9a3d6750bfd1b5ae01662b4e277394d75066a98a4e9e28e91e8b56f941",
-# "contextual:6d96ee4ab7f5c017edb1b12812bcd112b8c75e4e8d44b42f32961d6e5eb0ff18"]]
+# [["6b5253d3c3f89335ed546856e7793a19e3ff9a33caca5ca07877048f539aa9fe",
+# "contextual:152caf2d90427617e0a904c2115d9de078390a79e516dbb1f66c76e764f7739d"]]
 #: src/widgets/LibraryView.qml:522 src/widgets/VVaveTable/TableMenu.qml:60
 msgid "Go to Artist"
-msgstr "前往艺术家"
+msgstr "前往艺术家页面"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["814d1a7f6b8193e4a9edd7a186c84bd5974178c98db2e9c161b68efd5bcd0abd",
-# "contextual:5416b00906079542d7f08b2b0fc7a77a469edee2562fb9afb9e57c8e5cf8c505"]]
+# [["ab140dbe6e85a557a9af8ca94875399485460a091eace18b98b03dbab00f9431",
+# "contextual:9afb4d601923d357cfdabaa5663d79ad659e9c545e882a47d9c4606340526159"]]
 #: src/widgets/MetadataDialog.qml:320
 msgid "Identify the track and the album it belongs to."
-msgstr "确定这条曲目所属的专辑和曲目名称。"
+msgstr "识别这首歌曲所属的专辑和曲目。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["884af59da5b5fdb9c169797f84bee736499b18a47281fbb358f685e94623a196",
-# "contextual:49b68bad46f8130c1a78cb25ec4552ebe19ea69611052d861b91e8ffa4de97fc"]]
+# [["15e4c66fc5900cc69e1e9fb133bfd066603cc8443e391a5acfb0034582f1516e",
+# "contextual:6c8f56fc3a0bc0190948c647487cbb8698464cbc85d98f51db06196b56bf007c"]]
 #: src/widgets/SettingsView/SettingsDialog.qml:199
 msgid "Make the focus view the default."
-msgstr "将焦点视图设为默认"
+msgstr "将焦点视图设置为默认。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["71ba42240b9857c7d4002f8fa3aeaf1664730797cfe0d2bc9d8d90edfc73ed45",
-# "contextual:69e0beeddddb94b860d34dd737d373f2953f57a1f01a07b88cefc94ec732a447"]]
+# [["a61a4249bb91ee0c014cd98850e09310538f7c0efe2254d9a3ae3bf5caed3d12",
+# "contextual:399ded55208741e297bec0fa831ad6b98d8ab778600f0702e3b47c110a81fea6"]]
 #: src/widgets/LibraryView.qml:1003
 msgid "Mark tracks as favorites to see them here"
-msgstr "将曲目标记为收藏在此处查看"
+msgstr "将曲目标记为收藏，以便在此处查看"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["0f9bf71dc0739e79a62ac6a7718739666869e41b3e74243f662300a9eadcc0dc",
-# "contextual:4607dc925bed2f46b119955dbb98d2e581fe44ea7e412055cbc70e4e391cdfa9"]]
+# "contextual:9e59e7fae69f599797208592cff2c1d68723ebfe397d5e25be831ef8ac9ff300"]]
 #: src/main.qml:331
 msgid "Missing file"
 msgstr "文件缺失"
@@ -444,7 +444,7 @@ msgstr "文件缺失"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["a1a627eaaff2aa091420bec5d14ef7945efd9540d1fa61ccbcd2fd981b7f5120",
-# "contextual:734453d54e6a5ef15816d6985625794edd3f61e805b2b76514ed5c57197b7d15"]]
+# "contextual:79b4f097fa8de3f7ae9abbe6dd0c9f10d93f5323eb64ffe9f9f8c608042610a9"]]
 #: src/widgets/LibraryView.qml:1112
 msgid "No Albums!"
 msgstr "没有专辑！"
@@ -452,7 +452,7 @@ msgstr "没有专辑！"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["d4e0a16c255a0d14ad79c8a1e52c4a938fd7dc72a9f238cf6252e28cdfaf21c9",
-# "contextual:f490f066edd866f352713a098b6b111f88e34ddb5255c5558d779dd14c41ca1e"]]
+# "contextual:db4d654c49927a0b577891e15256a5321cb2bcc9b7607432970641609b9441ef"]]
 #: src/widgets/LibraryView.qml:1111
 msgid "No Artists!"
 msgstr "没有艺术家！"
@@ -460,7 +460,7 @@ msgstr "没有艺术家！"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["a29339ec4710d590344af2b8796673a450ad6ae39efba556c7337b59800ea77f",
-# "contextual:8e481767ef428ea1ed4320fc953eef0a98455dddbe8ae116aa93eb0dce9a9f25"]]
+# "contextual:32fd27afced5f64d3eb62954bf82281f0f1635939db3a029da0c36d217783061"]]
 #: src/widgets/LibraryView.qml:1000
 msgid "No Favorites!"
 msgstr "没有收藏！"
@@ -468,7 +468,7 @@ msgstr "没有收藏！"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["8fcf71b6281f27512a87fcf880233ef7b1b07b09b77087d7f4b516fe1b8aa389",
-# "contextual:96fda7b3f465290118ad06bb6a8921e397469a975105d1fd1fefab6757d36781"]]
+# "contextual:3c684cd4aa009d71d59613319a894bec9669b2d467a3c4eb806dd70ba0b0da80"]]
 #: src/widgets/LibraryView.qml:1001
 msgid "No Tracks!"
 msgstr "没有曲目！"
@@ -476,7 +476,7 @@ msgstr "没有曲目！"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["508ddb0792d1a6d6a2e9283b48dab7339d743fb188f1f0dd7ee31f3bd391e735",
-# "contextual:89e584103b11a30f7986d3713942eb924db56c77ae766c8331b2c65551e7ed29"]]
+# "contextual:7b2ad822aa39dbe70f2da547880abe12fb344daa1a7803a4cb4d29faafaf83fa"]]
 #: src/main.qml:667
 msgid "Nothing Playing"
 msgstr "没有正在播放的内容"
@@ -484,23 +484,23 @@ msgstr "没有正在播放的内容"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["9fee668b80413dc0a4fabe5ef62f620c059bf2681db97ddf4b0c89ca2e0c392f",
-# "contextual:d7d79616d5ca645125677afcf3a9573760b1897fe1a90f32a06ef186b4b7ecae"]]
+# "contextual:2a257e933bfd65259a342124d243b9800f9cf24471658e2d9360e039e7ccb740"]]
 #: src/widgets/LibraryView.qml:1187
 msgid "Nothing to play!"
 msgstr "没有可播放的内容！"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["5afe8780bbbf2a606c63c5d39a32bf3e63cb5408ef1865eee1f8947ec7074d8e",
-# "contextual:e91271a6a559320d07e6d6db2b538e4d1050f6dbecd9185501703a6178324ea6"]]
+# [["2d377fb877298d9a92dfd190f91c6e45c938f834d4fe5e4af723aa3253bfd768",
+# "contextual:7f4d4a1dfa0bb4c0eaef8c7a3ab98cea9a2de550748a6ad8fb2ae38913ee206c"]]
 #: src/widgets/MainPlaylist/MainPlaylist.qml:90
 msgid "Open Playlist from File"
-msgstr "从文件中打开播放列表"
+msgstr "从文件打开播放列表"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["85db081f29cc6e428e22d8b339d929156ca73c798962f74a216dafdc5cc9c008",
-# "contextual:f7d479fb2a06122f075cf29f9d361f91b529cc29cee78da8f035d6a8e40dce7b"]]
+# "contextual:aadad017d15f0140ff8cc5cd739ddbe77749b0ceeb35e1509a501f215f45e805"]]
 #: src/main.cpp:60
 msgid "Organize and listen to your music."
 msgstr "整理并聆听您的音乐。"
@@ -508,39 +508,39 @@ msgstr "整理并聆听您的音乐。"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["c3396195e91ccdd8468b38f08c58e5a7f13220f16ed29e668ffd4f58ef04f443",
-# "contextual:2a5c48f679c6a90b15c630ecd617485b02e8659a7d69d442204f23382b5caa21"]]
+# "contextual:b7368926ab48309076cc98e73194d1918925910fe0fb81608fe84b57ecb5c901"]]
 #: src/widgets/SelectionBar.qml:28
 msgid "Play"
 msgstr "播放"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["38b1731c9649de52b2b2d100ffe268bd5e9965eb0e46ca75f3d7cb6c7a8813b4",
-# "contextual:623da9b3fe6f1fa467d56b56e2d7d9f5c834d8d22169d84789ae94d49c3fc27a"]]
+# [["6e6523fce4be6570369405b7bab9f0356433ec411d3b67a0543bdd8dff9fffb8",
+# "contextual:43f08e8bf1ce3e8e99751d35a8371ff3a0a3c5ed3f4bd5eee2fca977a352b650"]]
 #: src/widgets/LibraryView.qml:663
 msgid "Play All"
-msgstr "全部播放"
+msgstr "播放全部"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["94ca0a7bf93313073e9a9efa21b7b06a266ecba065c11ccfa1e5ea5d7c24909e",
-# "contextual:c9230ef178f2f313cb8aeb65f2144ce1b5b38ca5e62dbe3a92595c61511834ab"]]
+# [["00da2928f2c222125d6bee8540bdf02680904deadc6fb9ec131cd539d5db742c",
+# "contextual:72c852ae3d5e78d6e0e82a4207e6c98e8b0cc87e56a57fcd444adfc1fb4939ee"]]
 #: src/widgets/LibraryView.qml:495 src/widgets/VVaveTable/TableMenu.qml:41
 msgid "Play Next"
-msgstr "下一首播放"
+msgstr "播放下一首"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["38b1731c9649de52b2b2d100ffe268bd5e9965eb0e46ca75f3d7cb6c7a8813b4",
-# "contextual:4391cec97b43af4f22ea13deaf9f03a999fc9b8144edd938cb9c87a3fa397d73"]]
+# [["6e6523fce4be6570369405b7bab9f0356433ec411d3b67a0543bdd8dff9fffb8",
+# "contextual:62458807cf62f85e6dfeaf5abf8a802306c50d6086e9a45816c4b9191c95f58a"]]
 #: src/widgets/LibraryView.qml:659
 msgid "Play all"
-msgstr "全部播放"
+msgstr "播放全部"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["b90d8fb6c75a208b56c2fece46781c9748224b5d035e3409c03bd61282c71537",
-# "contextual:462fd6f292d972b435a13bb09e2617d281e9e777134373342c80717c7cefe2bb"]]
+# "contextual:ced2e603d41af05539f86e8e76b38046a28addce8bacc68745ab2ad108e16c2a"]]
 #: src/main.qml:602
 msgid "Play and pause"
 msgstr "播放和暂停"
@@ -548,7 +548,7 @@ msgstr "播放和暂停"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["13392e06a878788dfe5797b7e04d6e2b39ca9ba5e365245e04f0d12895364ea1",
-# "contextual:1ab54dd4cf7e921f6f456dd3ddf3c55da4330ae36152f96e71228e010642e805"]]
+# "contextual:3318b9663c24b00c2afd6bf7e2925a6728aa24821cd3c9cee4a665eb809281d6"]]
 #: src/widgets/MainPlaylist/MainPlaylist.qml:181
 msgid "Play videos from your library to build a playlist."
 msgstr "从您的库中播放视频来创建播放列表。"
@@ -556,7 +556,7 @@ msgstr "从您的库中播放视频来创建播放列表。"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["c3396195e91ccdd8468b38f08c58e5a7f13220f16ed29e668ffd4f58ef04f443",
-# "contextual:7483d1e6471936c5e38619f111fd20c337ef2bc5d4ee2625ddca304f0cfe3863"]]
+# "contextual:b3339601c1025e40d4847914e759b7c2f29006d938d50f6596f94b2ff34865b5"]]
 #: src/widgets/SettingsView/SettingsDialog.qml:243
 msgid "Playback"
 msgstr "播放"
@@ -564,7 +564,7 @@ msgstr "播放"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["14f429fe927ac442d9cc2e0509c94c764c21d835a404acf2a3a2788fceb3085f",
-# "contextual:28505afef97117b154fa2e15e6b347775601d81cdeda9bfed8827ed9d26edb14"]]
+# "contextual:5119b9528b5fb221da3a2ab2046ab98c2bb2f4ea4d6b6a89754f5663933de664"]]
 #: src/widgets/MainPlaylist/MainPlaylist.qml:148
 msgid "Playback Mode: Normal"
 msgstr "播放模式：正常"
@@ -572,7 +572,7 @@ msgstr "播放模式：正常"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["5aad3e0ded0dc520a7b9e989cd2a711abdd70fdcb43de59420758f018d577a5e",
-# "contextual:28505afef97117b154fa2e15e6b347775601d81cdeda9bfed8827ed9d26edb14"]]
+# "contextual:5119b9528b5fb221da3a2ab2046ab98c2bb2f4ea4d6b6a89754f5663933de664"]]
 #: src/widgets/MainPlaylist/MainPlaylist.qml:148
 msgid "Playback Mode: Shuffle"
 msgstr "播放模式：随机播放"
@@ -580,7 +580,7 @@ msgstr "播放模式：随机播放"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["351426e61f2578cabf138355a42e9a0d04d50e0d71629691e6ccda71e0a14328",
-# "contextual:47608782c6aae6a23e174189bbc3a2160ba43012ef3ec5fdad429fc92302bcee"]]
+# "contextual:6877fcda945cdb94ea66b2f6edc1f07ffaa557dde64f1e03cffe8d84e3500dc5"]]
 #: src/services/local/powermanagementinterface.cpp:126
 msgctxt "explanation for sleep inhibit during play of music"
 msgid "Playing music"
@@ -589,7 +589,7 @@ msgstr "正在播放音乐"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["e55835b2425839d8a466062ca51c56d0dd47704093443dff2e876186e261bc2f",
-# "contextual:1d5caf7dfbdea895be3f0b5898c2c5343dceba61b763137709eb246f45834da9"]]
+# "contextual:c2614f8f6cf29067696d2499de04126c1db223198c7c27d8a0c38aff7408e02f"]]
 #: src/widgets/MainPlaylist/MainPlaylist.qml:180
 msgid "Playlist is Empty"
 msgstr "播放列表为空"
@@ -597,7 +597,7 @@ msgstr "播放列表为空"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["84ef5f3bb198f4b234abeea6a51b1eef765b16d5f5f33606f0b7042e9297ffc9",
-# "contextual:737991f46ba3bae1b84584b49d69fa9abb3151a2a3b524704445642ea7021167"]]
+# "contextual:ca725f4be0ef020761598d10165b427be0e38c8be081cf1756002c4de90628f3"]]
 #: src/widgets/MainPlaylist/MainPlaylist.qml:399
 msgid "Playlist loaded"
 msgstr "播放列表已加载"
@@ -605,7 +605,7 @@ msgstr "播放列表已加载"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["86bdef657413c0418d8d62090138fba6fba5c22a729d0fe24e0c87e388fc56dc",
-# "contextual:b62b0b9bd1ef7ae2cf4c9fd26103c9b66bfbde41150440e4e48e812725fcf719"]]
+# "contextual:6378bf7a82d9d04ac6a53bde51873bfdf1bcb1b402d6854a4981deb53a31c1e9"]]
 #: src/widgets/MainPlaylist/MainPlaylist.qml:428
 msgid "Playlist saved"
 msgstr "播放列表已保存"
@@ -613,7 +613,7 @@ msgstr "播放列表已保存"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["0d3ddfdddf17e63f75ac765dcbecb2d8cdc00b0ec194f60fe700b542f6bfaa30",
-# "contextual:aa0f52cff9aaec62dca6d5269205110c37816601e39b113226647ee6a04f46d3"]]
+# "contextual:401ce057754163d15497e983e050994c5aaaac49016837d5304eb5297cb7aa27"]]
 #: src/widgets/MetadataDialog.qml:388
 msgid "Release Details"
 msgstr "发行详情"
@@ -621,47 +621,47 @@ msgstr "发行详情"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["2f9daa828907b93ff8a00d41a16828e0c6388bf3a95dadf816c8ee9c3bdac37d",
-# "contextual:e56e765ec50bbbb8c053d2ac0693dc696942173b2e292215093395d6672134f0"]]
+# "contextual:6d0801cf36e649a064bb9e19dc30aace0d6f090ae02b60e8d5dee0fcb6790eee"]]
 #: src/main.qml:314 src/widgets/SettingsView/SettingsDialog.qml:180
 msgid "Remove"
 msgstr "删除"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["410ce5f9d8e27dea24f60d2f6709e7863a83baf74149382e0d977a3f12e51513",
-# "contextual:7eea64512a6231d0af2bc9fbe9f4f746fc4e280e0a756e8c82c8386374d25526"]]
+# [["7e5eb86b81afe644f3a55bc96b54bc71f233c3743d163588e2145b756550a100",
+# "contextual:634b92d187fa57d7042ed4192e6ca842e1c9db06d4e2f50b18ce0f705db61ee0"]]
 #: src/widgets/SettingsView/SettingsDialog.qml:175
 msgid "Remove Source"
-msgstr "删除来源"
+msgstr "删除源文件"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["d9eba5226c5df4c46db5eb0d2a8fa6bb25137203a7d757bba8f3469745a1e304",
-# "contextual:783201cb9e238f9ad6d277fff2f88a829b39a91ba0cb4900b836fb648dc045e3"]]
+# [["dd7f9fcd5cd340ab59e8b18d9fee0e3d812ae7fa22ffe5aa5bf768135b9cb7af",
+# "contextual:8968ddf569ac9c8dc46180ff32591c662d88bcbac1c9586178eb4706b4ef5c90"]]
 #: src/widgets/LibraryView.qml:507 src/widgets/VVaveTable/TableMenu.qml:51
 msgid "Remove from Favorites"
-msgstr "从收藏中移除"
+msgstr "从收藏夹中移除"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["78d9e6873ee98c6c81edb450f5e3767df1f75f8ecb6344bd6a0b35e0686e682b",
-# "contextual:7581c9aefba260681a75121571d1e02ec6c205f931af502bed96f9fd3f6d05bc"]]
+# [["dfca64c65c59de371c4ca1d70452f2f157e0d32c3cfa6003076ea7de51b34ac3",
+# "contextual:7a8e173fa78470a0f5de5809ee1495ca9a40958688b450b5fbd0506fc3e9fa4c"]]
 #: src/widgets/MainPlaylist/MainPlaylist.qml:121
 msgid "Repeat: All"
-msgstr "重复播放：全部"
+msgstr "循环播放"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["f56f770a5b07a89e6c861b7b3bcd4acaadb1bbf520b4a647ebd3e1acb18061e7",
-# "contextual:5e86689692e6d7dfe397af97c23153e96d9ddb0d28af901175219f35100a8949"]]
+# [["802de5f98a50ef5946193ab9a5f6af6277bd1ba7873fb15fdd7ef34953e350b9",
+# "contextual:e873cbd00fbb2e0282d6fb1b6485c7e1e09219f6ca5e02263473cec5940c1768"]]
 #: src/widgets/MainPlaylist/MainPlaylist.qml:120
 msgid "Repeat: Off"
-msgstr "重复播放：关闭"
+msgstr "重复：关闭"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["a3030bf8f16dc63c6b277564c68f78a3be5abe5f2907c51826dee7184ff793fd",
-# "contextual:3e8ed8fb6ae218789b521b20b911eec3a95c761692058f9de05e238c9a8b464f"]]
+# "contextual:1f65ad8a71359ece54bb5b2bd6bc63c31e1302bb25f62b71cab70c0237ae48f0"]]
 #: src/widgets/MetadataDialog.qml:187
 msgid "Save"
 msgstr "保存"
@@ -669,7 +669,7 @@ msgstr "保存"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["ce8281a85194ea22c2e3e73270a722c29c7b476710d6b21e7df8ba7d12b7538e",
-# "contextual:28b906c71b6373d206b9141a0103c23a77f8979c73ea10cbc78c0f17af6a3966"]]
+# "contextual:11626492fc73d41509ecef1f2a73e35f39654e2d649d53ba4fa800e704f11da9"]]
 #: src/widgets/MainPlaylist/MainPlaylist.qml:99
 msgid "Save Playlist to File"
 msgstr "将播放列表保存到文件"
@@ -677,7 +677,7 @@ msgstr "将播放列表保存到文件"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["44ce7ae909bbb28bbbe3cbbba8d617b71217869d62741b4c104dc123a6ef603d",
-# "contextual:74239d8db71c90b60c88acb0da4a09ce2b728349ad46fecd7348dca1f753c647"]]
+# "contextual:c10b72aa7763d269e412bbe99c42f401e2ef6d6306753524241c6bee42b603a1"]]
 #: src/widgets/LibraryView.qml:783 src/widgets/LibraryView.qml:789
 msgid "Search"
 msgstr "搜索"
@@ -685,7 +685,7 @@ msgstr "搜索"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["5a73a8c6c867e049c251575c8811daab6fb819f7c8e81dbb8bf290267ce6ecae",
-# "contextual:738fc959c1218dfe65617960637ead203eff9a4d5821e2f3705573312bfc065c"]]
+# "contextual:907d93a689f4207530074d95a4d2c8f68d9c1a02c09e6dd1adcb06a05bedb1d5"]]
 #: src/widgets/VVaveTable/VVaveTable.qml:176
 msgid "Search tracks"
 msgstr "搜索曲目"
@@ -693,7 +693,7 @@ msgstr "搜索曲目"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["c11330b85234f9c0ad4090462673fec35602b2917cdcfcb192cba692c5fe8d64",
-# "contextual:c6ffb04255c666263e44a39103b33d265bd0ec27ab174ca19d7c1eb6d23fd988"]]
+# "contextual:95d8618696e4417572c27e9efd1687fcfc7dd9f604d1b0af0e9a0499fe738aa6"]]
 #: src/widgets/LibraryView.qml:481 src/widgets/VVaveTable/TableMenu.qml:28
 msgid "Select"
 msgstr "选择"
@@ -701,177 +701,177 @@ msgstr "选择"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["df3d58c7d84b85f2037cdd20ffca0f386668645ea53008c11b0c8887182b0356",
-# "contextual:728b58bf8036dfff9bd19edceb5be70d4650e220ed18be0dceabfe74afabdcef"]]
+# "contextual:0b95af28f3b16597ab4581706816d99a1a4991978c92db9a5d617070a272454f"]]
 #: src/main.qml:451
 msgid "Settings"
 msgstr "设置"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["ee2638183d3ea8606532c78c172272a1bb4e38454b10b382c3968ad5832787cf",
-# "contextual:9d81462295a42383a2b0ca368e1dd4478fbdf6c67777dd3735894d1668faa46e"]]
+# [["6ab335864461b29576c0b4e9a9f82c34b309b020bdcc58d4e916150889d5d1ea",
+# "contextual:aeed1b288a2792febfcedcd5a930e171cd337cf2ac588d530fc64687f86e2ed1"]]
 #: src/main.qml:444 src/widgets/SettingsView/ShortcutsDialog.qml:26
 msgid "Shortcuts"
-msgstr "快捷键"
+msgstr "快捷方式"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["a1daddc7322659c7b4d1d1f596f717e2bd6c30b456cf284aa4c7159092b033e1",
-# "contextual:3ce952b9cebd7330c8089ff7fa7e27fefe592ad10473e9735a677acd53cef93a"]]
+# [["1a1f69cbb4e752ac77d3d5ade06fb9a33c539ddfc0cf43cd53f8803d5755374d",
+# "contextual:e612ffa6bff4da9fb0de029b67687428a08175ba9772a1b650c89cbbe6f50261"]]
 #: src/widgets/SettingsView/SettingsDialog.qml:230
 msgid ""
 "Show artwork and fetch missing album and artist covers from online services."
-msgstr "显示封面图，并从在线服务中获取缺失的专辑和艺术家封面。"
+msgstr "显示封面图，并从在线服务中获取缺失的专辑和艺术家封面图片。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["a4e807d37c7a4d79744fdf7c41f77daaa79dc41c944cea82d5f7d62323454850",
-# "contextual:f7c94af1803c57065447b6e050dc6f59bbff872cd212879c57ffa2d4f80b9d6c"]]
+# "contextual:d61f43eb4471d2be8bdc2b77554986c2fe4e56da8978a7ebbbe0443d93ce5367"]]
 #: src/widgets/SettingsView/SettingsDialog.qml:215
 msgid "Show the title of albums and artists in the grid view."
 msgstr "在网格视图中显示专辑和艺术家的名称。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["98d5e6b1ca0babb6168df04901231d19c276d5fa0b2ac9f0d469e1f3cf265b05",
-# "contextual:8da74f02c25eb741683ab57c929e052974b00ade5707f7482173cdc65cc3556a"]]
+# [["cfad585c01c58ef0671baef1b62e48183d7790e447c94c44bdd9ad6d77e0ffe5",
+# "contextual:7e2fd77c735df2d272f236ccff979941262166201dee5cddcea7dc4cd24a21c4"]]
 #: src/widgets/SettingsView/SettingsDialog.qml:247
 msgid "Sleep Timer"
-msgstr "睡眠计时器，可在选定时间后或播放列表结束时停止播放。"
+msgstr "睡眠计时器"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["e470074a673cb87b6f92d9a99900dd0a91cbedbc9111733a48a5fd1f766187ef",
-# "contextual:4dddb86a659c384b921ddb055f353e2f16bc8533f368abf6534b270f6594d764"]]
+# "contextual:679255be4cd5dd0713e32d40e73682425496df1399c28285ef430cb64675edb5"]]
 #: src/widgets/LibraryView.qml:683
 msgid "Songs"
 msgstr "歌曲"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["db7d99ddd803a20617c04c62358970d306bcddc1f1a60f766ff4145d60b4a5be",
-# "contextual:11318f91801656f872f50d45423e69e7a4588d1a2cc4d918375716dc4cb84f33"]]
+# [["daa6d02a55bc3de909f27179de0248107b3722b78a5ce7b1d32427bd50662fb2",
+# "contextual:fe6b3e9d730d183e0d251816e6282987971a2be5980c5a45eff1dc509ebeaed0"]]
 #: src/widgets/SettingsView/SettingsDialog.qml:324
 msgid "Sources"
-msgstr "来源设置，用于添加或删除音源。"
+msgstr "资源"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["eaeb16f8fb7f49d89d8a79d55cd0ff5ba06ba84e069e2bac464632e4b432de3b",
-# "contextual:883a9297849ab517a4ece1878abf3ce2255e880ca539f218830090b12325d27e"]]
+# [["258e480ee590081c4451fff0748619a901b222237b0980dc1bf0e67e8af004af",
+# "contextual:33e92315e5e8cf7e49c09aa0793db12438fd8306b20fcea925a75030eac88505"]]
 #: src/widgets/LibraryView.qml:1188
 msgid "Start putting together your playlist."
-msgstr "开始制作您的播放列表。"
+msgstr "开始制作您的播放列表吧。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["f0afe821c2e090a47264df232db17c39774eb2060b8d5f731ac22676878c378b",
-# "contextual:d5aaec5a4ed2fbb186ce8cdfc1dc3c35cbf27645b667e82e0653bba9f683cf57"]]
+# [["27293a7f673e06bbdb038c87d0b48434f6783855b176ff4eda6008f0f3d8a91c",
+# "contextual:5da65c5b0484cf3b4f720fd11e8da1c44cf425c6215070ae4f7717056645e7b9"]]
 #: src/widgets/SettingsView/SettingsDialog.qml:248
 msgid ""
 "Stop playback after a selected amount of time or when the playlist finishes."
-msgstr "在选定时间后或播放列表结束时停止播放。"
+msgstr "在选定的时间后停止播放，或者当播放列表结束时停止播放。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["6c60bbdf512de6da7660dd3cf7592af65164830928736daf81bca2aa03d0a308",
-# "contextual:494ce206676bc392a3b6dec88e47441926e6efb08e8df54c7a8f5be6920a33d6"]]
+# "contextual:35112fe12cd10e612165f74b932ce8047bfbdf81a174290ac309debc93f5c09a"]]
 #: src/widgets/MainPlaylist/MainPlaylist.qml:206
 msgid "Syncing to "
 msgstr "正在同步到..."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["4a07a76dbcb7eacacafc00c6cdb53f1a7e38917fccf81d23ac6cd16e440ff4b3",
-# "contextual:cc0f8bdf62016bf7300dda4e33272c9396782985aff5979f178bd76764336b65"]]
+# [["63b66cf4882426b499d9bb20aed2e893b07681cd64cef050475012890846ec16",
+# "contextual:7757897672713e668fb116be70015f9ca59e22e2565fe63c66445ae2aa5b419d"]]
 #: src/widgets/MetadataDialog.qml:239
 msgid "The metadata has changed. Do you want to discard your changes?"
-msgstr "元数据已更改。您是否要丢弃所做的更改？"
+msgstr "元数据已发生更改。您是否要放弃所做的修改？"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["33895fe34ffd54cea0a2a50c8fc749f5bdc9ef4030b1c4d3c0f03437df44774f",
-# "contextual:159f54420e843a01093b0d19087da9ab4d7e47a350b8ba87e295691e7ff78d36"]]
+# "contextual:f7afc21e2fb2a3f25452dcc182713883883bff8200d6c9077f9a3d2ce8891b09"]]
 #: src/widgets/MetadataDialog.qml:401
 msgid "The musical style used to categorize the track."
 msgstr "用于对曲目进行分类的音乐风格。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["32992e7f02f5f0ac1da3e5dc2dfd223811ef5128239258bbac641afdcc461b84",
-# "contextual:ddbd7c15814446ef407a3f1184eac20753dd3ad90fa722591749fe2247f24b99"]]
+# [["fe0f63eee7b6a56e1cfbf7ac1a79555e413fcd057b0b3aa34816ea42b8c325f0",
+# "contextual:8cd3fa32204e7c7b38edff70224210ddfd1ee56e973ee636577754ec11d95050"]]
 #: src/widgets/MetadataDialog.qml:332
 msgid "The name of this track."
-msgstr "这首曲目的名称。"
+msgstr "这首曲子的名称。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["b4b8716a4638091f89590d00dfd32288d4aa9614d74541c8f2b0857b5039f564",
-# "contextual:9b1034883ef7b94a7d6df97cc0c9355f9dcd1171344de18b8d97e61e0597e8f9"]]
+# [["a7b7967b28a49a83b0485b24c574e456ace12db20e544b8641021f058e5cb2ae",
+# "contextual:cae6cff6cbb902b1354895bff874d28e494a6b5cd8fcde1e277242db910a8d73"]]
 #: src/widgets/MetadataDialog.qml:350
 msgid "The primary performer of this track."
-msgstr "这首曲目的主要表演者。"
+msgstr "这首曲子的主要表演者是……"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["3d4d0f1c831f0dade6640a1bd2b30465bfc01fe94b6eafc57585352e00a361ad",
-# "contextual:1db90e93d951e9b1f84deff932d134e5ae3f5fa4606c5b5667ba137342b4d1ed"]]
+# [["09d7595f47ee9e4fe5c44c5c881b60cb82f2ba3f0d288c9e5a92a8efd70b7981",
+# "contextual:da506b56594b573601b5af194f16106e60176d8e6d88b6f8d91a24ee84d068dd"]]
 #: src/widgets/MetadataDialog.qml:368
 msgid "The release that contains this track."
-msgstr "包含这首曲目的发行版本。"
+msgstr "包含此曲目的发行版本。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["b2f68aac7af468a384f4016f9302514ac1bf5f449d8b8f6eae308cface5bd66b",
-# "contextual:01ed87564df0f84337be55d1ee7ec80535e7e7e3d4e860638cdb6dd62e130ba0"]]
+# [["fa5f1a7fd2d9e5c1ac341c93703783f298037c704e8c8caeb78f70e531fc28e8",
+# "contextual:39bc3d294b49690ecd5cf6237700ca86fabe29963542c1cfb9beaa1bbf79c55c"]]
 #: src/widgets/MetadataDialog.qml:419
 msgid "The track position within the album."
-msgstr "这首曲目在专辑中的位置。"
+msgstr "专辑中的曲目位置。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["4f7714a599f6258d4f1e7b4c50dc8cb1a4891990880e02d2879856d7dce3ee8a",
-# "contextual:66fa4c6a30636ac6f59a6c0fb87e807f3e233c67a34e28ae75ffd03463ba924b"]]
+# [["83fd2b9e575663f0fd2af1a1e4eba4f1af3960e417d769517b6a6f6d59f8c770",
+# "contextual:68f96b8189bea43d4bf1f8faa2b5282d1f9f841b3a8659d619a744d62f0a8403"]]
 #: src/widgets/MetadataDialog.qml:439
 msgid "The year this track or album was released."
-msgstr "这首曲目或专辑发行的年份。"
+msgstr "这条曲目或专辑发行的年份。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["c3405f8c7d9d392aa3e2d073d5793bce795353c5f7ef0d27f3d6c1c8d2832681",
-# "contextual:e71ce23c3cf61bd3ec97d42458b28725e6a42cab604f1eebc844d7d23e0b9975"]]
+# "contextual:e5b89bc02e16b770b222d4a65f9e721fc8a62a982f9f53fed7cee43e3483893b"]]
 #: src/widgets/MetadataDialog.qml:331
 msgid "Title"
 msgstr "标题"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["07846d0859dbb8cb641a6b49879550565c8153b869499aad1520a04caa32458b",
-# "contextual:8b49aabbc83fcb3a65d087d109d5b827d8257ea32a6507ebe97fa760a095fae8"]]
+# [["c836b5392d799aeb97b9052b88712ab0b50fe401f18ea88c407eac56e096e82c",
+# "contextual:4c2bdf69b5fed0cdcaf18d853e64e08ecb6460b61b12c8dd6781f26cbef2e52f"]]
 #: src/widgets/VVaveTable/VVaveTable.qml:152
 msgid "Title Ascending"
-msgstr "按标题升序排序"
+msgstr "标题升序"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["616c79a713eafdbf7258cdd1a9042bc062217fd539cc7ccdec9db22044b22921",
-# "contextual:8b49aabbc83fcb3a65d087d109d5b827d8257ea32a6507ebe97fa760a095fae8"]]
+# [["8a2484618aeb2d1ecf12b5035db37dd1afb9786e7c98df7f25c4d91df23683bc",
+# "contextual:4c2bdf69b5fed0cdcaf18d853e64e08ecb6460b61b12c8dd6781f26cbef2e52f"]]
 #: src/widgets/VVaveTable/VVaveTable.qml:152
 msgid "Title Descending"
-msgstr "按标题降序排序"
+msgstr "标题降序"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["6e6bceb4a9495e211d1c7122f1bc342d8974d97e60037eabbb5620fb10dabc30",
-# "contextual:20cae55270675ef07dd57c35a44d4aab7ffdb379189922d376c53f929ca54365"]]
+# [["c3405f8c7d9d392aa3e2d073d5793bce795353c5f7ef0d27f3d6c1c8d2832681",
+# "contextual:cedf442098a5ad0241d2f74d1810e5096552fdbd988b9f7c937c4df3b06ed70d"]]
 #: src/widgets/SettingsView/SettingsDialog.qml:214
 msgid "Titles"
-msgstr "标题设置，用于显示专辑和艺术家的名称。"
+msgstr "标题"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["83d7141f672eecfee619f2e58226ba6139813498fdcd162705936d0a995bc96c",
-# "contextual:dfa0fafcaa50b6d29fd0c33fb9fb6044bc569b35d0eb3b082a8a123d21b2b93f"]]
+# "contextual:90d215533ac545c03cde4171f5b4a4be92130298327cb609b30cbc4b9c8f4ae1"]]
 #: src/widgets/LibraryView.qml:615 src/widgets/LibraryView.qml:621
 msgid "Toggle Sidebar"
 msgstr "切换侧边栏"
@@ -879,7 +879,7 @@ msgstr "切换侧边栏"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["8a6fc4acd5885b38d77ba3407e3ea6c5b194fb1e2f3778614af6564dbba00042",
-# "contextual:d5fd1791510e7a8efa05557689b3ab38efa31361014f7c3fdb224add3b174e2a"]]
+# "contextual:6762cccfdd1ca4a033dec5f20f2771f73eae5e05a19a10b925d8960069eaadd1"]]
 #: src/widgets/MetadataDialog.qml:418
 msgid "Track Number"
 msgstr "曲目编号"
@@ -887,7 +887,7 @@ msgstr "曲目编号"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["4b802e24fc3576fd800e8efe69a6ab17bbf5215598128f3c0cf240f1b0f692e0",
-# "contextual:1a5aaea8c684ecfa5775ee87ca522a77fdc1e4708a77cd3ca893a027aee9a5fa"]]
+# "contextual:a83b993b159e5b6ff0aacbfeba5cedaf66883222217c8424f86dba22c2c7d4bd"]]
 #: src/widgets/MetadataDialog.qml:341
 msgid "Track title"
 msgstr "曲目名称"
@@ -895,7 +895,7 @@ msgstr "曲目名称"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["fc59fd818c819829393e00fd88079f90673a8473730e7bf285ae9cf6173b81c4",
-# "contextual:f3195772145e82da6fdc1d01a58a70692c6c5cfa1acc1d86d2c1594e8eb486a3"]]
+# "contextual:bc74aa343f527732a2e1ed6c6ea045b49711f8a6866bdbf3ed68981532dbba58"]]
 #: src/widgets/MetadataDialog.qml:238
 msgid "Unsaved Changes"
 msgstr "未保存的更改"
@@ -903,34 +903,34 @@ msgstr "未保存的更改"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["32edb7a3c9c4bae7a36d8acf2e955b29f71c484ad682b686c44f5ccf74bbf574",
-# "contextual:a3f268744bce11a3f52cf6fa568197d6748a16b0d9687e3b671898c4ac9153c9"]]
+# "contextual:8d3ee58d73fd134fea028c5ec897b49594065ad3002b9739974e373905945b38"]]
 #: src/main.cpp:58
 msgid "Vvave"
 msgstr "Vvave"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["703d2fb0baef4f50c6153ead35cc457392b5f6b8a319833d3e923d1f5eca8d3e",
-# "contextual:7216858182ab3d10eb5e9779dbf6e0d9b9e4dcf4a50504b01306e5ed6b5a1206"]]
+# [["bff0b9e4a39310eeb470b8608699c89597b052cb817f5286d1b065480572812b",
+# "contextual:7d72647dba23469afd9f80473a7ddff86ee15cb5edf0a3473b500f121f0ccee2"]]
 #: src/widgets/MetadataDialog.qml:438
 msgid "Year"
-msgstr "发行年份"
+msgstr "年份"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["6e3003c191b0e89122845832a0a547f5e1afd6543736da46d0d743d5de0e03d5",
-# "contextual:59c3e057b75a4e8e67c10b74d5c8f010568639511e28743a1a3efb270cb69450"]]
+# [["95625d8c7e2c52eac155977240fb59e53bf0721d01313b1d282736beffdaa345",
+# "contextual:a7c699d7ad04362349c22b03bcbc8b7d85becf40396bca080291d053e9a4e407"]]
 #: src/widgets/MetadataDialog.qml:410
 msgid "e.g. Jazz"
-msgstr "例如：爵士"
+msgstr "e.g. 例如：Jazz"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["a880054b62857dc38a3d7e3d42e99a51886f9368f4c9cd2177b3f933934d99e1",
-# "contextual:882ebc0f0abb7d72757c8770484bcf3a50a027271dbeb177aff017ec231dee50"]]
+# [["9c9e257ab14b68edb43144a28270f56c8cded8aee2b4573554149e4a1e22e9b9",
+# "contextual:2e22ba4029c8cff75c9e390cd879d6acb855c8572a3ff4ac90be4d17bbeeaa9a"]]
 #: src/main.cpp:62
 msgid "© %1 Made by Nitrux | Built with MauiKit"
-msgstr "© %1 Nitrux制作 | 使用MauiKit构建"
+msgstr "© %1 由 Nitrux 开发 | 使用 MauiKit 构建"
 
 #, kde-format
 #~ msgid "Are you sure you want to stop the music playing and exit?"
